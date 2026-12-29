@@ -1,0 +1,4 @@
+feeder,name,substation_osm,buses,lines,DTs,kVA,route_km,first_span_km
+30608,Manda,33/11kV Grid Substation DPDC C15,68,67,54,11200.0,3.77,0.14
+41206,Matuail,7750263874,84,83,65,14030.0,6.68,0.67
+20206,Boishakhi,1-D-3 lalmatia 33KV substation,99,98,84,15815.0,4.93,0.69

@@ -1,0 +1,10 @@
+Indicator,Agent model,Observed,Source,Agreement (within 5 points or 10-15 %)
+Plugged in by 19:30 (%),19.9,20,Awal et al. 2019 (two tables),inside
+Plugged in by 20:30 (%),31.2,20-40,Awal et al. 2019 (two tables),inside
+Plugged in by 21:30 (%),70.8,50-90,Awal et al. 2019 (two tables),inside
+Plugged in by 22:00 (%),97.7,100,Awal et al. 2019 (two tables),inside
+Plugged in after 22:00 (%),0.0,0,Awal et al. 2019: all connected 22:00-06:00,inside
+Distance per easy bike per day (km),101.9,about 100,Khan et al. 2022,inside
+Trips per easy bike per day,26.7,about 40,Khan et al. 2022,outside
+Driving time per day (h),5.9,about 10 on the road (incl. waiting),Khan et al. 2022,not comparable
+Grid energy per vehicle-night (kWh),9.14,9.32,Das et al. 2025 citing Al-Amin & Sahabuddin 2023,inside

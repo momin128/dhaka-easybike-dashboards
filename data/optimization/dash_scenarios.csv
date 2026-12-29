@@ -1,0 +1,15 @@
+Vehicles from,Scenario,Dhaka peak (MW),Peak time,National peak incl. easy bikes (MW),Energy not delivered (%),Bill (million BDT per night),How
+Survey-based model,Uncontrolled,2381.7,21:45,14891.0,0.04,175.38,simulated: full measured power from plug-in
+Survey-based model,Timer from 23:00,2446.4,23:00,14622.0,5.43,152.62,simulated: charging held until the 17-23 h peak tariff ends
+Survey-based model,"Spread rule, full energy",1833.8,01:00,14315.0,0.04,171.51,simulated: spread rule that switches to full power when the taper needs all the time left; no communication
+Survey-based model,Optimised: lowest Dhaka peak,1611.0,02:00,14228.0,0.04,172.75,"linear program, minimise the highest 15-min load"
+Survey-based model,Optimised: fill the national night valley,2219.8,01:30,13440.0,0.04,168.96,"linear program, minimise the highest national demand including easy bikes"
+Survey-based model,Optimised: lowest bill (time-of-use),2391.5,23:15,14560.0,0.04,165.44,"linear program, minimise the electricity bill under the 17-23 h peak tariff"
+Survey-based model,"Optimised: lowest bill, peak capped",1691.6,03:15,14201.0,0.04,171.59,"linear program, lowest bill with load held within 5 % of the lowest possible peak"
+Agent model,Uncontrolled,2405.9,21:30,14969.0,0.14,174.78,simulated: full measured power from plug-in
+Agent model,Timer from 23:00,2472.0,23:00,14647.0,6.19,149.97,simulated: charging held until the 17-23 h peak tariff ends
+Agent model,"Spread rule, full energy",1797.0,02:00,14334.0,0.14,170.42,simulated: spread rule that switches to full power when the taper needs all the time left; no communication
+Agent model,Optimised: lowest Dhaka peak,1573.2,01:30,14244.0,0.14,171.59,"linear program, minimise the highest 15-min load"
+Agent model,Optimised: fill the national night valley,2239.5,01:45,13408.0,0.14,167.22,"linear program, minimise the highest national demand including easy bikes"
+Agent model,Optimised: lowest bill (time-of-use),2330.2,23:15,14478.0,0.14,164.17,"linear program, minimise the electricity bill under the 17-23 h peak tariff"
+Agent model,"Optimised: lowest bill, peak capped",1651.9,01:00,14215.0,0.14,170.41,"linear program, lowest bill with load held within 5 % of the lowest possible peak"

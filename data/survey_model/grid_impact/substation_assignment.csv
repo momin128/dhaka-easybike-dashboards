@@ -1,0 +1,32 @@
+osm_id,name,operator,voltage,lat,lon,peak_MW_2M,thanas,peak_MW_1M
+way/337949519,DESCO,,,23.7787077,90.3764871,262.95,Kafrul; Mirpur (Dhaka); Sher-E-Bangla Nagar,131.475
+way/719480507,,,,23.8172989,90.435922,224.3,Badda; Bhatara; Cantonment; Khilkhet,112.15
+way/1112189074,33/11kV Grid Substation DPDC C15,DPDC,11000,23.7298796,90.4467599,212.67,Jatrabari; Sabujbagh,106.335
+way/147998681,Mirpur 132/33 kV substation,PGCB,230000;132000;33000,23.8303074,90.359787,200.44,Pallabi; Shah Ali,100.22
+way/1506997506,1-D-3 lalmatia 33KV substation,,33000,23.751482,90.3712149,139.54999999999998,Dhanmondi; Mohammadpur (Dhaka),69.77499999999999
+way/323229566,Kamrangirchar KV Greed Center,Power Grid Company of Bangladesh Limited (PGCB),132000,23.7234374,90.3719171,126.93,Hazaribagh; Kamrangir Char,63.465
+way/1571001021,"132kV RSS, Motijheel, Dhaka Metro Rail Project",,132000,23.7240931,90.4249291,112.67,Kotwali (Dhaka); Motijheel; Paltan; Sutrapur,56.335
+way/147998719,ডেসকো,PGCB,132000,23.872711,90.3790791,106.81,Turag; Uttara,53.405
+way/147998704,Kallyanpur 132/33kV Grid Station,Power Grid Company of Bangladesh Limited (PGCB),132000,23.7819808,90.3475948,94.52000000000001,Adabor; Darus Salam,47.260000000000005
+way/316539653,"Shympur_Substation,_DPDC",,132000,23.6763396,90.4460579,94.01,Kadamtali,47.005
+node/7424249966,PDB Power Station,,,23.8457784,90.4147646,89.61,Biman Bandar Thana; Dakshinkhan,44.805
+way/1060033809,Aftabnagar 132/33/11 kV Grid Substation DESCO,Dhaka Electricity Supply Company Limited(DESCO),132000;33000;11000,23.7699518,90.4565872,84.38,Khilgaon,42.19
+way/316539663,Mogbazar 132/33/11 kV Grid Substation,DPDC,132000,23.7542762,90.4012184,83.28,Ramna; Tejgaon,41.64
+way/1382537095,,,,23.7131573,90.3903964,66.28,Bangshal; Chalk Bazar,33.14
+way/316539660,Ullon 132/33 kV Grid Substation,DPDC,132000,23.762776,90.4149299,65.88,Tejgaon Ind. Area; Rampura,32.94
+way/369339774,"DESCO Sales & Distribution Division, Gulshan",Dhaka Electric Supply Company Limited,,23.7799032,90.417605,65.31,Gulshan,32.655
+way/1459132331,,,,23.7328299,90.4822075,61.79,Demra,30.895
+way/1570688117,Dr. M.A. Rashid Hall Electrical Substation,,,23.7259113,90.3897036,41.22,Lalbagh,20.61
+way/147998642,Hasnabad,Power Grid Company of Bangladesh Limited (PGCB),230000;132000,23.6810929,90.4278918,38.52,Shyampur,19.26
+way/222334017,Maniknagar 230/132 kV Grid Substation,PGCB,230000,23.7217885,90.4356511,31.09,Gendaria,15.545
+way/148114245,Tongi,,230000;132000,23.8977892,90.4133653,27.96,Uttar Khan,13.98
+way/1146061800,,,,23.7369316,90.3935323,25.32,Kalabagan,12.66
+way/1568555461,,,,23.7269828,90.3919526,14.13,Shahbagh,7.065
+node/3357252002,Azimpur Power Substation,DESCO,,23.726982,90.3860899,12.02,New Market,6.01
+way/148002191,রামপুরা ২৩০ কেভি গ্রিড সাব স্টেশন,Power Grid Company of Bangladesh,,23.7675615,90.4324156,0.0,,0.0
+node/12850984782,"Shympur_Substation,_DPDC",DPDC,138000,23.6763892,90.4459319,0.0,,0.0
+way/147998706,Siddhirganj,,230000,23.6849847,90.5177955,0.0,,0.0
+way/957155219,Keraniganj,Power Grid Company of Bangladesh Limited (PGCB),230000;132000,23.7055229,90.343129,0.0,,0.0
+way/1042509096,,,,23.7434502,90.3424101,0.0,,0.0
+way/456595484,,,,23.7587343,90.3730392,0.0,,0.0
+way/1360040583,Kallyampur Grid Station,,132000,23.7819808,90.3475948,0.0,,0.0

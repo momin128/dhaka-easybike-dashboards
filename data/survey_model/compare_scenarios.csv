@@ -1,0 +1,8 @@
+scenario,peak_2M_MW,peak_1M_MW,peak_time,unmet_pct,cost_2M_MBDT
+uncontrolled,2281.6,1140.8,23:13,0.08,174.04
+timer_from_23h,2366.3,1183.2,01:01,5.0,153.32
+faster_8h_chargers,2832.8,1416.4,22:22,-0.09,177.48
+solar_hubs_30pct,1597.1,798.6,23:13,0.08,170.2
+midday_topup_20pct,2255.4,1127.7,21:59,0.06,173.99
+outage_00-02,2281.6,1140.8,23:13,5.29,165.62
+hot_season,2394.5,1197.2,21:59,2.13,202.94

@@ -1,0 +1,1 @@
+**Fig. 5.** Highest 11 kV line loading (top) and lowest DT voltage at the 0.4 kV side (bottom) on three rebuilt DPDC feeders, 17:00–09:00, without easy-bikes, uncontrolled and coordinated (2 million fleet). Dashed lines: 100 % loading; 0.95 and 0.90 pu.

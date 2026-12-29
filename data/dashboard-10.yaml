@@ -1,0 +1,62 @@
+header:
+  tab: "EV charging"
+  title: "Charging in the agent model (MATSim ev contrib)"
+  description: "One garage charger per parking link, one plug per vehicle, 1.6 kW plug cap (assumption, above the 1.13 kW peak of Fattah 2018). Battery-side power follows Fattah's measured curve by state of charge; grid = battery / 0.80. Full fleet = sample x100."
+layout:
+  row1:
+    - type: "line"
+      title: "Plug-in time: simulated return home vs survey arrivals (% of vehicles per 30 min)"
+      description: "Survey = mean of the two arrival curves in Awal et al. 2019 (src/easybike_survey_model.py)."
+      dataset: "matsim/plugin_compare.csv"
+      x: "time"
+      columns: ["Agent model plug-in (%)", "Survey arrivals (%)"]
+      xAxisName: "Time of day"
+      yAxisName: "% of vehicles"
+    - type: "bar"
+      title: "State of charge at plug-in (simulated vehicles)"
+      dataset: "matsim/soc_at_plugin.csv"
+      x: "soc_at_plug_in_pct"
+      columns: ["easybikes"]
+      xAxisName: "State of charge (%)"
+      yAxisName: "Easy bikes (1 % sample)"
+  row2:
+    - type: "map"
+      title: "Charging peak per thana, agent model (MW, full fleet)"
+      height: 12
+      center: [90.41, 23.78]
+      zoom: 10.6
+      shapes:
+        file: "dash/thanas.geojson"
+        join: "thana"
+      datasets:
+        t: "matsim/thanas_agent.csv"
+      display:
+        fill:
+          dataset: "t"
+          columnName: "peak_MW_full_fleet"
+          join: "thana"
+          colorRamp:
+            ramp: "Viridis"
+            steps: 6
+    - type: "map"
+      title: "Vehicles whose battery ran empty during the day (% per thana)"
+      height: 12
+      center: [90.41, 23.78]
+      zoom: 10.6
+      shapes:
+        file: "dash/thanas.geojson"
+        join: "thana"
+      datasets:
+        t: "matsim/thanas_agent.csv"
+      display:
+        fill:
+          dataset: "t"
+          columnName: "ran_empty_pct"
+          join: "thana"
+          colorRamp:
+            ramp: "Viridis"
+            steps: 6
+  row3:
+    - type: "csv"
+      title: "Per thana (agent model)"
+      dataset: "matsim/thanas_agent.csv"

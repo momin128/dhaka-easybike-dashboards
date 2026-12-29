@@ -1,0 +1,29 @@
+header:
+  tab: "Uncertainty"
+  title: "How sure are the numbers?"
+  description: "20,000 Monte Carlo draws over fleet, energy per vehicle, charger efficiency, share charging and plug-in timing (seed 20261219)."
+layout:
+  row1:
+    - type: "bar"
+      title: "Distribution of the peak, 2 million central (% of draws)"
+      dataset: "dash/peak_hist.csv"
+      x: "Peak (MW)"
+      columns: ["Share of draws (%)"]
+      xAxisName: "Peak (MW)"
+      yAxisName: "% of draws"
+    - type: "bar"
+      title: "Distribution of the peak, 1 million central (% of draws)"
+      dataset: "dash/peak_hist_1M.csv"
+      x: "Peak (MW)"
+      columns: ["Share of draws (%)"]
+      xAxisName: "Peak (MW)"
+      yAxisName: "% of draws"
+  row2:
+    - type: "bar"
+      title: "What drives the peak (Spearman rank correlation)"
+      description: "With a tapering charge curve the peak follows fleet size and how many charge at once, not energy per vehicle"
+      dataset: "dash/drivers.csv"
+      x: "Input"
+      columns: ["Rank correlation with peak"]
+      xAxisName: "Input"
+      yAxisName: "rho"

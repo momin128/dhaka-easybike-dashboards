@@ -1,0 +1,11 @@
+Indicator,Value
+Easy bikes simulated (1 % sample),18000
+Easy bikes represented,1800000
+Trips per easy bike per day (mean),26.7
+"Trip length, mean (km)",3.82
+"Trip length, median (km)",2.91
+"Distance per easy bike per day, mean (km)",101.9
+"Distance per easy bike per day, 5-95 % (km)",69-151
+"Driving time per easy bike per day, mean (h)",5.9
+Average driving speed (km/h),17.3
+"Easy-bike km per day, full fleet (million km)",183.2

@@ -1,0 +1,4 @@
+scenario,kW_per_vehicle_at_peak,feeders_over_20pct,feeders_over_50pct,vehicles_hostable_at_20pct_all_feeders,feeders
+Uncontrolled,1.323,403,79,700690,651
+Spread rule in each charger,0.971,304,43,954767,651
+Optimised: lowest Dhaka peak,0.895,268,36,1035898,651

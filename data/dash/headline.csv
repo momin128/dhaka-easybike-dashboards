@@ -1,0 +1,12 @@
+Result,2 million vehicles,1 million vehicles
+"Night peak, uncontrolled (MW)",2281.6,1140.8
+"Same energy at constant power, energy over 11 h 21:00-08:00 (MW)",1525.1,762.6
+"Same energy at constant power, plug-in spread 21:00-24:00 (MW)",1780.8,890.4
+"Same energy at constant power, surveyed plug-in times (MW)",1673.6,836.8
+"Peak, 5th percentile (MW)",797.5,651.0
+"Peak, median (MW)",1518.1,1132.3
+"Peak, 95th percentile (MW)",2173.2,1830.7
+Energy per night (MWh),16776.0,8388.0
+Share of national demand at 01:00 (%),18.2,9.1
+DPDC feeders above 20 % of transformer capacity,403.0,126.0
+DPDC feeders above 50 % of transformer capacity,79.0,5.0

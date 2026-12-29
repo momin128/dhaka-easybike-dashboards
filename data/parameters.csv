@@ -1,0 +1,12 @@
+parameter,central,low,high,unit,source
+fleet,2000000.0,500000.0,2000000.0,vehicles,"CPD 2025, Electric Three-Wheelers in Urban Transport Networks (raw/reports/CPD_2026_...pdf): 0.5-1 million rickshaws in operation (city corporations, sec. 4.7.1); about 2 million E3Ws inside Dhaka (Table 3). Central value 2 million = CPD Table 3"
+kwh,7.0,4.0,12.0,kWh from the grid per vehicle per night,"CPD 2025, Electric Three-Wheelers in Urban Transport Networks (raw/reports/CPD_2026_...pdf): 10-12 kWh per full charge (p. 15, Rangpur); batteries 48 V 58-120 Ah (rickshaw) to 60 V 120 Ah (easy-bike) = 2.8-7.2 kWh (Table 7). Central 7 kWh = ~5.5 kWh battery / 0.8 charger+battery efficiency = ASSUMPTION"
+hours,11.0,10.0,13.0,h per full charge,"CPD 2025, Electric Three-Wheelers in Urban Transport Networks (raw/reports/CPD_2026_...pdf): 10-12 h (p. 32) and 12-13 h (p. 15)"
+share,0.9,0.8,1.0,share of fleet charging on a given night,ASSUMPTION
+start_from,21.0,21.0,21.0,"h, earliest garage plug-in","CPD 2025, Electric Three-Wheelers in Urban Transport Networks (raw/reports/CPD_2026_...pdf): charging mostly after 9 PM (p. 32, Khulna)"
+start_to,24.0,23.0,25.0,"h, latest plug-in (uniform spread)",ASSUMPTION
+depart,8.0,7.0,9.0,"h next morning, vehicle leaves the garage",ASSUMPTION
+tariff_flat,9.62,9.62,9.62,BDT/kWh,"CPD 2025, Electric Three-Wheelers in Urban Transport Networks (raw/reports/CPD_2026_...pdf): tariffs BDT 9.62 per unit flat to 12.14 per unit peak (p. 34, Figure 20)"
+tariff_peak,12.14,12.14,12.14,BDT/kWh,"CPD 2025, Electric Three-Wheelers in Urban Transport Networks (raw/reports/CPD_2026_...pdf): p. 34, Figure 20; peak window 17:00-23:00 = ASSUMPTION"
+solar_share,0.3,0.3,0.3,share of fleet moved to daytime hubs (scenario),ASSUMPTION (scenario)
+heat_factor,1.2,1.2,1.2,"energy multiplier, hot season / aged batteries (scenario)",ASSUMPTION (scenario)

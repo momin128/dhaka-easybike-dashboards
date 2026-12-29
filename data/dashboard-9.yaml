@@ -1,0 +1,24 @@
+header:
+  tab: "Agent model"
+  title: "Agent model: 18,000 simulated easy bikes on Dhaka's streets (MATSim)"
+  description: "Synthetic, not validated. 1 % sample of 1.8 million easy bikes charging per day (2 million, CPD 2025 Table 3, x 0.9 plugged in, Awal et al. 2019), scaled x100. Each vehicle leaves its garage 06:00-08:00, makes about 25 short trips on OpenStreetMap roads (no trunk or motorway), returns 19:00-22:00 (survey times, Awal et al. 2019) and charges overnight with the measured curve (Fattah 2018). Driving 0.0785 kWh/km from the battery (assumption: 9.32 kWh/day at the meter x 0.80 / 95 km). Battery 8.4 kWh (5 x 12 V x 140 Ah, Fattah 2018). src/matsim_build_plans.py, src/BuildDhakaScenario.java, src/RunDhakaEasybike.java, src/matsim_analysis.py."
+layout:
+  row1:
+    - type: "csv"
+      title: "Run summary"
+      dataset: "matsim/run_info.csv"
+      showAllRows: true
+      width: 1
+    - type: "line"
+      title: "Grid charging load: agent model vs survey-based model (MW, 2 million vehicles)"
+      description: "Agent model: plug-in when each simulated vehicle actually gets home, charge until it leaves; grid = battery / 0.80. Survey-based model: Charging demand tab. Day shown from 12:00 to 12:00."
+      dataset: "matsim/charging_compare.csv"
+      x: "time"
+      columns: ["Agent model (MATSim)", "Survey-based model"]
+      xAxisName: "Time of day"
+      yAxisName: "MW"
+      width: 2
+  row2:
+    - type: "text"
+      title: "What the agent model adds and what it cannot say"
+      file: "matsim/md_agent_model.md"

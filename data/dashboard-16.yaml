@@ -1,0 +1,20 @@
+header:
+  tab: "Calibration"
+  title: "Calibration against measured feeder load (code ready, tested on synthetic data)"
+  description: "src/calibrate_feeder.py. Runs as soon as measured feeder load is available. The agent model is checked against the survey."
+layout:
+  row1:
+    - type: "text"
+      title: "Example fit and recovery test"
+      file: "dash/md_calibration_fig.md"
+  row2:
+    - type: "csv"
+      title: "Recovery test: how well the calibration finds the true easy-bike load"
+      dataset: "calibration/dash_recovery.csv"
+    - type: "csv"
+      title: "Agent model against the survey and published data (consistency check, not validation)"
+      dataset: "calibration/agent_consistency.csv"
+  row3:
+    - type: "text"
+      title: "Method and results"
+      file: "calibration/md_calibration.md"

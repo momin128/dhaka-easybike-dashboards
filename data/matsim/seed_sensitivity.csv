@@ -1,0 +1,4 @@
+plans seed,agent peak (MW),peak time,energy (MWh),plugged in by 22:00 (%),batteries run empty (%),RMSE 17-09 h vs survey (MW),largest 15-min gap (MW),gap time,correlation,agent at 22:00 (MW),survey at 22:00 (MW)
+20261226 (paper),2254,22:00,16447,97.7,38.6,72,169,06:15,0.998,2247,2262
+20261227,2252,22:00,16452,97.6,38.9,72,173,06:15,0.998,2245,2262
+20261228,2252,22:00,16468,97.6,39.3,73,175,06:15,0.998,2246,2262

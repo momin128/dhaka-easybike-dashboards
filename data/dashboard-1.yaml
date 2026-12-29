@@ -1,0 +1,17 @@
+header:
+  tab: "Overview"
+  title: "Dhaka: night-time charging load of battery three-wheelers (easy bikes)"
+  description: "Main results use plug-in and unplug times from a survey of more than 200 easy bikes (Awal et al. 2019) and a measured lead-acid charge curve (Fattah 2018). Fleet 2 million (CPD 2025 Table 3) with 1 million for comparison. For the same energy, energy-based estimates at constant power give 1,525-1,781 MW instead of 2,282 MW (paper Section V-A)."
+layout:
+  row1:
+    - type: "csv"
+      title: "Headline results"
+      description: "Percentiles from 20,000 Monte Carlo draws"
+      dataset: "dash/headline.csv"
+    - type: "csv"
+      title: "Inputs and sources"
+      dataset: "dash/inputs.csv"
+  row2:
+    - type: "text"
+      title: "Study framework (paper Fig. 1)"
+      file: "dash/md_overview.md"

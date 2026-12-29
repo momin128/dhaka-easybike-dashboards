@@ -1,0 +1,6 @@
+input,assumed_timing,survey_based
+Plug-in times,uniform 21:00-24:00 (ASSUMPTION),"survey: 20 % by 20:00, all by 22:00 (Awal 2019)"
+Unplug,all at 08:00 (ASSUMPTION),"survey: 40 % 06-07, 30 % 07-08, rest by 08:00"
+Charge profile,constant 0.64 kW,"measured lead-acid taper, about 1.25 kW falling to 0.55 kW AC (Fattah 2018)"
+Energy per vehicle-night,7 kWh (ASSUMPTION),9.32 kWh (survey via Das 2025)
+Fleet,2 M (1 M comparison),2 M (1 M comparison)

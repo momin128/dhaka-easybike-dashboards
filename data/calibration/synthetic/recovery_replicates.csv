@@ -1,0 +1,721 @@
+case,replicate,parameter,p5,median,p95,truth,acceptance,inside_90pct,error_pct,width_pct
+"Control feeder, 28 days",0,Easy bikes charging per night on the feeder(s),2680.9564,2855.059,3034.0723,2803.4643,0.2416,True,1.8404,12.5957
+"Control feeder, 28 days",0,kWh from the grid per vehicle-night,10.2224,10.3824,10.5517,10.4154,0.2416,True,-0.3165,3.1621
+"Control feeder, 28 days",0,Easy-bike energy per night (kWh),27874.798,29656.7623,31354.6628,29199.1111,0.2416,True,1.5673,11.9177
+"Control feeder, 28 days",0,"Arrival mix (0 = EICT table, 1 = later table)",0.3525,0.4579,0.5675,0.4709,0.2416,True,-2.7741,45.6429
+"Control feeder, 28 days",0,Shift of plug-in times (h),-0.6582,-0.5768,-0.4976,-0.5935,0.2416,True,2.8148,27.068
+"Control feeder, 28 days",0,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3400.2087,3612.8547,3824.7207,3546.0257,0.2416,True,1.8846,11.9715
+"Control feeder, 28 days",1,Easy bikes charging per night on the feeder(s),2877.6429,3029.2857,3176.7807,3031.4873,0.2477,True,-0.0726,9.8677
+"Control feeder, 28 days",1,kWh from the grid per vehicle-night,7.8823,7.9889,8.0982,8.0628,0.2477,True,-0.9163,2.6775
+"Control feeder, 28 days",1,Easy-bike energy per night (kWh),22884.5736,24208.524,25502.181,24442.2816,0.2477,True,-0.9564,10.7093
+"Control feeder, 28 days",1,"Arrival mix (0 = EICT table, 1 = later table)",0.082,0.1829,0.2806,0.1877,0.2477,True,-2.5384,105.7781
+"Control feeder, 28 days",1,Shift of plug-in times (h),0.6967,0.7443,0.7955,0.7158,0.2477,True,3.9816,13.805
+"Control feeder, 28 days",1,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3614.5362,3812.6075,3983.2322,3809.5209,0.2477,True,0.081,9.6783
+"Control feeder, 28 days",2,Easy bikes charging per night on the feeder(s),2082.8424,2278.5388,2457.4657,2452.0529,0.1971,True,-7.0763,15.2779
+"Control feeder, 28 days",2,kWh from the grid per vehicle-night,9.1831,9.3422,9.4979,9.4288,0.1971,True,-0.918,3.3388
+"Control feeder, 28 days",2,Easy-bike energy per night (kWh),19434.1508,21298.5426,23010.5846,23119.8118,0.1971,False,-7.8775,15.4691
+"Control feeder, 28 days",2,"Arrival mix (0 = EICT table, 1 = later table)",0.568,0.778,0.9459,0.7476,0.1971,True,4.0598,50.5417
+"Control feeder, 28 days",2,Shift of plug-in times (h),-0.3296,-0.1662,-0.0273,-0.221,0.1971,True,24.8019,136.7864
+"Control feeder, 28 days",2,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2628.2141,2880.9773,3108.4331,3093.0565,0.1971,True,-6.8566,15.5257
+"Control feeder, 28 days",3,Easy bikes charging per night on the feeder(s),1698.4495,1858.2018,2010.7632,1969.3934,0.2412,True,-5.646,15.8584
+"Control feeder, 28 days",3,kWh from the grid per vehicle-night,8.6304,8.8131,8.9951,9.0268,0.2412,False,-2.3676,4.04
+"Control feeder, 28 days",3,Easy-bike energy per night (kWh),14867.0011,16369.4443,17875.4822,17777.3663,0.2412,True,-7.9197,16.9231
+"Control feeder, 28 days",3,"Arrival mix (0 = EICT table, 1 = later table)",0.3881,0.5409,0.7669,0.4947,0.2412,True,9.3462,76.5802
+"Control feeder, 28 days",3,Shift of plug-in times (h),0.2622,0.3835,0.5488,0.3216,0.2412,True,19.2664,89.1377
+"Control feeder, 28 days",3,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2150.9204,2344.1388,2533.9281,2486.3904,0.2412,True,-5.7212,15.4042
+"Control feeder, 28 days",4,Easy bikes charging per night on the feeder(s),1392.4351,1545.1691,1699.9131,1502.2011,0.2247,True,2.8603,20.4685
+"Control feeder, 28 days",4,kWh from the grid per vehicle-night,8.01,8.222,8.4285,8.5206,0.2247,False,-3.5041,4.9123
+"Control feeder, 28 days",4,Easy-bike energy per night (kWh),11337.8949,12705.4183,14126.0482,12799.6628,0.2247,True,-0.7363,21.783
+"Control feeder, 28 days",4,"Arrival mix (0 = EICT table, 1 = later table)",0.0065,0.0705,0.2181,0.1385,0.2247,True,-49.0858,152.824
+"Control feeder, 28 days",4,Shift of plug-in times (h),-0.3161,-0.2372,-0.1465,-0.2387,0.2247,True,0.6371,71.0469
+"Control feeder, 28 days",4,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1759.1107,1956.9757,2146.6272,1902.3878,0.2247,True,2.8694,20.37
+"Control feeder, 28 days",5,Easy bikes charging per night on the feeder(s),1277.6294,1508.1591,1705.1292,1705.5479,0.158,False,-11.5733,25.0652
+"Control feeder, 28 days",5,kWh from the grid per vehicle-night,10.7828,11.265,13.0339,11.7222,0.158,True,-3.9003,19.204
+"Control feeder, 28 days",5,Easy-bike energy per night (kWh),15703.4909,17255.948,18877.4541,19992.8561,0.158,False,-13.6894,15.8755
+"Control feeder, 28 days",5,"Arrival mix (0 = EICT table, 1 = later table)",0.0542,0.2021,0.369,0.2873,0.158,True,-29.6683,109.5716
+"Control feeder, 28 days",5,Shift of plug-in times (h),0.1664,0.2787,0.3861,0.2771,0.158,True,0.5559,79.2983
+"Control feeder, 28 days",5,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1796.6749,1986.008,2194.7052,2275.1155,0.158,False,-12.7074,17.4949
+"Control feeder, 28 days",6,Easy bikes charging per night on the feeder(s),2052.6401,2239.3579,2423.9685,2342.3036,0.2491,True,-4.3951,15.8531
+"Control feeder, 28 days",6,kWh from the grid per vehicle-night,10.0961,10.2795,10.4721,10.4034,0.2491,True,-1.1916,3.6138
+"Control feeder, 28 days",6,Easy-bike energy per night (kWh),21179.0117,23010.0146,24822.6347,24367.9862,0.2491,True,-5.5728,14.9525
+"Control feeder, 28 days",6,"Arrival mix (0 = EICT table, 1 = later table)",0.1253,0.2511,0.377,0.2978,0.2491,True,-15.6988,84.5204
+"Control feeder, 28 days",6,Shift of plug-in times (h),-0.6638,-0.5783,-0.4951,-0.5249,0.2491,True,-10.1889,32.1339
+"Control feeder, 28 days",6,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2608.6278,2837.7694,3062.3205,2968.5497,0.2491,True,-4.4055,15.2833
+"Control feeder, 28 days",7,Easy bikes charging per night on the feeder(s),1291.9028,1478.0782,1646.401,1678.0623,0.2302,False,-11.9176,21.1255
+"Control feeder, 28 days",7,kWh from the grid per vehicle-night,11.2052,11.7009,12.9633,11.2639,0.2302,True,3.8797,15.6075
+"Control feeder, 28 days",7,Easy-bike energy per night (kWh),15751.9884,17407.7273,19070.7092,18901.5623,0.2302,True,-7.9032,17.5579
+"Control feeder, 28 days",7,"Arrival mix (0 = EICT table, 1 = later table)",0.2808,0.4887,0.6816,0.6429,0.2302,True,-23.9913,62.3352
+"Control feeder, 28 days",7,Shift of plug-in times (h),-0.9637,-0.8071,-0.6458,-0.6068,0.2302,False,-33.0058,52.3876
+"Control feeder, 28 days",7,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1821.3389,1998.7672,2203.7498,2137.66,0.2302,True,-6.4974,17.8892
+"Control feeder, 28 days",8,Easy bikes charging per night on the feeder(s),1653.9311,1860.1372,2020.7862,1918.1319,0.1331,True,-3.0235,19.1256
+"Control feeder, 28 days",8,kWh from the grid per vehicle-night,10.7336,11.0167,12.1362,11.2522,0.1331,True,-2.0932,12.4651
+"Control feeder, 28 days",8,Easy-bike energy per night (kWh),19119.2774,20592.8075,22161.2808,21583.2092,0.1331,True,-4.5888,14.0943
+"Control feeder, 28 days",8,"Arrival mix (0 = EICT table, 1 = later table)",0.0708,0.2695,0.489,0.2174,0.1331,True,23.9489,192.3072
+"Control feeder, 28 days",8,Shift of plug-in times (h),0.8992,1.003,1.1325,0.9675,0.1331,True,3.6698,24.1161
+"Control feeder, 28 days",8,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2274.7687,2433.9002,2622.357,2522.0974,0.1331,True,-3.497,13.7817
+"Control feeder, 28 days",9,Easy bikes charging per night on the feeder(s),1261.216,1420.7777,1582.9324,1641.2512,0.2244,False,-13.4333,19.6019
+"Control feeder, 28 days",9,kWh from the grid per vehicle-night,9.2571,9.431,9.6135,9.3077,0.2244,True,1.3251,3.8292
+"Control feeder, 28 days",9,Easy-bike energy per night (kWh),11883.5608,13413.1518,14944.1628,15276.2116,0.2244,False,-12.1958,20.0351
+"Control feeder, 28 days",9,"Arrival mix (0 = EICT table, 1 = later table)",0.0076,0.0767,0.2184,0.0499,0.2244,True,53.7984,422.7879
+"Control feeder, 28 days",9,Shift of plug-in times (h),-0.5539,-0.4692,-0.3776,-0.4373,0.2244,True,-7.2832,40.3188
+"Control feeder, 28 days",9,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1612.6508,1796.493,2005.9167,2072.4779,0.2244,False,-13.3167,18.9756
+"Control feeder, 28 days",10,Easy bikes charging per night on the feeder(s),1396.4217,1544.6458,1707.3998,1737.4807,0.1742,False,-11.0985,17.8982
+"Control feeder, 28 days",10,kWh from the grid per vehicle-night,9.6142,9.9526,10.2405,10.1432,0.1742,True,-1.8789,6.1744
+"Control feeder, 28 days",10,Easy-bike energy per night (kWh),13869.6367,15353.22,16971.4697,17623.6541,0.1742,False,-12.8829,17.6004
+"Control feeder, 28 days",10,"Arrival mix (0 = EICT table, 1 = later table)",0.5077,0.9289,0.9936,0.9177,0.1742,True,1.2233,52.9483
+"Control feeder, 28 days",10,Shift of plug-in times (h),0.6336,0.9798,1.09,0.9629,0.1742,True,1.7471,47.4035
+"Control feeder, 28 days",10,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1761.1412,1955.8757,2161.378,2198.8228,0.1742,False,-11.049,18.2023
+"Control feeder, 28 days",11,Easy bikes charging per night on the feeder(s),1934.1148,2121.8844,2316.878,2210.3121,0.2398,True,-4.0007,17.3172
+"Control feeder, 28 days",11,kWh from the grid per vehicle-night,10.0233,10.2187,10.419,10.2533,0.2398,True,-0.3373,3.8599
+"Control feeder, 28 days",11,Easy-bike energy per night (kWh),19840.5082,21684.3911,23615.9641,22662.9801,0.2398,True,-4.318,16.6591
+"Control feeder, 28 days",11,"Arrival mix (0 = EICT table, 1 = later table)",0.1931,0.3305,0.4559,0.2126,0.2398,True,55.4432,123.6006
+"Control feeder, 28 days",11,Shift of plug-in times (h),-0.8193,-0.7227,-0.6289,-0.8359,0.2398,False,13.5483,22.777
+"Control feeder, 28 days",11,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2443.4569,2679.9628,2928.7053,2793.1461,0.2398,True,-4.0522,17.3728
+"Control feeder, 28 days",12,Easy bikes charging per night on the feeder(s),1674.0165,1904.7941,2102.2653,2265.8012,0.1692,False,-15.9329,18.9005
+"Control feeder, 28 days",12,kWh from the grid per vehicle-night,11.0291,11.5542,13.0328,11.1226,0.1692,True,3.8809,18.0149
+"Control feeder, 28 days",12,Easy-bike energy per night (kWh),20627.3401,22211.7289,23742.5105,25201.5705,0.1692,False,-11.8637,12.361
+"Control feeder, 28 days",12,"Arrival mix (0 = EICT table, 1 = later table)",0.0044,0.0554,0.1889,0.2384,0.1692,False,-76.7473,77.3887
+"Control feeder, 28 days",12,Shift of plug-in times (h),0.6233,0.6785,0.7419,0.7208,0.1692,True,-5.8736,16.4517
+"Control feeder, 28 days",12,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2364.852,2558.0489,2746.7339,2927.5562,0.1692,False,-12.6217,13.0444
+"Control feeder, 28 days",13,Easy bikes charging per night on the feeder(s),3089.0659,3267.6393,3433.5645,3486.2323,0.2498,False,-6.2702,9.8817
+"Control feeder, 28 days",13,kWh from the grid per vehicle-night,7.989,8.1201,8.2469,8.3159,0.2498,False,-2.3548,3.1015
+"Control feeder, 28 days",13,Easy-bike energy per night (kWh),24925.6807,26534.7068,28052.9855,28991.2214,0.2498,False,-8.4733,10.7871
+"Control feeder, 28 days",13,"Arrival mix (0 = EICT table, 1 = later table)",0.4956,0.6159,0.7382,0.6727,0.2498,True,-8.4409,36.0729
+"Control feeder, 28 days",13,Shift of plug-in times (h),-0.1372,-0.0581,0.0254,-0.1049,0.2498,True,44.5739,155.1263
+"Control feeder, 28 days",13,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3905.8719,4120.584,4326.7657,4394.9519,0.2498,False,-6.2428,9.5768
+"Control feeder, 28 days",14,Easy bikes charging per night on the feeder(s),2208.8591,2362.2648,2517.9242,2588.81,0.2297,False,-8.7509,11.9385
+"Control feeder, 28 days",14,kWh from the grid per vehicle-night,10.0242,10.2115,10.4204,10.3428,0.2297,True,-1.2692,3.8306
+"Control feeder, 28 days",14,Easy-bike energy per night (kWh),22606.6251,24128.8308,25718.9818,26775.568,0.2297,False,-9.8849,11.6239
+"Control feeder, 28 days",14,"Arrival mix (0 = EICT table, 1 = later table)",0.7873,0.9287,0.993,0.898,0.2297,True,3.4239,22.9025
+"Control feeder, 28 days",14,Shift of plug-in times (h),0.9703,1.0742,1.152,0.9852,0.2297,True,9.0354,18.4378
+"Control feeder, 28 days",14,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2804.0657,3000.8279,3186.6757,3283.9277,0.2297,False,-8.6208,11.651
+"Control feeder, 28 days",15,Easy bikes charging per night on the feeder(s),2007.6473,2170.9846,2341.4322,2399.7573,0.244,False,-9.5332,13.9091
+"Control feeder, 28 days",15,kWh from the grid per vehicle-night,10.3456,10.5215,10.7007,10.4283,0.244,True,0.8942,3.4054
+"Control feeder, 28 days",15,Easy-bike energy per night (kWh),21182.3507,22842.9965,24553.4302,25025.3206,0.244,False,-8.7205,13.4707
+"Control feeder, 28 days",15,"Arrival mix (0 = EICT table, 1 = later table)",0.4289,0.5714,0.7117,0.6413,0.244,True,-10.9014,44.0923
+"Control feeder, 28 days",15,Shift of plug-in times (h),-0.9564,-0.8609,-0.7561,-0.8141,0.244,True,-5.74,24.5991
+"Control feeder, 28 days",15,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2560.2172,2774.4187,2975.1006,3043.512,0.244,False,-8.8415,13.6317
+"Control feeder, 28 days",16,Easy bikes charging per night on the feeder(s),1947.6288,2108.5647,2277.604,2069.979,0.2421,True,1.8641,15.941
+"Control feeder, 28 days",16,kWh from the grid per vehicle-night,9.4304,9.6074,9.7903,9.7708,0.2421,True,-1.6717,3.6832
+"Control feeder, 28 days",16,Easy-bike energy per night (kWh),18637.7918,20259.5852,21967.5731,20225.301,0.2421,True,0.1695,16.4634
+"Control feeder, 28 days",16,"Arrival mix (0 = EICT table, 1 = later table)",0.146,0.3285,0.482,0.3536,0.2421,True,-7.1106,95.0268
+"Control feeder, 28 days",16,Shift of plug-in times (h),0.0974,0.2248,0.3472,0.1594,0.2421,True,41.0335,156.6771
+"Control feeder, 28 days",16,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2463.1115,2669.945,2887.6933,2619.4657,0.2421,True,1.9271,16.2087
+"Control feeder, 28 days",17,Easy bikes charging per night on the feeder(s),3110.0601,3491.8008,3750.1137,3795.8794,0.1379,False,-8.0108,16.8618
+"Control feeder, 28 days",17,kWh from the grid per vehicle-night,11.067,11.3635,12.7886,11.2853,0.1379,True,0.6923,15.2558
+"Control feeder, 28 days",17,Easy-bike energy per night (kWh),38162.8564,40098.6343,42103.8336,42837.742,0.1379,False,-6.3941,9.1998
+"Control feeder, 28 days",17,"Arrival mix (0 = EICT table, 1 = later table)",0.8863,0.9675,0.9968,0.9726,0.1379,True,-0.523,11.3657
+"Control feeder, 28 days",17,Shift of plug-in times (h),0.1284,0.1889,0.2456,0.1992,0.1379,True,-5.2052,58.8392
+"Control feeder, 28 days",17,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4363.5394,4606.2038,4838.0361,4908.6198,0.1379,False,-6.1609,9.6666
+"Control feeder, 28 days",18,Easy bikes charging per night on the feeder(s),2558.3032,2747.2271,2910.4351,2984.9386,0.1376,False,-7.9637,11.797
+"Control feeder, 28 days",18,kWh from the grid per vehicle-night,9.4567,9.6303,9.8001,9.8198,0.1376,False,-1.9297,3.4967
+"Control feeder, 28 days",18,Easy-bike energy per night (kWh),24460.3745,26478.4288,28142.9236,29311.6087,0.1376,False,-9.6657,12.5634
+"Control feeder, 28 days",18,"Arrival mix (0 = EICT table, 1 = later table)",0.8455,0.961,0.9971,0.8715,0.1376,True,10.2647,17.3875
+"Control feeder, 28 days",18,Shift of plug-in times (h),0.6357,0.7156,0.783,0.6288,0.1376,False,13.808,23.4272
+"Control feeder, 28 days",18,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3236.1866,3470.1146,3673.8972,3764.3258,0.1376,False,-7.8158,11.6279
+"Control feeder, 28 days",19,Easy bikes charging per night on the feeder(s),1414.5181,1588.2103,1753.5719,2042.3171,0.1936,False,-22.2349,16.6014
+"Control feeder, 28 days",19,kWh from the grid per vehicle-night,8.8038,9.1093,9.3894,9.584,0.1936,False,-4.9524,6.1098
+"Control feeder, 28 days",19,Easy-bike energy per night (kWh),12682.8945,14474.787,16113.1223,19573.5271,0.1936,False,-26.0492,17.5248
+"Control feeder, 28 days",19,"Arrival mix (0 = EICT table, 1 = later table)",0.0957,0.4778,0.9562,0.4669,0.1936,True,2.3446,184.305
+"Control feeder, 28 days",19,Shift of plug-in times (h),0.4846,0.7138,1.0569,0.6575,0.1936,True,8.5588,87.0366
+"Control feeder, 28 days",19,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1795.7783,2010.8339,2222.2124,2572.9393,0.1936,False,-21.8468,16.5738
+"Control feeder, smoothed, 28 days",0,Easy bikes charging per night on the feeder(s),2618.9545,2872.9504,3133.9263,2937.8408,0.1803,True,-2.2088,17.5289
+"Control feeder, smoothed, 28 days",0,kWh from the grid per vehicle-night,10.5588,10.7949,11.1059,10.6257,0.1803,True,1.5924,5.1482
+"Control feeder, smoothed, 28 days",0,Easy-bike energy per night (kWh),28471.1986,31075.6381,33758.729,31216.6104,0.1803,True,-0.4516,16.9382
+"Control feeder, smoothed, 28 days",0,"Arrival mix (0 = EICT table, 1 = later table)",0.0038,0.045,0.137,0.027,0.1803,True,66.3567,492.6662
+"Control feeder, smoothed, 28 days",0,Shift of plug-in times (h),-0.0496,-0.007,0.0405,0.0131,0.1803,True,-153.6213,686.8734
+"Control feeder, smoothed, 28 days",0,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3429.5418,3735.5877,4063.9567,3793.3997,0.1803,True,-1.524,16.7242
+"Control feeder, smoothed, 28 days",1,Easy bikes charging per night on the feeder(s),2109.8326,2329.8846,2548.3656,2559.1745,0.2075,False,-8.9595,17.1357
+"Control feeder, smoothed, 28 days",1,kWh from the grid per vehicle-night,8.1972,8.5602,8.8226,8.8149,0.2075,True,-2.8891,7.0949
+"Control feeder, smoothed, 28 days",1,Easy-bike energy per night (kWh),17586.6283,19939.6938,22150.4844,22558.8624,0.2075,False,-11.6104,20.2309
+"Control feeder, smoothed, 28 days",1,"Arrival mix (0 = EICT table, 1 = later table)",0.278,0.518,0.6984,0.4751,0.2075,True,9.0304,88.4905
+"Control feeder, smoothed, 28 days",1,Shift of plug-in times (h),0.8537,0.9829,1.1041,0.9243,0.2075,True,6.3445,27.0902
+"Control feeder, smoothed, 28 days",1,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2674.5196,2936.6488,3226.443,3232.8275,0.2075,False,-9.1616,17.0725
+"Control feeder, smoothed, 28 days",2,Easy bikes charging per night on the feeder(s),3221.4194,3603.6877,3905.8309,3721.8984,0.1829,True,-3.1761,18.3888
+"Control feeder, smoothed, 28 days",2,kWh from the grid per vehicle-night,11.2547,11.7775,13.125,11.8428,0.1829,True,-0.5518,15.792
+"Control feeder, smoothed, 28 days",2,Easy-bike energy per night (kWh),40280.8998,42645.8975,45166.022,44077.8654,0.1829,True,-3.2487,11.0829
+"Control feeder, smoothed, 28 days",2,"Arrival mix (0 = EICT table, 1 = later table)",0.5106,0.582,0.6581,0.6581,0.1829,False,-11.5723,22.4134
+"Control feeder, smoothed, 28 days",2,Shift of plug-in times (h),-0.7973,-0.7418,-0.6836,-0.6975,0.1829,True,-6.3482,16.3105
+"Control feeder, smoothed, 28 days",2,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4610.4915,4862.887,5164.7474,5006.8268,0.1829,True,-2.8749,11.07
+"Control feeder, smoothed, 28 days",3,Easy bikes charging per night on the feeder(s),1955.8924,2252.6729,2500.3039,2236.5744,0.2073,True,0.7198,24.3413
+"Control feeder, smoothed, 28 days",3,kWh from the grid per vehicle-night,11.0275,11.6192,12.89,11.5246,0.2073,True,0.8206,16.1614
+"Control feeder, smoothed, 28 days",3,Easy-bike energy per night (kWh),23924.2876,26369.108,28837.7283,25775.7048,0.2073,True,2.3022,19.0623
+"Control feeder, smoothed, 28 days",3,"Arrival mix (0 = EICT table, 1 = later table)",0.3568,0.5321,0.6804,0.6513,0.2073,True,-18.3065,49.688
+"Control feeder, smoothed, 28 days",3,Shift of plug-in times (h),0.9281,1.0226,1.1243,0.9968,0.2073,True,2.5889,19.6858
+"Control feeder, smoothed, 28 days",3,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2770.0022,3052.5534,3335.6713,2967.5428,0.2073,True,2.8647,19.0619
+"Control feeder, smoothed, 28 days",4,Easy bikes charging per night on the feeder(s),3097.3086,3321.6121,3535.6556,3100.5075,0.2374,True,7.1312,14.1379
+"Control feeder, smoothed, 28 days",4,kWh from the grid per vehicle-night,9.0038,9.1377,9.2735,9.1636,0.2374,True,-0.2832,2.9426
+"Control feeder, smoothed, 28 days",4,Easy-bike energy per night (kWh),28256.3848,30356.4774,32406.6884,28411.8888,0.2374,True,6.8443,14.6076
+"Control feeder, smoothed, 28 days",4,"Arrival mix (0 = EICT table, 1 = later table)",0.7971,0.8992,0.9864,0.9163,0.2374,True,-1.8658,20.6572
+"Control feeder, smoothed, 28 days",4,Shift of plug-in times (h),0.2473,0.3301,0.4051,0.3256,0.2374,True,1.39,48.486
+"Control feeder, smoothed, 28 days",4,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3907.1423,4184.7358,4462.6326,3912.0667,0.2374,True,6.97,14.1994
+"Control feeder, smoothed, 28 days",5,Easy bikes charging per night on the feeder(s),2903.9672,3143.1552,3381.3203,3294.3675,0.2015,True,-4.59,14.49
+"Control feeder, smoothed, 28 days",5,kWh from the grid per vehicle-night,9.6314,9.9017,10.1836,9.9355,0.2015,True,-0.3403,5.5571
+"Control feeder, smoothed, 28 days",5,Easy-bike energy per night (kWh),28693.1396,31096.7612,33574.2806,32731.1343,0.2015,True,-4.9933,14.9128
+"Control feeder, smoothed, 28 days",5,"Arrival mix (0 = EICT table, 1 = later table)",0.5702,0.7508,0.9246,0.8051,0.2015,True,-6.7378,44.0244
+"Control feeder, smoothed, 28 days",5,Shift of plug-in times (h),0.6284,0.7677,0.8941,0.7945,0.2015,True,-3.3776,33.4335
+"Control feeder, smoothed, 28 days",5,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3677.6828,3964.921,4265.5447,4160.017,0.2015,True,-4.6898,14.1312
+"Control feeder, smoothed, 28 days",6,Easy bikes charging per night on the feeder(s),3381.0279,3620.8783,3872.4333,3679.9409,0.131,True,-1.605,13.3536
+"Control feeder, smoothed, 28 days",6,kWh from the grid per vehicle-night,10.0816,10.2382,10.3795,10.2363,0.131,True,0.0188,2.9104
+"Control feeder, smoothed, 28 days",6,Easy-bike energy per night (kWh),34480.4728,37068.5339,39720.5431,37668.9294,0.131,True,-1.5939,13.9109
+"Control feeder, smoothed, 28 days",6,"Arrival mix (0 = EICT table, 1 = later table)",0.075,0.192,0.3041,0.3027,0.131,True,-36.5595,75.6858
+"Control feeder, smoothed, 28 days",6,Shift of plug-in times (h),-0.3717,-0.319,-0.2639,-0.2836,0.131,True,-12.4731,37.9947
+"Control feeder, smoothed, 28 days",6,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4259.8586,4589.2152,4885.8625,4657.7902,0.131,True,-1.4723,13.4399
+"Control feeder, smoothed, 28 days",7,Easy bikes charging per night on the feeder(s),2846.5301,3077.8031,3324.1669,3399.6797,0.2083,False,-9.4679,14.0495
+"Control feeder, smoothed, 28 days",7,kWh from the grid per vehicle-night,9.6852,9.8587,10.0371,9.9292,0.2083,True,-0.71,3.5445
+"Control feeder, smoothed, 28 days",7,Easy-bike energy per night (kWh),28052.3053,30322.7005,32797.4943,33756.0268,0.2083,False,-10.171,14.0573
+"Control feeder, smoothed, 28 days",7,"Arrival mix (0 = EICT table, 1 = later table)",0.2077,0.3108,0.4187,0.2168,0.2083,True,43.3902,97.3559
+"Control feeder, smoothed, 28 days",7,Shift of plug-in times (h),0.3289,0.4065,0.4782,0.3208,0.2083,False,26.7101,46.558
+"Control feeder, smoothed, 28 days",7,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3595.6006,3873.7389,4175.5153,4279.841,0.2083,False,-9.4887,13.5499
+"Control feeder, smoothed, 28 days",8,Easy bikes charging per night on the feeder(s),3439.2156,3693.4499,3956.3276,3737.8938,0.2455,True,-1.189,13.8343
+"Control feeder, smoothed, 28 days",8,kWh from the grid per vehicle-night,10.6749,10.8224,10.9788,10.7438,0.2455,True,0.7317,2.8293
+"Control feeder, smoothed, 28 days",8,Easy-bike energy per night (kWh),37336.2117,39970.2801,42687.3994,40159.2135,0.2455,True,-0.4705,13.3249
+"Control feeder, smoothed, 28 days",8,"Arrival mix (0 = EICT table, 1 = later table)",0.6391,0.7486,0.8409,0.8468,0.2455,False,-11.5981,23.8295
+"Control feeder, smoothed, 28 days",8,Shift of plug-in times (h),-1.1072,-1.0344,-0.9739,-0.9712,0.2455,False,-6.5079,13.7261
+"Control feeder, smoothed, 28 days",8,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4399.675,4738.3603,5058.2263,4786.2129,0.2455,True,-0.9998,13.7593
+"Control feeder, smoothed, 28 days",9,Easy bikes charging per night on the feeder(s),2023.549,2233.6403,2444.4567,2029.8944,0.2397,True,10.0373,20.7354
+"Control feeder, smoothed, 28 days",9,kWh from the grid per vehicle-night,10.1691,10.3941,10.6339,10.4058,0.2397,True,-0.1123,4.4673
+"Control feeder, smoothed, 28 days",9,Easy-bike energy per night (kWh),21103.9111,23205.9332,25389.4683,21122.7261,0.2397,True,9.8624,20.2888
+"Control feeder, smoothed, 28 days",9,"Arrival mix (0 = EICT table, 1 = later table)",0.702,0.8834,0.9863,0.9858,0.2397,True,-10.3876,28.839
+"Control feeder, smoothed, 28 days",9,Shift of plug-in times (h),-0.3012,-0.1684,-0.0674,-0.1451,0.2397,True,-16.107,161.2066
+"Control feeder, smoothed, 28 days",9,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2581.2027,2838.6372,3098.572,2568.4448,0.2397,False,10.5197,20.1433
+"Control feeder, smoothed, 28 days",10,Easy bikes charging per night on the feeder(s),1616.4658,1856.9188,2126.9393,2108.7281,0.2034,True,-11.9413,24.2076
+"Control feeder, smoothed, 28 days",10,kWh from the grid per vehicle-night,10.1398,10.5326,10.8848,10.3373,0.2034,True,1.8893,7.2069
+"Control feeder, smoothed, 28 days",10,Easy-bike energy per night (kWh),17040.9639,19575.3641,22251.0236,21798.5078,0.2034,True,-10.1986,23.901
+"Control feeder, smoothed, 28 days",10,"Arrival mix (0 = EICT table, 1 = later table)",0.1919,0.397,0.7863,0.3211,0.2034,True,23.6328,185.0824
+"Control feeder, smoothed, 28 days",10,Shift of plug-in times (h),-0.6375,-0.5047,-0.228,-0.5184,0.2034,True,2.6452,78.9764
+"Control feeder, smoothed, 28 days",10,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2045.2402,2346.0102,2696.3357,2667.2024,0.2034,True,-12.0423,24.4112
+"Control feeder, smoothed, 28 days",11,Easy bikes charging per night on the feeder(s),3176.0173,3384.4189,3602.0572,3368.75,0.2307,True,0.4651,12.6468
+"Control feeder, smoothed, 28 days",11,kWh from the grid per vehicle-night,8.7528,8.8937,9.0436,9.0076,0.2307,True,-1.2643,3.2284
+"Control feeder, smoothed, 28 days",11,Easy-bike energy per night (kWh),28098.3611,30099.2548,32205.5417,30344.3253,0.2307,True,-0.8076,13.5353
+"Control feeder, smoothed, 28 days",11,"Arrival mix (0 = EICT table, 1 = later table)",0.5753,0.6805,0.8252,0.6828,0.2307,True,-0.3365,36.5946
+"Control feeder, smoothed, 28 days",11,Shift of plug-in times (h),-0.569,-0.4929,-0.3881,-0.5257,0.2307,True,6.2221,34.4091
+"Control feeder, smoothed, 28 days",11,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4002.9094,4279.9398,4558.1088,4254.7093,0.2307,True,0.593,13.0491
+"Control feeder, smoothed, 28 days",12,Easy bikes charging per night on the feeder(s),1718.3319,1984.5804,2262.1681,2094.547,0.2351,True,-5.2501,25.9644
+"Control feeder, smoothed, 28 days",12,kWh from the grid per vehicle-night,8.1644,8.3661,8.5806,8.2929,0.2351,True,0.8824,5.0192
+"Control feeder, smoothed, 28 days",12,Easy-bike energy per night (kWh),14388.5624,16586.6241,18923.6419,17369.8563,0.2351,True,-4.5091,26.1089
+"Control feeder, smoothed, 28 days",12,"Arrival mix (0 = EICT table, 1 = later table)",0.1098,0.2871,0.4645,0.3573,0.2351,True,-19.6552,99.2972
+"Control feeder, smoothed, 28 days",12,Shift of plug-in times (h),-0.6582,-0.5408,-0.4203,-0.4282,0.2351,True,-26.2806,55.5423
+"Control feeder, smoothed, 28 days",12,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2151.1396,2479.1562,2820.8596,2628.9962,0.2351,True,-5.6995,25.4744
+"Control feeder, smoothed, 28 days",13,Easy bikes charging per night on the feeder(s),1943.6811,2162.5662,2389.98,2177.8362,0.2127,True,-0.7012,20.4928
+"Control feeder, smoothed, 28 days",13,kWh from the grid per vehicle-night,8.8006,9.047,9.3087,9.0473,0.2127,True,-0.0036,5.6166
+"Control feeder, smoothed, 28 days",13,Easy-bike energy per night (kWh),17440.0789,19575.6144,21772.0514,19703.5466,0.2127,True,-0.6493,21.9857
+"Control feeder, smoothed, 28 days",13,"Arrival mix (0 = EICT table, 1 = later table)",0.0062,0.0727,0.2384,0.1965,0.2127,True,-63.0175,118.1672
+"Control feeder, smoothed, 28 days",13,Shift of plug-in times (h),0.7008,0.7699,0.8564,0.8803,0.2127,False,-12.5382,17.6759
+"Control feeder, smoothed, 28 days",13,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2458.2933,2729.9459,3022.0295,2744.6415,0.2127,True,-0.5354,20.5395
+"Control feeder, smoothed, 28 days",14,Easy bikes charging per night on the feeder(s),3533.7009,3812.29,4112.0086,3796.4601,0.2192,True,0.417,15.2328
+"Control feeder, smoothed, 28 days",14,kWh from the grid per vehicle-night,10.5188,10.7484,11.0054,10.857,0.2192,True,-1.0001,4.4813
+"Control feeder, smoothed, 28 days",14,Easy-bike energy per night (kWh),38232.0843,40995.1945,43868.7532,41218.178,0.2192,True,-0.541,13.6752
+"Control feeder, smoothed, 28 days",14,"Arrival mix (0 = EICT table, 1 = later table)",0.12,0.2464,0.3606,0.2656,0.2192,True,-7.2324,90.5817
+"Control feeder, smoothed, 28 days",14,Shift of plug-in times (h),-0.0025,0.0506,0.1165,0.0537,0.2192,True,-5.6904,221.7568
+"Control feeder, smoothed, 28 days",14,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4595.7668,4930.2965,5310.491,4929.3344,0.2192,True,0.0195,14.4994
+"Control feeder, smoothed, 28 days",15,Easy bikes charging per night on the feeder(s),2383.8214,2592.8701,2815.6735,2760.1805,0.2165,True,-6.0616,15.6458
+"Control feeder, smoothed, 28 days",15,kWh from the grid per vehicle-night,8.5805,8.7778,8.9755,8.8896,0.2165,True,-1.2575,4.443
+"Control feeder, smoothed, 28 days",15,Easy-bike energy per night (kWh),20791.8022,22749.1554,24934.034,24536.8468,0.2165,True,-7.2857,16.8817
+"Control feeder, smoothed, 28 days",15,"Arrival mix (0 = EICT table, 1 = later table)",0.7841,0.9113,0.9882,0.7714,0.2165,False,18.1293,26.4698
+"Control feeder, smoothed, 28 days",15,Shift of plug-in times (h),0.8838,0.9873,1.0765,0.9346,0.2165,True,5.6398,20.6174
+"Control feeder, smoothed, 28 days",15,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3018.0377,3280.2906,3542.1977,3492.8074,0.2165,True,-6.0844,15.0068
+"Control feeder, smoothed, 28 days",16,Easy bikes charging per night on the feeder(s),3705.651,3938.2932,4178.3339,3917.9721,0.2513,True,0.5187,12.0645
+"Control feeder, smoothed, 28 days",16,kWh from the grid per vehicle-night,9.2423,9.3385,9.4359,9.3587,0.2513,True,-0.216,2.0689
+"Control feeder, smoothed, 28 days",16,Easy-bike energy per night (kWh),34556.6338,36759.4653,39055.2797,36667.1395,0.2513,True,0.2518,12.2689
+"Control feeder, smoothed, 28 days",16,"Arrival mix (0 = EICT table, 1 = later table)",0.1142,0.2066,0.3016,0.2557,0.2513,True,-19.1837,73.3119
+"Control feeder, smoothed, 28 days",16,Shift of plug-in times (h),-0.2855,-0.2382,-0.1899,-0.1931,0.2513,True,-23.3442,49.4978
+"Control feeder, smoothed, 28 days",16,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4677.6023,4969.4565,5263.641,4943.825,0.2513,True,0.5185,11.854
+"Control feeder, smoothed, 28 days",17,Easy bikes charging per night on the feeder(s),3360.6071,3602.1211,3850.2518,3854.8182,0.2309,False,-6.5554,12.7021
+"Control feeder, smoothed, 28 days",17,kWh from the grid per vehicle-night,9.9542,10.1186,10.2674,10.1391,0.2309,True,-0.2016,3.0896
+"Control feeder, smoothed, 28 days",17,Easy-bike energy per night (kWh),33990.5046,36465.214,39009.5322,39084.2197,0.2309,False,-6.7009,12.8416
+"Control feeder, smoothed, 28 days",17,"Arrival mix (0 = EICT table, 1 = later table)",0.5804,0.7367,0.8734,0.8152,0.2309,True,-9.6345,35.9408
+"Control feeder, smoothed, 28 days",17,Shift of plug-in times (h),-0.2739,-0.1629,-0.0705,-0.092,0.2309,True,-77.1021,221.1816
+"Control feeder, smoothed, 28 days",17,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4242.1542,4554.9537,4863.8235,4875.3485,0.2309,False,-6.5717,12.7513
+"Control feeder, smoothed, 28 days",18,Easy bikes charging per night on the feeder(s),2429.62,2605.384,2791.3346,2718.5082,0.2343,True,-4.1613,13.3056
+"Control feeder, smoothed, 28 days",18,kWh from the grid per vehicle-night,8.6015,8.776,8.9453,8.717,0.2343,True,0.6768,3.9443
+"Control feeder, smoothed, 28 days",18,Easy-bike energy per night (kWh),21211.2743,22855.0725,24587.6699,23697.163,0.2343,True,-3.5535,14.2481
+"Control feeder, smoothed, 28 days",18,"Arrival mix (0 = EICT table, 1 = later table)",0.816,0.9293,0.9918,0.9106,0.2343,True,2.0511,19.3022
+"Control feeder, smoothed, 28 days",18,Shift of plug-in times (h),0.9127,1.0066,1.0787,0.9839,0.2343,True,2.3041,16.8697
+"Control feeder, smoothed, 28 days",18,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3071.471,3302.1088,3518.9297,3439.6673,0.2343,True,-3.9992,13.0088
+"Control feeder, smoothed, 28 days",19,Easy bikes charging per night on the feeder(s),1544.306,1725.0132,1918.1435,1861.7491,0.2423,True,-7.3445,20.0799
+"Control feeder, smoothed, 28 days",19,kWh from the grid per vehicle-night,9.5998,9.8749,10.1435,9.7689,0.2423,True,1.0858,5.5658
+"Control feeder, smoothed, 28 days",19,Easy-bike energy per night (kWh),15268.5384,17046.165,18911.1804,18187.1558,0.2423,True,-6.2736,20.0287
+"Control feeder, smoothed, 28 days",19,"Arrival mix (0 = EICT table, 1 = later table)",0.0481,0.2128,0.3888,0.3403,0.2423,True,-37.4646,100.1233
+"Control feeder, smoothed, 28 days",19,Shift of plug-in times (h),0.9128,0.9849,1.0709,0.9375,0.2423,True,5.0568,16.8694
+"Control feeder, smoothed, 28 days",19,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1953.6882,2180.1895,2433.9652,2358.4992,0.2423,True,-7.5603,20.3637
+"Control feeder, smoothed, 14 days",0,Easy bikes charging per night on the feeder(s),2323.8259,2612.4179,2900.5713,2591.2886,0.2306,True,0.8154,22.2571
+"Control feeder, smoothed, 14 days",0,kWh from the grid per vehicle-night,9.159,9.3214,9.4834,9.3123,0.2306,True,0.0979,3.484
+"Control feeder, smoothed, 14 days",0,Easy-bike energy per night (kWh),21640.434,24349.836,27090.2992,24130.9046,0.2306,True,0.9073,22.5846
+"Control feeder, smoothed, 14 days",0,"Arrival mix (0 = EICT table, 1 = later table)",0.0989,0.2569,0.403,0.4211,0.2306,False,-39.0076,72.2031
+"Control feeder, smoothed, 14 days",0,Shift of plug-in times (h),-0.8188,-0.7189,-0.6201,-0.6115,0.2306,False,-17.5552,32.4964
+"Control feeder, smoothed, 14 days",0,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2958.1708,3302.8289,3701.4717,3280.4732,0.2306,True,0.6815,22.6583
+"Control feeder, smoothed, 14 days",1,Easy bikes charging per night on the feeder(s),2995.1067,3411.2423,3795.9322,3794.2538,0.2174,True,-10.0945,21.1063
+"Control feeder, smoothed, 14 days",1,kWh from the grid per vehicle-night,11.1212,11.6693,13.0328,11.3197,0.2174,True,3.0879,16.8878
+"Control feeder, smoothed, 14 days",1,Easy-bike energy per night (kWh),36951.7771,40078.1849,43506.6547,42949.9189,0.2174,True,-6.6862,15.2617
+"Control feeder, smoothed, 14 days",1,"Arrival mix (0 = EICT table, 1 = later table)",0.7246,0.8595,0.9787,0.794,0.2174,True,8.2454,31.996
+"Control feeder, smoothed, 14 days",1,Shift of plug-in times (h),0.3513,0.4465,0.5364,0.4392,0.2174,True,1.653,42.1415
+"Control feeder, smoothed, 14 days",1,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4166.5876,4516.3857,4925.6455,4834.057,0.2174,True,-6.5715,15.7023
+"Control feeder, smoothed, 14 days",2,Easy bikes charging per night on the feeder(s),1528.6607,1789.0446,2063.3807,1871.0048,0.2263,True,-4.3805,28.5793
+"Control feeder, smoothed, 14 days",2,kWh from the grid per vehicle-night,9.5707,9.8904,10.2195,10.1252,0.2263,True,-2.3185,6.4074
+"Control feeder, smoothed, 14 days",2,Easy-bike energy per night (kWh),15021.3985,17688.131,20507.2285,18944.247,0.2263,True,-6.6306,28.9578
+"Control feeder, smoothed, 14 days",2,"Arrival mix (0 = EICT table, 1 = later table)",0.3224,0.5605,0.8075,0.6184,0.2263,True,-9.3555,78.4518
+"Control feeder, smoothed, 14 days",2,Shift of plug-in times (h),-0.3581,-0.214,-0.0621,-0.1663,0.2263,True,-28.6852,177.9774
+"Control feeder, smoothed, 14 days",2,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1923.8279,2262.8021,2615.5044,2368.1089,0.2263,True,-4.4469,29.208
+"Control feeder, smoothed, 14 days",3,Easy bikes charging per night on the feeder(s),1231.4438,1532.4081,1875.7467,1655.6715,0.1582,True,-7.4449,38.9149
+"Control feeder, smoothed, 14 days",3,kWh from the grid per vehicle-night,9.7626,11.3731,13.0077,11.5459,0.1582,True,-1.4968,28.106
+"Control feeder, smoothed, 14 days",3,Easy-bike energy per night (kWh),14202.6402,17225.4472,20701.9484,19116.2311,0.1582,True,-9.891,33.9989
+"Control feeder, smoothed, 14 days",3,"Arrival mix (0 = EICT table, 1 = later table)",0.1258,0.4479,0.8135,0.5754,0.1582,True,-22.1481,119.5203
+"Control feeder, smoothed, 14 days",3,Shift of plug-in times (h),0.0572,0.2987,0.596,0.3798,0.1582,True,-21.3616,141.8597
+"Control feeder, smoothed, 14 days",3,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1681.9914,2020.7906,2418.7443,2152.3613,0.1582,True,-6.1129,34.23
+"Control feeder, smoothed, 14 days",4,Easy bikes charging per night on the feeder(s),3147.2938,3541.5693,3911.6401,3628.7292,0.2081,True,-2.4019,21.0637
+"Control feeder, smoothed, 14 days",4,kWh from the grid per vehicle-night,11.0981,11.653,12.9775,11.965,0.2081,True,-2.6082,15.7075
+"Control feeder, smoothed, 14 days",4,Easy-bike energy per night (kWh),38679.4683,41616.2154,44671.5891,43417.8748,0.2081,True,-4.1496,13.801
+"Control feeder, smoothed, 14 days",4,"Arrival mix (0 = EICT table, 1 = later table)",0.4821,0.6136,0.7376,0.4664,0.2081,False,31.545,54.7705
+"Control feeder, smoothed, 14 days",4,Shift of plug-in times (h),0.1121,0.2103,0.314,0.1932,0.2081,True,8.8799,104.5436
+"Control feeder, smoothed, 14 days",4,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4441.7702,4779.9873,5139.8341,4996.6348,0.2081,True,-4.3359,13.9707
+"Control feeder, smoothed, 14 days",5,Easy bikes charging per night on the feeder(s),1333.5349,1615.9427,1902.1282,1739.6007,0.1915,True,-7.1084,32.6853
+"Control feeder, smoothed, 14 days",5,kWh from the grid per vehicle-night,10.6386,11.2687,12.9255,11.8408,0.1915,True,-4.8312,19.3138
+"Control feeder, smoothed, 14 days",5,Easy-bike energy per night (kWh),15936.3408,18518.517,21083.3324,20598.2104,0.1915,True,-10.0965,24.9876
+"Control feeder, smoothed, 14 days",5,"Arrival mix (0 = EICT table, 1 = later table)",0.2419,0.4678,0.8196,0.3942,0.1915,True,18.6691,146.5318
+"Control feeder, smoothed, 14 days",5,Shift of plug-in times (h),0.3228,0.4787,0.7496,0.4299,0.1915,True,11.3657,99.294
+"Control feeder, smoothed, 14 days",5,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1827.9005,2126.2727,2437.3704,2327.9339,0.1915,True,-8.6627,26.1807
+"Control feeder, smoothed, 14 days",6,Easy bikes charging per night on the feeder(s),1237.8707,1468.8145,1713.9585,1584.5358,0.2182,True,-7.3032,30.0459
+"Control feeder, smoothed, 14 days",6,kWh from the grid per vehicle-night,8.7036,9.0803,9.4198,9.1911,0.2182,True,-1.2062,7.792
+"Control feeder, smoothed, 14 days",6,Easy-bike energy per night (kWh),11066.1357,13342.6099,15663.8401,14563.6887,0.2182,True,-8.3844,31.5696
+"Control feeder, smoothed, 14 days",6,"Arrival mix (0 = EICT table, 1 = later table)",0.3547,0.7534,0.9724,0.6638,0.2182,True,13.496,93.045
+"Control feeder, smoothed, 14 days",6,Shift of plug-in times (h),-0.4453,-0.1842,0.0098,-0.3127,0.2182,True,41.0878,145.5291
+"Control feeder, smoothed, 14 days",6,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1569.9123,1851.6172,2170.205,2001.1099,0.2182,True,-7.4705,29.998
+"Control feeder, smoothed, 14 days",7,Easy bikes charging per night on the feeder(s),2440.0287,2767.0405,3058.7887,2615.2656,0.2246,True,5.8034,23.6595
+"Control feeder, smoothed, 14 days",7,kWh from the grid per vehicle-night,11.1477,11.7066,12.9547,11.7958,0.2246,True,-0.7564,15.3182
+"Control feeder, smoothed, 14 days",7,Easy-bike energy per night (kWh),29917.6276,32560.4194,35259.9772,30849.2622,0.2246,True,5.5468,17.3176
+"Control feeder, smoothed, 14 days",7,"Arrival mix (0 = EICT table, 1 = later table)",0.7633,0.8867,0.9845,0.9283,0.2246,True,-4.4769,23.8282
+"Control feeder, smoothed, 14 days",7,Shift of plug-in times (h),0.2306,0.3258,0.4126,0.3153,0.2246,True,3.3293,57.7088
+"Control feeder, smoothed, 14 days",7,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3408.7346,3702.5861,4028.5443,3511.0219,0.2246,True,5.4561,17.6533
+"Control feeder, smoothed, 14 days",8,Easy bikes charging per night on the feeder(s),3051.4015,3423.728,3757.8289,3583.1026,0.2036,True,-4.448,19.7155
+"Control feeder, smoothed, 14 days",8,kWh from the grid per vehicle-night,11.1528,11.6766,12.9293,11.8095,0.2036,True,-1.1251,15.0432
+"Control feeder, smoothed, 14 days",8,Easy-bike energy per night (kWh),37710.1582,40277.358,42937.0371,42314.6553,0.2036,True,-4.8146,12.3524
+"Control feeder, smoothed, 14 days",8,"Arrival mix (0 = EICT table, 1 = later table)",0.2493,0.37,0.5096,0.3392,0.2036,True,9.065,76.7318
+"Control feeder, smoothed, 14 days",8,Shift of plug-in times (h),0.4806,0.5568,0.6477,0.5292,0.2036,True,5.2029,31.5744
+"Control feeder, smoothed, 14 days",8,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4289.7337,4584.3758,4889.8423,4806.806,0.2036,True,-4.6274,12.4846
+"Control feeder, smoothed, 14 days",9,Easy bikes charging per night on the feeder(s),3257.9428,3568.3228,3891.0671,3577.848,0.2487,True,-0.2662,17.6957
+"Control feeder, smoothed, 14 days",9,kWh from the grid per vehicle-night,8.9623,9.1337,9.3131,9.1042,0.2487,True,0.3243,3.8525
+"Control feeder, smoothed, 14 days",9,Easy-bike energy per night (kWh),29769.544,32609.3819,35554.4049,32573.4881,0.2487,True,0.1102,17.7594
+"Control feeder, smoothed, 14 days",9,"Arrival mix (0 = EICT table, 1 = later table)",0.5748,0.726,0.8704,0.7592,0.2487,True,-4.3643,38.9421
+"Control feeder, smoothed, 14 days",9,Shift of plug-in times (h),-1.0466,-0.9378,-0.8331,-0.9342,0.2487,True,-0.3869,22.8499
+"Control feeder, smoothed, 14 days",9,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4116.1487,4490.7111,4920.4083,4515.4767,0.2487,True,-0.5485,17.8112
+"Control feeder, smoothed, 14 days",10,Easy bikes charging per night on the feeder(s),1490.8913,1792.8546,2064.0481,1800.8616,0.2266,True,-0.4446,31.8268
+"Control feeder, smoothed, 14 days",10,kWh from the grid per vehicle-night,8.5712,8.8836,9.2115,9.0227,0.2266,True,-1.542,7.0965
+"Control feeder, smoothed, 14 days",10,Easy-bike energy per night (kWh),13127.1796,15922.9102,18511.4456,16248.6182,0.2266,True,-2.0045,33.1368
+"Control feeder, smoothed, 14 days",10,"Arrival mix (0 = EICT table, 1 = later table)",0.4128,0.6976,0.9654,0.4811,0.2266,True,45.0063,114.8704
+"Control feeder, smoothed, 14 days",10,Shift of plug-in times (h),-0.7482,-0.5146,-0.2924,-0.7921,0.2266,False,35.0274,57.5419
+"Control feeder, smoothed, 14 days",10,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1868.3401,2249.3506,2629.88,2268.7013,0.2266,True,-0.8529,33.5672
+"Control feeder, smoothed, 14 days",11,Easy bikes charging per night on the feeder(s),3300.5423,3542.3626,3805.2216,3617.5143,0.2139,True,-2.0774,13.951
+"Control feeder, smoothed, 14 days",11,kWh from the grid per vehicle-night,10.2246,10.4138,10.6218,10.2838,0.2139,True,1.2638,3.8623
+"Control feeder, smoothed, 14 days",11,Easy-bike energy per night (kWh),34365.8155,36906.734,39515.4728,37201.8339,0.2139,True,-0.7932,13.8425
+"Control feeder, smoothed, 14 days",11,"Arrival mix (0 = EICT table, 1 = later table)",0.0055,0.0569,0.1731,0.1505,0.2139,True,-62.1781,111.3402
+"Control feeder, smoothed, 14 days",11,Shift of plug-in times (h),0.0045,0.0517,0.1123,0.0969,0.2139,True,-46.6247,111.2
+"Control feeder, smoothed, 14 days",11,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4218.8719,4536.9547,4860.1665,4603.6691,0.2139,True,-1.4492,13.9301
+"Control feeder, smoothed, 14 days",12,Easy bikes charging per night on the feeder(s),1651.7151,1861.7982,2084.0135,1963.5245,0.2199,True,-5.1808,22.0165
+"Control feeder, smoothed, 14 days",12,kWh from the grid per vehicle-night,8.7912,8.9432,9.1213,9.0648,0.2199,True,-1.3411,3.6416
+"Control feeder, smoothed, 14 days",12,Easy-bike energy per night (kWh),14724.1613,16656.0143,18704.053,17798.9108,0.2199,True,-6.4212,22.3603
+"Control feeder, smoothed, 14 days",12,"Arrival mix (0 = EICT table, 1 = later table)",0.004,0.0485,0.1695,0.0064,0.2199,True,653.3682,2568.0586
+"Control feeder, smoothed, 14 days",12,Shift of plug-in times (h),-0.1976,-0.1226,-0.0494,-0.2436,0.2199,False,49.6526,60.8359
+"Control feeder, smoothed, 14 days",12,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2091.2704,2345.619,2623.654,2475.9932,0.2199,True,-5.2655,21.5018
+"Control feeder, smoothed, 14 days",13,Easy bikes charging per night on the feeder(s),1350.9418,1568.6273,1803.5855,1675.3992,0.2129,True,-6.3729,27.0171
+"Control feeder, smoothed, 14 days",13,kWh from the grid per vehicle-night,9.1044,9.4093,9.7112,9.5292,0.2129,True,-1.2579,6.3681
+"Control feeder, smoothed, 14 days",13,Easy-bike energy per night (kWh),12655.7407,14769.5235,17029.7047,15965.2297,0.2129,True,-7.4894,27.3968
+"Control feeder, smoothed, 14 days",13,"Arrival mix (0 = EICT table, 1 = later table)",0.6331,0.8644,0.9862,0.5639,0.2129,False,53.2987,62.6053
+"Control feeder, smoothed, 14 days",13,Shift of plug-in times (h),-0.5999,-0.4321,-0.2809,-0.624,0.2129,False,30.7582,51.1092
+"Control feeder, smoothed, 14 days",13,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1711.7061,1988.3131,2290.5719,2120.0829,0.2129,True,-6.2153,27.3039
+"Control feeder, smoothed, 14 days",14,Easy bikes charging per night on the feeder(s),2887.54,3104.3788,3314.2156,2985.3057,0.2416,True,3.9886,14.2925
+"Control feeder, smoothed, 14 days",14,kWh from the grid per vehicle-night,7.8522,8.0534,8.2798,8.0933,0.2416,True,-0.4933,5.2843
+"Control feeder, smoothed, 14 days",14,Easy-bike energy per night (kWh),23020.4304,24999.4796,26951.702,24161.0192,0.2416,True,3.4703,16.2711
+"Control feeder, smoothed, 14 days",14,"Arrival mix (0 = EICT table, 1 = later table)",0.3434,0.4769,0.6073,0.3763,0.2416,True,26.7374,70.1403
+"Control feeder, smoothed, 14 days",14,Shift of plug-in times (h),0.9905,1.0712,1.1606,0.9982,0.2416,True,7.3172,17.0332
+"Control feeder, smoothed, 14 days",14,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3626.5109,3906.7544,4178.0724,3772.5395,0.2416,True,3.5577,14.6204
+"Control feeder, smoothed, 14 days",15,Easy bikes charging per night on the feeder(s),1539.8282,1776.3365,2001.7127,1682.5225,0.2236,True,5.5758,27.4519
+"Control feeder, smoothed, 14 days",15,kWh from the grid per vehicle-night,8.5515,8.9023,9.213,9.0118,0.2236,True,-1.216,7.3404
+"Control feeder, smoothed, 14 days",15,Easy-bike energy per night (kWh),13487.7013,15792.2949,17963.3368,15162.636,0.2236,True,4.1527,29.5175
+"Control feeder, smoothed, 14 days",15,"Arrival mix (0 = EICT table, 1 = later table)",0.423,0.7153,0.9772,0.9518,0.2236,True,-24.8419,58.2237
+"Control feeder, smoothed, 14 days",15,Shift of plug-in times (h),-0.5668,-0.37,-0.1316,-0.2989,0.2236,True,-23.7829,145.5724
+"Control feeder, smoothed, 14 days",15,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1922.506,2244.4198,2531.1987,2128.648,0.2236,True,5.4388,28.5953
+"Control feeder, smoothed, 14 days",16,Easy bikes charging per night on the feeder(s),3161.6912,3459.5685,3765.3298,3484.135,0.2279,True,-0.7051,17.3254
+"Control feeder, smoothed, 14 days",16,kWh from the grid per vehicle-night,9.4003,9.6391,9.9152,9.6865,0.2279,True,-0.4889,5.3154
+"Control feeder, smoothed, 14 days",16,Easy-bike energy per night (kWh),30375.1381,33348.262,36465.3104,33748.9058,0.2279,True,-1.1871,18.0455
+"Control feeder, smoothed, 14 days",16,"Arrival mix (0 = EICT table, 1 = later table)",0.3675,0.5402,0.7587,0.5344,0.2279,True,1.0945,73.2039
+"Control feeder, smoothed, 14 days",16,Shift of plug-in times (h),0.5789,0.6829,0.8184,0.6993,0.2279,True,-2.3448,34.2449
+"Control feeder, smoothed, 14 days",16,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3987.8959,4360.8191,4754.4164,4387.5566,0.2279,True,-0.6094,17.4703
+"Control feeder, smoothed, 14 days",17,Easy bikes charging per night on the feeder(s),1709.0463,1975.0266,2231.0727,2357.0265,0.2201,False,-16.2069,22.1477
+"Control feeder, smoothed, 14 days",17,kWh from the grid per vehicle-night,11.2893,11.8712,13.207,11.2732,0.2201,False,5.3046,17.0116
+"Control feeder, smoothed, 14 days",17,Easy-bike energy per night (kWh),21087.9227,23640.0227,26077.3134,26571.1986,0.2201,False,-11.0314,18.7774
+"Control feeder, smoothed, 14 days",17,"Arrival mix (0 = EICT table, 1 = later table)",0.1663,0.3419,0.502,0.4785,0.2201,True,-28.5459,70.1702
+"Control feeder, smoothed, 14 days",17,Shift of plug-in times (h),-0.8863,-0.7687,-0.6511,-0.5451,0.2201,False,-41.0087,43.1439
+"Control feeder, smoothed, 14 days",17,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2410.651,2718.9219,3005.9624,3011.6923,0.2201,False,-9.7211,19.7667
+"Control feeder, smoothed, 14 days",18,Easy bikes charging per night on the feeder(s),2440.35,2746.0984,3087.9393,2645.6407,0.242,True,3.7971,24.4776
+"Control feeder, smoothed, 14 days",18,kWh from the grid per vehicle-night,10.2944,10.5251,10.7901,10.7669,0.242,True,-2.2463,4.6041
+"Control feeder, smoothed, 14 days",18,Easy-bike energy per night (kWh),25823.9032,28899.3853,32355.8593,28485.4805,0.242,True,1.453,22.9308
+"Control feeder, smoothed, 14 days",18,"Arrival mix (0 = EICT table, 1 = later table)",0.0328,0.1956,0.387,0.2202,0.242,True,-11.1971,160.8188
+"Control feeder, smoothed, 14 days",18,Shift of plug-in times (h),-0.1746,-0.1003,-0.0119,-0.0732,0.242,True,-37.0597,222.28
+"Control feeder, smoothed, 14 days",18,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3124.4129,3494.1319,3956.2976,3410.3659,0.242,True,2.4562,24.3928
+"Control feeder, smoothed, 14 days",19,Easy bikes charging per night on the feeder(s),2107.4235,2456.8647,2770.6415,2625.7134,0.1736,True,-6.4306,25.2586
+"Control feeder, smoothed, 14 days",19,kWh from the grid per vehicle-night,10.56,11.0725,12.501,11.1704,0.1736,True,-0.8762,17.3763
+"Control feeder, smoothed, 14 days",19,Easy-bike energy per night (kWh),24628.1597,27449.5126,30330.9892,29330.2425,0.1736,True,-6.4123,19.4435
+"Control feeder, smoothed, 14 days",19,"Arrival mix (0 = EICT table, 1 = later table)",0.348,0.5401,0.7258,0.5063,0.1736,True,6.6724,74.5998
+"Control feeder, smoothed, 14 days",19,Shift of plug-in times (h),0.0629,0.2142,0.376,0.1469,0.1736,True,45.7902,213.1705
+"Control feeder, smoothed, 14 days",19,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2878.1034,3214.9795,3552.3997,3419.0706,0.1736,True,-5.9692,19.7216
+"Control feeder, smoothed, 7 days",0,Easy bikes charging per night on the feeder(s),2191.6613,2576.0016,2931.8759,2636.5284,0.1823,True,-2.2957,28.0754
+"Control feeder, smoothed, 7 days",0,kWh from the grid per vehicle-night,10.7223,11.2106,12.4518,11.6316,0.1823,True,-3.6199,14.8684
+"Control feeder, smoothed, 7 days",0,Easy-bike energy per night (kWh),25732.2452,29209.2932,32482.6816,30667.0918,0.1823,True,-4.7536,22.012
+"Control feeder, smoothed, 7 days",0,"Arrival mix (0 = EICT table, 1 = later table)",0.054,0.2339,0.4624,0.2234,0.1823,True,4.6751,182.7702
+"Control feeder, smoothed, 7 days",0,Shift of plug-in times (h),0.4603,0.563,0.6777,0.506,0.1823,True,11.2556,42.9651
+"Control feeder, smoothed, 7 days",0,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2983.6445,3370.5811,3756.4398,3485.3917,0.1823,True,-3.2941,22.1724
+"Control feeder, smoothed, 7 days",1,Easy bikes charging per night on the feeder(s),1322.675,1636.0379,1940.0631,1666.1169,0.22,True,-1.8053,37.0555
+"Control feeder, smoothed, 7 days",1,kWh from the grid per vehicle-night,9.7925,10.2014,10.6558,10.241,0.22,True,-0.3866,8.4303
+"Control feeder, smoothed, 7 days",1,Easy-bike energy per night (kWh),13603.9212,16667.2892,19768.3584,17062.6595,0.22,True,-2.3172,36.1282
+"Control feeder, smoothed, 7 days",1,"Arrival mix (0 = EICT table, 1 = later table)",0.1185,0.4551,0.9095,0.3253,0.22,True,39.9073,243.1722
+"Control feeder, smoothed, 7 days",1,Shift of plug-in times (h),-0.9007,-0.6903,-0.3814,-0.8881,0.22,True,22.2729,58.4661
+"Control feeder, smoothed, 7 days",1,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1683.2586,2063.6845,2449.4689,2115.1691,0.22,True,-2.4341,36.2245
+"Control feeder, smoothed, 7 days",2,Easy bikes charging per night on the feeder(s),2403.2862,2781.8833,3206.8688,2978.7943,0.1964,True,-6.6104,26.9768
+"Control feeder, smoothed, 7 days",2,kWh from the grid per vehicle-night,10.965,11.6074,13.0134,11.1107,0.1964,True,4.4708,18.4366
+"Control feeder, smoothed, 7 days",2,Easy-bike energy per night (kWh),28905.5888,32619.6205,36909.2705,33096.4429,0.1964,True,-1.4407,24.1829
+"Control feeder, smoothed, 7 days",2,"Arrival mix (0 = EICT table, 1 = later table)",0.1464,0.3588,0.6763,0.1078,0.1964,False,232.6725,491.4146
+"Control feeder, smoothed, 7 days",2,Shift of plug-in times (h),-0.441,-0.3097,-0.1155,-0.5063,0.1964,False,38.8169,64.2972
+"Control feeder, smoothed, 7 days",2,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3314.4373,3738.9629,4254.1597,3806.9662,0.1964,True,-1.7863,24.6843
+"Control feeder, smoothed, 7 days",3,Easy bikes charging per night on the feeder(s),1616.8748,1941.6715,2292.1362,1756.4511,0.2265,True,10.5451,38.4446
+"Control feeder, smoothed, 7 days",3,kWh from the grid per vehicle-night,8.5873,9.0557,9.5615,8.8066,0.2265,True,2.8284,11.0618
+"Control feeder, smoothed, 7 days",3,Easy-bike energy per night (kWh),14621.5017,17594.4591,20963.5357,15468.3368,0.2265,True,13.745,41.0001
+"Control feeder, smoothed, 7 days",3,"Arrival mix (0 = EICT table, 1 = later table)",0.1013,0.3431,0.7009,0.1428,0.2265,True,140.25,419.884
+"Control feeder, smoothed, 7 days",3,Shift of plug-in times (h),0.1684,0.3147,0.5248,0.0634,0.2265,False,396.3723,562.1402
+"Control feeder, smoothed, 7 days",3,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2046.0866,2442.0409,2887.2662,2211.544,0.2265,True,10.4224,38.0358
+"Control feeder, smoothed, 7 days",4,Easy bikes charging per night on the feeder(s),3205.8626,3544.2606,3876.2195,3508.3361,0.2358,True,1.024,19.1075
+"Control feeder, smoothed, 7 days",4,kWh from the grid per vehicle-night,10.3979,10.662,10.9638,10.8325,0.2358,True,-1.5736,5.2241
+"Control feeder, smoothed, 7 days",4,Easy-bike energy per night (kWh),34318.7447,37788.9902,41356.8533,38004.0468,0.2358,True,-0.5659,18.5194
+"Control feeder, smoothed, 7 days",4,"Arrival mix (0 = EICT table, 1 = later table)",0.4639,0.6207,0.8173,0.6452,0.2358,True,-3.8066,54.7756
+"Control feeder, smoothed, 7 days",4,Shift of plug-in times (h),-0.7818,-0.6665,-0.529,-0.6833,0.2358,True,2.4635,36.9994
+"Control feeder, smoothed, 7 days",4,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4066.6056,4503.7331,4899.5548,4443.6289,0.2358,True,1.3526,18.7448
+"Control feeder, smoothed, 7 days",5,Easy bikes charging per night on the feeder(s),3472.4201,3807.3516,4145.117,3819.1793,0.2039,True,-0.3097,17.6136
+"Control feeder, smoothed, 7 days",5,kWh from the grid per vehicle-night,8.7505,9.0683,9.4111,9.2106,0.2039,True,-1.5447,7.1726
+"Control feeder, smoothed, 7 days",5,Easy-bike energy per night (kWh),31290.8136,34537.4178,37974.2682,35176.8783,0.2039,True,-1.8178,18.9996
+"Control feeder, smoothed, 7 days",5,"Arrival mix (0 = EICT table, 1 = later table)",0.532,0.7135,0.9483,0.6397,0.2039,True,11.5396,65.0843
+"Control feeder, smoothed, 7 days",5,Shift of plug-in times (h),0.2967,0.4467,0.6317,0.4773,0.2039,True,-6.4082,70.18
+"Control feeder, smoothed, 7 days",5,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4392.3015,4820.4513,5239.4756,4835.6261,0.2039,True,-0.3138,17.5194
+"Control feeder, smoothed, 7 days",6,Easy bikes charging per night on the feeder(s),2332.9205,2698.4967,3077.6465,2635.7871,0.2443,True,2.3792,28.2544
+"Control feeder, smoothed, 7 days",6,kWh from the grid per vehicle-night,9.7447,10.043,10.3747,10.7177,0.2443,False,-6.2948,5.8781
+"Control feeder, smoothed, 7 days",6,Easy-bike energy per night (kWh),23354.9168,27105.5421,30988.7675,28249.5966,0.2443,True,-4.0498,27.0229
+"Control feeder, smoothed, 7 days",6,"Arrival mix (0 = EICT table, 1 = later table)",0.3649,0.617,0.8551,0.4231,0.2443,True,45.8354,115.8751
+"Control feeder, smoothed, 7 days",6,Shift of plug-in times (h),-0.3742,-0.2048,-0.0334,-0.4871,0.2443,False,57.9424,69.9743
+"Control feeder, smoothed, 7 days",6,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2958.5181,3422.2915,3914.7482,3333.2647,0.2443,True,2.6709,28.6875
+"Control feeder, smoothed, 7 days",7,Easy bikes charging per night on the feeder(s),2070.2107,2392.3201,2727.8583,2595.1408,0.1945,True,-7.8154,25.3415
+"Control feeder, smoothed, 7 days",7,kWh from the grid per vehicle-night,10.9855,11.5833,13.066,11.2787,0.1945,True,2.701,18.4462
+"Control feeder, smoothed, 7 days",7,Easy-bike energy per night (kWh),24953.6268,27993.9196,31400.2381,29269.8327,0.1945,True,-4.3591,22.0248
+"Control feeder, smoothed, 7 days",7,"Arrival mix (0 = EICT table, 1 = later table)",0.753,0.9178,0.993,0.9178,0.1945,True,-0.0028,26.1493
+"Control feeder, smoothed, 7 days",7,Shift of plug-in times (h),-0.8076,-0.6558,-0.5355,-0.768,0.1945,True,14.6018,35.4248
+"Control feeder, smoothed, 7 days",7,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2852.5875,3194.2008,3569.1519,3353.1131,0.1945,True,-4.7392,21.3701
+"Control feeder, smoothed, 7 days",8,Easy bikes charging per night on the feeder(s),1770.3274,2074.6545,2386.7555,2315.974,0.2061,True,-10.4198,26.6164
+"Control feeder, smoothed, 7 days",8,kWh from the grid per vehicle-night,9.9118,10.4639,11.5931,10.4984,0.2061,True,-0.328,16.0151
+"Control feeder, smoothed, 7 days",8,Easy-bike energy per night (kWh),18870.7586,21837.4365,25202.2759,24313.9736,0.2061,True,-10.1857,26.0407
+"Control feeder, smoothed, 7 days",8,"Arrival mix (0 = EICT table, 1 = later table)",0.4838,0.7507,0.9585,0.6481,0.2061,True,15.8387,73.2496
+"Control feeder, smoothed, 7 days",8,Shift of plug-in times (h),0.0355,0.2396,0.4444,0.251,0.2061,True,-4.5283,162.9162
+"Control feeder, smoothed, 7 days",8,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2273.8827,2651.5313,3054.6433,2927.0035,0.2061,True,-9.4114,26.6744
+"Control feeder, smoothed, 7 days",9,Easy bikes charging per night on the feeder(s),1896.501,2193.9525,2483.8899,2371.2465,0.217,True,-7.4768,24.7713
+"Control feeder, smoothed, 7 days",9,kWh from the grid per vehicle-night,9.0386,9.324,9.6359,9.5698,0.217,True,-2.569,6.2417
+"Control feeder, smoothed, 7 days",9,Easy-bike energy per night (kWh),17602.4489,20435.8216,23315.0555,22692.4283,0.217,True,-9.9443,25.1741
+"Control feeder, smoothed, 7 days",9,"Arrival mix (0 = EICT table, 1 = later table)",0.0096,0.1095,0.3404,0.0454,0.217,True,140.9476,728.054
+"Control feeder, smoothed, 7 days",9,Shift of plug-in times (h),-0.0543,0.0418,0.1717,-0.0838,0.217,False,149.8407,269.5011
+"Control feeder, smoothed, 7 days",9,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2395.2204,2778.9431,3127.984,3009.6511,0.217,True,-7.6656,24.3471
+"Control feeder, smoothed, 7 days",10,Easy bikes charging per night on the feeder(s),1714.196,2015.4176,2310.1242,1973.185,0.2133,True,2.1403,30.2013
+"Control feeder, smoothed, 7 days",10,kWh from the grid per vehicle-night,8.479,8.9087,9.3515,9.024,0.2133,True,-1.2788,9.6682
+"Control feeder, smoothed, 7 days",10,Easy-bike energy per night (kWh),14946.1126,17995.2852,20861.9024,17806.1185,0.2133,True,1.0624,33.2234
+"Control feeder, smoothed, 7 days",10,"Arrival mix (0 = EICT table, 1 = later table)",0.4507,0.7895,0.9769,0.7471,0.2133,True,5.6697,70.4236
+"Control feeder, smoothed, 7 days",10,Shift of plug-in times (h),0.5331,0.8092,1.0334,0.6301,0.2133,True,28.43,79.3963
+"Control feeder, smoothed, 7 days",10,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2158.0847,2544.9808,2892.6619,2493.3883,0.2133,True,2.0692,29.461
+"Control feeder, smoothed, 7 days",11,Easy bikes charging per night on the feeder(s),1244.0055,1550.8553,1852.3528,1545.9996,0.1517,True,0.3141,39.3498
+"Control feeder, smoothed, 7 days",11,kWh from the grid per vehicle-night,9.4972,9.9635,12.0158,11.4206,0.1517,True,-12.7586,22.0532
+"Control feeder, smoothed, 7 days",11,Easy-bike energy per night (kWh),13192.4222,15832.9268,18577.5927,17656.2675,0.1517,True,-10.3269,30.5001
+"Control feeder, smoothed, 7 days",11,"Arrival mix (0 = EICT table, 1 = later table)",0.0185,0.187,0.5547,0.4949,0.1517,True,-62.206,108.3529
+"Control feeder, smoothed, 7 days",11,Shift of plug-in times (h),0.0187,0.1774,0.4465,0.3283,0.1517,True,-45.9739,130.3033
+"Control feeder, smoothed, 7 days",11,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1629.2493,1978.8764,2343.0986,1993.2698,0.1517,True,-0.7221,35.813
+"Control feeder, smoothed, 7 days",12,Easy bikes charging per night on the feeder(s),3077.3441,3352.7959,3633.3505,3594.9402,0.2173,True,-6.7357,15.4664
+"Control feeder, smoothed, 7 days",12,kWh from the grid per vehicle-night,9.2136,9.5171,9.7608,9.4612,0.2173,True,0.5913,5.7838
+"Control feeder, smoothed, 7 days",12,Easy-bike energy per night (kWh),29208.7741,31875.6215,34602.5836,34012.4098,0.2173,True,-6.2824,15.8584
+"Control feeder, smoothed, 7 days",12,"Arrival mix (0 = EICT table, 1 = later table)",0.8187,0.9409,0.9946,0.8572,0.2173,True,9.7661,20.5197
+"Control feeder, smoothed, 7 days",12,Shift of plug-in times (h),-0.8441,-0.7315,-0.6323,-0.7899,0.2173,True,7.3924,26.8105
+"Control feeder, smoothed, 7 days",12,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3882.2025,4233.391,4568.7211,4544.9363,0.2173,True,-6.8548,15.1051
+"Control feeder, smoothed, 7 days",13,Easy bikes charging per night on the feeder(s),2145.7968,2433.7638,2718.6648,2547.0816,0.238,True,-4.4489,22.4912
+"Control feeder, smoothed, 7 days",13,kWh from the grid per vehicle-night,8.8444,9.1789,9.5213,9.089,0.238,True,0.9897,7.4478
+"Control feeder, smoothed, 7 days",13,Easy-bike energy per night (kWh),19647.1364,22302.551,25074.4727,23150.3662,0.238,True,-3.6622,23.4438
+"Control feeder, smoothed, 7 days",13,"Arrival mix (0 = EICT table, 1 = later table)",0.0526,0.245,0.4531,0.4237,0.238,True,-42.1593,94.5507
+"Control feeder, smoothed, 7 days",13,Shift of plug-in times (h),0.0066,0.1174,0.2513,0.1822,0.238,True,-35.5949,134.2976
+"Control feeder, smoothed, 7 days",13,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2748.4119,3081.4219,3420.3666,3213.4722,0.238,True,-4.1093,20.9105
+"Control feeder, smoothed, 7 days",14,Easy bikes charging per night on the feeder(s),1927.1415,2285.378,2618.3589,2372.5722,0.1754,True,-3.6751,29.1337
+"Control feeder, smoothed, 7 days",14,kWh from the grid per vehicle-night,10.4892,10.9456,12.2312,11.2625,0.1754,True,-2.8132,15.4673
+"Control feeder, smoothed, 7 days",14,Easy-bike energy per night (kWh),21937.2203,25131.1306,28628.176,26721.0351,0.1754,True,-5.95,25.04
+"Control feeder, smoothed, 7 days",14,"Arrival mix (0 = EICT table, 1 = later table)",0.7234,0.9091,0.9925,0.9974,0.1754,False,-8.8589,26.9853
+"Control feeder, smoothed, 7 days",14,Shift of plug-in times (h),-0.0108,0.1328,0.2525,0.1564,0.1754,True,-15.0666,168.3511
+"Control feeder, smoothed, 7 days",14,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2571.1294,2952.2701,3361.9626,3066.3706,0.1754,True,-3.721,25.7905
+"Control feeder, smoothed, 7 days",15,Easy bikes charging per night on the feeder(s),3242.5036,3523.5665,3829.8745,3778.8691,0.2185,True,-6.7561,15.5436
+"Control feeder, smoothed, 7 days",15,kWh from the grid per vehicle-night,9.185,9.4247,9.6613,9.5485,0.2185,True,-1.2958,4.9881
+"Control feeder, smoothed, 7 days",15,Easy-bike energy per night (kWh),30502.8342,33209.8807,36223.1443,36082.3704,0.2185,True,-7.9609,15.8535
+"Control feeder, smoothed, 7 days",15,"Arrival mix (0 = EICT table, 1 = later table)",0.0203,0.1384,0.3009,0.1613,0.2185,True,-14.18,173.9916
+"Control feeder, smoothed, 7 days",15,Shift of plug-in times (h),0.6292,0.7015,0.7878,0.6657,0.2185,True,5.3741,23.8248
+"Control feeder, smoothed, 7 days",15,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4091.0467,4432.7124,4853.225,4774.1588,0.2185,True,-7.152,15.9647
+"Control feeder, smoothed, 7 days",16,Easy bikes charging per night on the feeder(s),1954.7396,2265.0504,2560.4115,2303.0727,0.235,True,-1.6509,26.2984
+"Control feeder, smoothed, 7 days",16,kWh from the grid per vehicle-night,10.1668,10.4981,10.8497,10.0529,0.235,False,4.4292,6.7927
+"Control feeder, smoothed, 7 days",16,Easy-bike energy per night (kWh),20661.2095,23744.3058,26775.3817,23152.4868,0.235,True,2.5562,26.4083
+"Control feeder, smoothed, 7 days",16,"Arrival mix (0 = EICT table, 1 = later table)",0.2991,0.5272,0.7475,0.362,0.235,True,45.6339,123.8862
+"Control feeder, smoothed, 7 days",16,Shift of plug-in times (h),0.1288,0.2799,0.4363,0.0735,0.235,False,280.5198,418.0554
+"Control feeder, smoothed, 7 days",16,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2478.0812,2873.1157,3232.6937,2912.6672,0.235,True,-1.3579,25.908
+"Control feeder, smoothed, 7 days",17,Easy bikes charging per night on the feeder(s),1755.615,2038.9542,2330.7535,2180.2935,0.2287,True,-6.4826,26.3789
+"Control feeder, smoothed, 7 days",17,kWh from the grid per vehicle-night,9.0821,9.4269,9.8072,9.0996,0.2287,True,3.5964,7.9682
+"Control feeder, smoothed, 7 days",17,Easy-bike energy per night (kWh),16578.8519,19244.9261,22044.4721,19839.9034,0.2287,True,-2.9989,27.5486
+"Control feeder, smoothed, 7 days",17,"Arrival mix (0 = EICT table, 1 = later table)",0.1937,0.5462,0.9039,0.4888,0.2287,True,11.7341,145.2849
+"Control feeder, smoothed, 7 days",17,Shift of plug-in times (h),-0.3557,-0.1248,0.125,-0.0518,0.2287,True,-141.0952,928.4926
+"Control feeder, smoothed, 7 days",17,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2216.1004,2567.9684,2926.4285,2751.532,0.2287,True,-6.6713,25.8157
+"Control feeder, smoothed, 7 days",18,Easy bikes charging per night on the feeder(s),1832.8661,2149.1311,2457.4677,2570.6183,0.1923,False,-16.3963,24.2977
+"Control feeder, smoothed, 7 days",18,kWh from the grid per vehicle-night,10.7253,11.2988,12.9063,11.0278,0.1923,True,2.4567,19.7773
+"Control feeder, smoothed, 7 days",18,Easy-bike energy per night (kWh),21757.3113,24627.9205,27494.6107,28348.3622,0.1923,False,-13.124,20.2386
+"Control feeder, smoothed, 7 days",18,"Arrival mix (0 = EICT table, 1 = later table)",0.465,0.7153,0.9244,0.6082,0.1923,True,17.6133,75.5341
+"Control feeder, smoothed, 7 days",18,Shift of plug-in times (h),-1.1314,-0.9611,-0.7991,-0.9631,0.1923,True,0.2042,34.5032
+"Control feeder, smoothed, 7 days",18,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2534.0094,2858.0944,3187.8293,3332.5838,0.1923,False,-14.2379,19.619
+"Control feeder, smoothed, 7 days",19,Easy bikes charging per night on the feeder(s),3134.5488,3597.6455,3964.0329,3721.3804,0.1817,True,-3.325,22.2897
+"Control feeder, smoothed, 7 days",19,kWh from the grid per vehicle-night,10.5955,11.2638,12.7882,11.3448,0.1817,True,-0.7137,19.3277
+"Control feeder, smoothed, 7 days",19,Easy-bike energy per night (kWh),37513.0252,40773.0215,44376.0615,42218.2822,0.1817,True,-3.4233,16.2561
+"Control feeder, smoothed, 7 days",19,"Arrival mix (0 = EICT table, 1 = later table)",0.5651,0.8186,0.9771,0.9703,0.1817,True,-15.6342,42.4621
+"Control feeder, smoothed, 7 days",19,Shift of plug-in times (h),0.4898,0.6635,0.8387,0.8452,0.1817,False,-21.4987,41.2777
+"Control feeder, smoothed, 7 days",19,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4304.1892,4687.4011,5110.2928,4793.1018,0.1817,True,-2.2053,16.818
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",0,Easy bikes charging per night on the feeder(s),1508.1917,1712.0441,1921.2746,1638.3658,0.2182,True,4.4971,25.2131
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",0,kWh from the grid per vehicle-night,9.4565,9.7696,10.1351,9.4219,0.2182,False,3.6902,7.2027
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",0,Easy-bike energy per night (kWh),14815.2723,16736.6273,18689.4223,15436.5082,0.2182,True,8.4224,25.0973
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",0,"Arrival mix (0 = EICT table, 1 = later table)",0.6825,0.8717,0.9846,0.8038,0.2182,True,8.4454,37.5845
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",0,Shift of plug-in times (h),-1.3231,-1.1609,-1.0162,-0.9596,0.2182,False,-20.9759,31.9859
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",0,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1903.1216,2159.2342,2410.3769,2067.1087,0.2182,True,4.4567,24.5394
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",1,Easy bikes charging per night on the feeder(s),1496.9253,1700.2492,1877.5841,2078.7873,0.1896,False,-18.2096,18.3116
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",1,kWh from the grid per vehicle-night,10.9265,11.3772,12.5833,11.0855,0.1896,True,2.6317,14.9451
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",1,Easy-bike energy per night (kWh),17965.4218,19527.3686,21134.6857,23044.3926,0.1896,False,-15.262,13.7529
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",1,"Arrival mix (0 = EICT table, 1 = later table)",0.0027,0.0356,0.1159,0.0656,0.1896,True,-45.7207,172.5564
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",1,Shift of plug-in times (h),0.1366,0.1975,0.2628,0.1663,0.1896,True,18.7404,75.8783
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",1,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2085.4215,2268.4586,2462.478,2713.3734,0.1896,False,-16.3971,13.8962
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",2,Easy bikes charging per night on the feeder(s),2161.5178,2433.599,2672.5287,2628.9347,0.2071,True,-7.4302,19.4379
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",2,kWh from the grid per vehicle-night,11.1668,11.6792,12.8583,11.066,0.2071,False,5.5416,15.2848
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",2,Easy-bike energy per night (kWh),26399.236,28575.9424,30760.774,29091.7553,0.2071,True,-1.7731,14.9924
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",2,"Arrival mix (0 = EICT table, 1 = later table)",0.2337,0.3305,0.4175,0.2605,0.2071,True,26.8913,70.5495
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",2,Shift of plug-in times (h),-0.7994,-0.7346,-0.6692,-0.6694,0.2071,True,-9.7295,19.4548
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",2,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3028.0745,3258.6723,3503.0808,3330.9768,0.2071,True,-2.1707,14.2603
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",3,Easy bikes charging per night on the feeder(s),1996.2108,2201.3047,2417.8851,2483.9804,0.2494,False,-11.38,16.9757
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",3,kWh from the grid per vehicle-night,8.4312,8.6163,8.8227,8.5179,0.2494,True,1.1546,4.5967
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",3,Easy-bike energy per night (kWh),17096.7284,18982.0495,20951.6982,21158.3738,0.2494,False,-10.2859,18.2196
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",3,"Arrival mix (0 = EICT table, 1 = later table)",0.445,0.5682,0.712,0.5038,0.2494,True,12.7806,53.0125
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",3,Shift of plug-in times (h),-0.6252,-0.525,-0.4244,-0.421,0.2494,False,-24.7125,47.6783
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",3,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2498.6192,2779.9583,3052.3008,3132.3647,0.2494,False,-11.2505,17.6762
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",4,Easy bikes charging per night on the feeder(s),1303.4376,1501.2869,1698.5167,1709.1732,0.2213,False,-12.163,23.1152
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",4,kWh from the grid per vehicle-night,9.648,9.97,10.5716,9.9031,0.2213,True,0.6765,9.3263
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",4,Easy-bike energy per night (kWh),13109.2944,15032.0851,16899.9918,16926.0323,0.2213,False,-11.1896,22.3957
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",4,"Arrival mix (0 = EICT table, 1 = later table)",0.0361,0.1717,0.3367,0.1566,0.2213,True,9.6391,191.9424
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",4,Shift of plug-in times (h),0.2282,0.3296,0.4312,0.2748,0.2213,True,19.9419,73.8796
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",4,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1650.8781,1889.8714,2158.5788,2155.5517,0.2213,True,-12.3254,23.5532
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",5,Easy bikes charging per night on the feeder(s),1349.3849,1558.0637,1769.1822,2067.6653,0.2143,False,-24.6462,20.303
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",5,kWh from the grid per vehicle-night,9.9793,10.2778,10.8441,10.1248,0.2143,True,1.5108,8.5415
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",5,Easy-bike energy per night (kWh),14056.2886,16087.9432,18087.5294,20934.7182,0.2143,False,-23.1519,19.2562
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",5,"Arrival mix (0 = EICT table, 1 = later table)",0.0807,0.255,0.4177,0.2579,0.2143,True,-1.1205,130.6519
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",5,Shift of plug-in times (h),0.0828,0.18,0.2891,0.1467,0.2143,True,22.6785,140.6184
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",5,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1708.8426,1983.2082,2227.3744,2608.6188,0.2143,False,-23.9748,19.8776
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",6,Easy bikes charging per night on the feeder(s),3243.1985,3483.593,3740.526,3655.6747,0.2263,True,-4.7072,13.6043
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",6,kWh from the grid per vehicle-night,9.6525,9.831,10.008,9.7895,0.2263,True,0.4236,3.6315
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",6,Easy-bike energy per night (kWh),31859.6543,34245.9167,36789.118,35787.1783,0.2263,True,-4.3067,13.7744
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",6,"Arrival mix (0 = EICT table, 1 = later table)",0.3884,0.5147,0.6291,0.4937,0.2263,True,4.2587,48.7389
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",6,Shift of plug-in times (h),-0.2254,-0.1453,-0.0707,-0.1111,0.2263,True,-30.7996,139.2985
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",6,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4105.4431,4406.6487,4725.8794,4626.8131,0.2263,True,-4.7584,13.4096
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",7,Easy bikes charging per night on the feeder(s),3340.8283,3547.7354,3766.6014,3790.8766,0.2302,False,-6.4139,11.2315
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",7,kWh from the grid per vehicle-night,7.884,8.0081,8.1182,8.0031,0.2302,True,0.0629,2.9263
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",7,Easy-bike energy per night (kWh),26567.5078,28406.7301,30288.1413,30338.7633,0.2302,False,-6.3682,12.2636
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",7,"Arrival mix (0 = EICT table, 1 = later table)",0.004,0.0446,0.124,0.1158,0.2302,True,-61.4707,103.5953
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",7,Shift of plug-in times (h),0.0644,0.1048,0.1512,0.1196,0.2302,True,-12.4014,72.6134
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",7,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4201.9618,4474.8283,4726.6579,4766.8098,0.2302,False,-6.1253,11.0073
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",8,Easy bikes charging per night on the feeder(s),2315.0776,2533.9093,2759.5734,2879.9718,0.2321,False,-12.0162,15.434
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",8,kWh from the grid per vehicle-night,8.7568,8.9361,9.1271,8.7802,0.2321,True,1.776,4.218
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",8,Easy-bike energy per night (kWh),20573.3898,22645.2878,24749.7949,25286.6017,0.2321,False,-10.4455,16.5163
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",8,"Arrival mix (0 = EICT table, 1 = later table)",0.4716,0.5956,0.7169,0.7451,0.2321,False,-20.0674,32.9257
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",8,Shift of plug-in times (h),0.1659,0.2576,0.3572,0.3431,0.2321,True,-24.919,55.7754
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",8,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2900.7125,3182.7807,3469.3336,3614.0115,0.2321,False,-11.9322,15.7338
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",9,Easy bikes charging per night on the feeder(s),1872.166,2075.141,2268.6102,2109.1695,0.245,True,-1.6134,18.7962
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",9,kWh from the grid per vehicle-night,10.4578,10.6915,10.9291,10.6894,0.245,True,0.0196,4.409
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",9,Easy-bike energy per night (kWh),20079.255,22162.9488,24219.6877,22545.669,0.245,True,-1.6975,18.3646
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",9,"Arrival mix (0 = EICT table, 1 = later table)",0.6693,0.8165,0.9629,0.6243,0.245,False,30.7805,47.0221
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",9,Shift of plug-in times (h),-0.5694,-0.4702,-0.3726,-0.4314,0.245,True,-8.9865,45.5949
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",9,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2371.8753,2635.1335,2865.8208,2667.942,0.245,True,-1.2297,18.5141
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",10,Easy bikes charging per night on the feeder(s),2187.6436,2404.8019,2615.8905,2458.4357,0.2353,True,-2.1816,17.4195
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",10,kWh from the grid per vehicle-night,8.0678,8.2723,8.4657,8.0516,0.2353,False,2.7413,4.9421
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",10,Easy-bike energy per night (kWh),17968.5737,19904.9226,21776.551,19794.2336,0.2353,True,0.5592,19.2378
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",10,"Arrival mix (0 = EICT table, 1 = later table)",0.6073,0.7393,0.8664,0.7419,0.2353,True,-0.3522,34.9333
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",10,Shift of plug-in times (h),-1.1989,-1.0874,-0.9862,-0.8792,0.2353,False,-23.6774,24.1863
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",10,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2763.7349,3032.561,3294.0938,3089.3402,0.2353,True,-1.8379,17.1674
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",11,Easy bikes charging per night on the feeder(s),2646.4152,2854.3435,3062.1453,2851.7058,0.2412,True,0.0925,14.5783
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",11,kWh from the grid per vehicle-night,9.2975,9.4184,9.5298,9.3289,0.2412,True,0.9596,2.4895
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",11,Easy-bike energy per night (kWh),24831.2887,26887.1807,28880.1681,26603.2526,0.2412,True,1.0673,15.2195
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",11,"Arrival mix (0 = EICT table, 1 = later table)",0.4059,0.5065,0.6099,0.5046,0.2412,True,0.3624,40.4264
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",11,Shift of plug-in times (h),-0.7165,-0.642,-0.5654,-0.6084,0.2412,True,-5.5167,24.8342
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",11,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3332.3001,3608.4709,3891.997,3607.7377,0.2412,True,0.0203,15.5138
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",12,Easy bikes charging per night on the feeder(s),3309.3878,3712.9507,4039.6424,3683.609,0.2091,True,0.7965,19.8244
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",12,kWh from the grid per vehicle-night,11.1889,11.6806,12.9686,11.9321,0.2091,True,-2.1082,14.915
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",12,Easy-bike energy per night (kWh),41042.5761,43542.0792,46374.4788,43953.3633,0.2091,True,-0.9357,12.1308
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",12,"Arrival mix (0 = EICT table, 1 = later table)",0.1352,0.2447,0.3553,0.2557,0.2091,True,-4.2838,86.0938
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",12,Shift of plug-in times (h),-0.1838,-0.1333,-0.0817,-0.1026,0.2091,True,-29.9051,99.5509
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",12,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4778.4448,5042.4691,5370.3054,5093.9741,0.2091,True,-1.0111,11.6188
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",13,Easy bikes charging per night on the feeder(s),3025.7156,3472.8517,3751.4235,3447.8771,0.1443,True,0.7243,21.048
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",13,kWh from the grid per vehicle-night,10.8419,11.0321,12.3762,10.9657,0.1443,True,0.6054,13.9919
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",13,Easy-bike energy per night (kWh),35937.6036,38458.9841,41202.2223,37808.3395,0.1443,True,1.7209,13.9245
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",13,"Arrival mix (0 = EICT table, 1 = later table)",0.1915,0.2923,0.3919,0.2867,0.1443,True,1.9799,69.9301
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",13,Shift of plug-in times (h),-0.7064,-0.6342,-0.5644,-0.5811,0.1443,True,-9.1309,24.4191
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",13,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4115.2104,4413.2783,4747.1961,4368.8705,0.1443,True,1.0165,14.4657
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",14,Easy bikes charging per night on the feeder(s),2330.6684,2654.2097,2939.8345,3060.8624,0.2048,False,-13.2856,19.9018
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",14,kWh from the grid per vehicle-night,11.1151,11.6489,13.0783,11.0794,0.2048,False,5.1397,17.7193
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",14,Easy-bike energy per night (kWh),28847.8782,31165.2553,33671.453,33912.533,0.2048,False,-8.1011,14.2236
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",14,"Arrival mix (0 = EICT table, 1 = later table)",0.4828,0.6079,0.7183,0.652,0.2048,True,-6.7602,36.1239
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",14,Shift of plug-in times (h),-0.092,-0.0143,0.0625,0.0817,0.2048,False,-117.486,189.0638
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",14,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3318.613,3597.309,3910.7941,3971.6375,0.2048,False,-9.425,14.9103
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",15,Easy bikes charging per night on the feeder(s),1699.6906,1882.336,2082.5782,2270.6927,0.2055,False,-17.103,16.8621
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",15,kWh from the grid per vehicle-night,8.1189,8.2846,8.4727,8.1296,0.2055,True,1.907,4.352
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",15,Easy-bike energy per night (kWh),13947.281,15599.8762,17428.9678,18459.7911,0.2055,False,-15.4927,18.8609
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",15,"Arrival mix (0 = EICT table, 1 = later table)",0.1368,0.291,0.4399,0.2364,0.2055,True,23.0882,128.2037
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",15,Shift of plug-in times (h),-0.2611,-0.1855,-0.1051,-0.1507,0.2055,True,-23.1433,103.4883
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",15,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2144.2473,2381.0258,2627.9692,2866.9484,0.2055,False,-16.9491,16.8724
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",16,Easy bikes charging per night on the feeder(s),2797.0342,3136.7142,3427.4311,3371.2523,0.2023,True,-6.957,18.6992
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",16,kWh from the grid per vehicle-night,11.2937,11.8392,13.1996,11.8245,0.2023,True,0.1242,16.1177
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",16,Easy-bike energy per night (kWh),34864.9538,37310.3299,39883.5732,39863.3608,0.2023,True,-6.4045,12.5896
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",16,"Arrival mix (0 = EICT table, 1 = later table)",0.2015,0.2893,0.383,0.2734,0.2023,True,5.8379,66.4211
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",16,Shift of plug-in times (h),0.2869,0.3463,0.4051,0.3585,0.2023,True,-3.403,32.9686
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",16,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3941.4588,4211.9972,4500.188,4496.7651,0.2023,True,-6.3327,12.4251
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",17,Easy bikes charging per night on the feeder(s),1000.7826,1204.2591,1393.7332,1586.6597,0.2231,False,-24.101,24.7659
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",17,kWh from the grid per vehicle-night,11.1529,11.7639,13.1296,11.3137,0.2231,True,3.9792,17.4718
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",17,Easy-bike energy per night (kWh),12205.1006,14271.5133,16244.5744,17950.9654,0.2231,False,-20.4972,22.5028
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",17,"Arrival mix (0 = EICT table, 1 = later table)",0.2037,0.4103,0.5973,0.5749,0.2231,True,-28.6242,68.4742
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",17,Shift of plug-in times (h),0.1117,0.2483,0.3957,0.2706,0.2231,True,-8.2428,104.9399
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",17,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1399.2858,1629.7226,1855.1811,2049.2473,0.2231,False,-20.4721,22.247
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",18,Easy bikes charging per night on the feeder(s),2169.0662,2401.1343,2651.7368,2427.0562,0.2161,True,-1.068,19.8871
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",18,kWh from the grid per vehicle-night,9.7384,9.9232,10.1253,9.52,0.2161,False,4.2361,4.0639
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",18,Easy-bike energy per night (kWh),21581.4988,23811.0068,26263.0811,23105.4784,0.2161,True,3.0535,20.2618
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",18,"Arrival mix (0 = EICT table, 1 = later table)",0.6727,0.8676,0.9881,0.8456,0.2161,True,2.602,37.2978
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",18,Shift of plug-in times (h),-0.6893,-0.5366,-0.4277,-0.3055,0.2161,False,-75.6234,85.6136
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",18,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2739.387,3030.3458,3360.484,3065.3952,0.2161,True,-1.1434,20.2616
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",19,Easy bikes charging per night on the feeder(s),2869.3395,3070.7343,3283.3028,3614.9906,0.2066,False,-15.0555,11.4513
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",19,kWh from the grid per vehicle-night,8.5953,8.7255,8.8453,8.75,0.2066,True,-0.2804,2.8567
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",19,Easy-bike energy per night (kWh),24906.9034,26799.6703,28752.6208,31631.1112,0.2066,False,-15.2743,12.158
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",19,"Arrival mix (0 = EICT table, 1 = later table)",0.0557,0.1516,0.2449,0.265,0.2066,False,-42.7825,71.3856
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",19,Shift of plug-in times (h),0.1474,0.2139,0.279,0.2209,0.2066,True,-3.1692,59.5558
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",19,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3618.7768,3861.4099,4135.9647,4545.3306,0.2066,False,-15.0467,11.3784
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",0,Easy bikes charging per night on the feeder(s),2804.9299,3145.2638,3384.0564,3044.5477,0.2111,True,3.3081,19.0218
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",0,kWh from the grid per vehicle-night,11.3318,11.8187,13.1785,11.93,0.2111,True,-0.933,15.479
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",0,Easy-bike energy per night (kWh),35661.3013,37354.7406,39078.2901,36321.326,0.2111,True,2.8452,9.4077
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",0,"Arrival mix (0 = EICT table, 1 = later table)",0.5504,0.6287,0.7166,0.4787,0.2111,False,31.3239,34.7102
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",0,Shift of plug-in times (h),-0.59,-0.5289,-0.4649,-0.4611,0.2111,False,-14.6893,27.1414
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",0,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4032.1784,4212.8991,4411.2742,4119.3608,0.2111,True,2.2707,9.2028
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",1,Easy bikes charging per night on the feeder(s),2822.5936,3172.8136,3416.5452,3589.3649,0.214,False,-11.6052,16.5475
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",1,kWh from the grid per vehicle-night,11.3248,11.8724,13.3108,11.0864,0.214,False,7.0899,17.9141
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",1,Easy-bike energy per night (kWh),36006.9833,37839.9485,39656.897,39792.9656,0.214,False,-4.9079,9.1723
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",1,"Arrival mix (0 = EICT table, 1 = later table)",0.4545,0.5361,0.6252,0.4882,0.214,True,9.7983,34.9674
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",1,Shift of plug-in times (h),-0.4335,-0.3788,-0.3149,-0.3308,0.214,True,-14.4996,35.8262
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",1,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4094.4543,4300.3,4506.5949,4600.883,0.214,False,-6.5332,8.9579
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",2,Easy bikes charging per night on the feeder(s),2545.4601,2711.6784,2880.2441,3132.7074,0.2335,False,-13.4398,10.6867
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",2,kWh from the grid per vehicle-night,9.7436,9.8803,10.0207,9.6463,0.2335,False,2.4255,2.8726
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",2,Easy-bike energy per night (kWh),25113.1854,26814.4272,28459.6115,30219.159,0.2335,False,-11.2668,11.0739
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",2,"Arrival mix (0 = EICT table, 1 = later table)",0.179,0.2891,0.3932,0.3054,0.2335,True,-5.3653,70.112
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",2,Shift of plug-in times (h),0.0441,0.1067,0.1783,0.1897,0.2335,False,-43.7719,70.7633
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",2,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3195.036,3431.9664,3643.8776,3960.0452,0.2335,False,-13.3352,11.3343
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",3,Easy bikes charging per night on the feeder(s),1352.6916,1505.2103,1659.0218,1991.9779,0.2354,False,-24.4364,15.3782
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",3,kWh from the grid per vehicle-night,10.5429,10.8116,11.1215,10.359,0.2354,False,4.3696,5.5855
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",3,Easy-bike energy per night (kWh),14775.2827,16287.2567,17845.7501,20634.8774,0.2354,False,-21.0693,14.88
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",3,"Arrival mix (0 = EICT table, 1 = later table)",0.3754,0.5284,0.713,0.6428,0.2354,True,-17.8031,52.5252
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",3,Shift of plug-in times (h),0.391,0.5092,0.6345,0.5507,0.2354,True,-7.5369,44.2265
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",3,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1724.0239,1902.172,2098.1038,2516.5587,0.2354,False,-24.4138,14.8647
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",4,Easy bikes charging per night on the feeder(s),1625.2048,1776.927,1920.8702,2010.2458,0.2401,False,-11.6065,14.7079
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",4,kWh from the grid per vehicle-night,9.0315,9.171,9.316,8.9663,0.2401,False,2.283,3.1734
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",4,Easy-bike energy per night (kWh),14854.3885,16310.6892,17631.2586,18024.5485,0.2401,False,-9.5085,15.406
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",4,"Arrival mix (0 = EICT table, 1 = later table)",0.3073,0.4349,0.5655,0.3796,0.2401,True,14.5422,68.033
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",4,Shift of plug-in times (h),-0.4705,-0.3893,-0.2996,-0.2589,0.2401,False,-50.3644,66.0178
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",4,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2065.4198,2245.9679,2429.6431,2541.5928,0.2401,False,-11.6315,14.3305
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",5,Easy bikes charging per night on the feeder(s),2934.6266,3106.1622,3278.0113,3204.2838,0.2455,True,-3.0622,10.7164
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",5,kWh from the grid per vehicle-night,8.404,8.5138,8.6227,8.3627,0.2455,False,1.8064,2.6157
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",5,Easy-bike energy per night (kWh),24839.9153,26441.0296,28067.8824,26796.4968,0.2455,True,-1.3265,12.0462
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",5,"Arrival mix (0 = EICT table, 1 = later table)",0.6015,0.7263,0.8624,0.7883,0.2455,True,-7.8671,33.1009
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",5,Shift of plug-in times (h),-0.3495,-0.2493,-0.1501,-0.0452,0.2455,False,-451.999,441.382
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",5,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3698.0772,3919.6114,4143.8917,4044.4778,0.2455,True,-3.0873,11.0228
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",6,Easy bikes charging per night on the feeder(s),2857.3694,3181.2476,3406.2499,3264.574,0.2026,True,-2.5524,16.8132
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",6,kWh from the grid per vehicle-night,11.3465,11.7833,13.0274,11.9356,0.2026,True,-1.2758,14.0832
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",6,Easy-bike energy per night (kWh),35743.7293,37736.8678,39567.0687,38964.6657,0.2026,True,-3.1511,9.8123
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",6,"Arrival mix (0 = EICT table, 1 = later table)",0.7228,0.8213,0.9301,0.8587,0.2026,True,-4.3537,24.141
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",6,Shift of plug-in times (h),0.2163,0.2942,0.3763,0.3874,0.2026,False,-24.0481,41.3059
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",6,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4056.8451,4298.9988,4502.6058,4403.3579,0.2026,True,-2.37,10.1232
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",7,Easy bikes charging per night on the feeder(s),3155.5944,3357.2253,3552.6975,3723.0925,0.2417,False,-9.827,10.6659
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",7,kWh from the grid per vehicle-night,9.5285,9.6352,9.749,9.5058,0.2417,False,1.3616,2.3194
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",7,Easy-bike energy per night (kWh),30394.5588,32356.3843,34295.0122,35391.0279,0.2417,False,-8.5746,11.021
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",7,"Arrival mix (0 = EICT table, 1 = later table)",0.5672,0.6604,0.7674,0.5988,0.2417,True,10.2915,33.4334
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",7,Shift of plug-in times (h),-0.4489,-0.3799,-0.3029,-0.2963,0.2417,False,-28.1782,49.255
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",7,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3955.511,4233.1532,4486.7107,4699.1965,0.2417,False,-9.9175,11.3041
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",8,Easy bikes charging per night on the feeder(s),2207.5543,2371.5149,2536.85,2765.3922,0.242,False,-14.2431,11.9077
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",8,kWh from the grid per vehicle-night,8.563,8.696,8.8303,8.6082,0.242,True,1.0195,3.1048
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",8,Easy-bike energy per night (kWh),19075.0414,20621.4428,22184.8617,23805.1192,0.242,False,-13.3739,13.0637
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",8,"Arrival mix (0 = EICT table, 1 = later table)",0.4635,0.5785,0.6935,0.6243,0.242,True,-7.3434,36.8374
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",8,Shift of plug-in times (h),0.062,0.1502,0.2496,0.3029,0.242,False,-50.4166,61.9246
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",8,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2772.9216,2979.4449,3171.9517,3455.1423,0.242,False,-13.7678,11.5489
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",9,Easy bikes charging per night on the feeder(s),1577.0419,1714.3065,1852.7304,2151.4278,0.1759,False,-20.3177,12.8142
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",9,kWh from the grid per vehicle-night,10.1107,10.3053,10.5076,10.1347,0.1759,True,1.6839,3.9157
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",9,Easy-bike energy per night (kWh),16232.1428,17667.6859,19067.9894,21803.9728,0.1759,False,-18.9703,13.0061
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",9,"Arrival mix (0 = EICT table, 1 = later table)",0.2184,0.3826,0.56,0.4833,0.1759,True,-20.833,70.6871
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",9,Shift of plug-in times (h),0.6021,0.6973,0.8006,0.689,0.1759,True,1.2015,28.8062
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",9,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2004.247,2174.7943,2348.4428,2720.1197,0.1759,False,-20.0478,12.6537
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",10,Easy bikes charging per night on the feeder(s),2343.042,2603.7558,2810.1938,2738.4874,0.1813,True,-4.9199,17.0588
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",10,kWh from the grid per vehicle-night,11.3385,11.8275,13.1282,11.3246,0.1813,False,4.4409,15.8031
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",10,Easy-bike energy per night (kWh),29436.4292,30988.4115,32609.0811,31012.2975,0.1813,True,-0.077,10.2303
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",10,"Arrival mix (0 = EICT table, 1 = later table)",0.6341,0.7372,0.8566,0.9348,0.1813,False,-21.1379,23.8003
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",10,Shift of plug-in times (h),-0.4438,-0.3695,-0.2793,-0.0121,0.1813,False,-2958.7984,1362.4213
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",10,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3347.4814,3509.4551,3695.4627,3540.077,0.1813,True,-0.865,9.8298
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",11,Easy bikes charging per night on the feeder(s),3624.4639,3816.4289,3997.11,3641.2511,0.1682,True,4.8109,10.234
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",11,kWh from the grid per vehicle-night,10.3494,10.4552,10.5608,10.2813,0.1682,False,1.6914,2.0561
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",11,Easy-bike energy per night (kWh),37943.5116,39921.1267,41719.5368,37436.7857,0.1682,False,6.6361,10.0864
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",11,"Arrival mix (0 = EICT table, 1 = later table)",0.4728,0.5423,0.61,0.4196,0.1682,False,29.2525,32.7073
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",11,Shift of plug-in times (h),-0.9494,-0.9041,-0.8547,-0.8751,0.1682,True,-3.3169,10.8125
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",11,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4613.894,4868.9523,5113.3921,4622.2615,0.1682,True,5.337,10.8064
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",12,Easy bikes charging per night on the feeder(s),2916.8164,3155.4075,3952.8231,3313.1341,0.1097,True,-4.7606,31.2697
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",12,kWh from the grid per vehicle-night,10.6612,10.8038,10.9601,10.7128,0.1097,True,0.8495,2.7901
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",12,Easy-bike energy per night (kWh),31671.2244,34087.9522,42523.5142,35492.9249,0.1097,True,-3.9585,30.5759
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",12,"Arrival mix (0 = EICT table, 1 = later table)",0.3324,0.4367,0.5535,0.3581,0.1097,True,21.9333,61.7349
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",12,Shift of plug-in times (h),-0.3631,-0.3007,-0.2178,-0.2633,0.1097,True,-14.205,55.1696
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",12,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3727.3338,4008.8927,5040.665,4219.0973,0.1097,True,-4.9822,31.1283
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",13,Easy bikes charging per night on the feeder(s),2307.2005,2571.3583,2802.6171,2738.4994,0.1866,True,-6.1034,18.0908
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",13,kWh from the grid per vehicle-night,11.2069,11.812,13.1715,11.0896,0.1866,False,6.5144,17.7156
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",13,Easy-bike energy per night (kWh),28904.4192,30615.321,32261.5819,30368.84,0.1866,True,0.8116,11.0546
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",13,"Arrival mix (0 = EICT table, 1 = later table)",0.676,0.7805,0.9101,0.8585,0.1866,True,-9.0849,27.2641
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",13,Shift of plug-in times (h),-0.5483,-0.4721,-0.3843,-0.3084,0.1866,False,-53.0735,53.1768
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",13,"Easy-bike peak on the feeder(s) (kW, hourly mean)",3251.595,3462.5161,3645.4036,3495.9258,0.1866,True,-0.9557,11.2648
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",14,Easy bikes charging per night on the feeder(s),3634.8338,4028.8347,4312.2262,3989.2254,0.1705,True,0.9929,16.9805
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",14,kWh from the grid per vehicle-night,11.3154,11.8434,13.0696,11.8405,0.1705,True,0.0245,14.8147
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",14,Easy-bike energy per night (kWh),45707.1353,47871.182,50011.9655,47234.4493,0.1705,True,1.348,9.1138
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",14,"Arrival mix (0 = EICT table, 1 = later table)",0.3939,0.4507,0.5131,0.3888,0.1705,False,15.9117,30.6573
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",14,Shift of plug-in times (h),-0.669,-0.6225,-0.5779,-0.6002,0.1705,True,-3.7144,15.1658
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",14,"Easy-bike peak on the feeder(s) (kW, hourly mean)",5165.243,5398.5883,5630.4463,5331.8711,0.1705,True,1.2513,8.725
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",15,Easy bikes charging per night on the feeder(s),3285.7006,3461.8321,3647.9716,3731.7118,0.2455,False,-7.2321,9.7079
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",15,kWh from the grid per vehicle-night,10.5537,10.6781,10.8108,10.5173,0.2455,False,1.529,2.4445
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",15,Easy-bike energy per night (kWh),35185.4191,36951.3698,38857.9567,39247.4404,0.2455,False,-5.8502,9.3574
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",15,"Arrival mix (0 = EICT table, 1 = later table)",0.1029,0.1795,0.2639,0.1152,0.2455,True,55.7706,139.7211
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",15,Shift of plug-in times (h),-0.4199,-0.3769,-0.3302,-0.3217,0.2455,False,-17.1592,27.8649
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",15,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4173.409,4384.7377,4637.7782,4727.0318,0.2455,False,-7.2412,9.8237
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",16,Easy bikes charging per night on the feeder(s),1754.4512,1900.3631,2039.6631,2528.2966,0.2259,False,-24.8362,11.2808
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",16,kWh from the grid per vehicle-night,9.7671,9.9694,10.1582,9.7002,0.2259,False,2.7755,4.032
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",16,Easy-bike energy per night (kWh),17399.8705,18944.4821,20418.9692,24524.9981,0.2259,False,-22.7544,12.3103
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",16,"Arrival mix (0 = EICT table, 1 = later table)",0.3933,0.5922,0.8113,0.8568,0.2259,False,-30.884,48.7834
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",16,Shift of plug-in times (h),0.6764,0.8155,0.9591,0.9584,0.2259,True,-14.9111,29.4978
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",16,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2216.1902,2410.7793,2575.6545,3193.6488,0.2259,False,-24.5133,11.2556
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",17,Easy bikes charging per night on the feeder(s),3484.5863,3682.0477,3874.074,3710.338,0.222,True,-0.7625,10.4974
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",17,kWh from the grid per vehicle-night,11.0078,11.1255,11.2573,10.9379,0.222,False,1.7153,2.2812
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",17,Easy-bike energy per night (kWh),38920.6554,40972.7629,42954.0928,40583.3993,0.222,True,0.9594,9.9386
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",17,"Arrival mix (0 = EICT table, 1 = later table)",0.7866,0.8635,0.9445,0.7792,0.222,False,10.8194,20.2667
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",17,Shift of plug-in times (h),-0.6796,-0.6249,-0.5652,-0.5647,0.222,False,-10.6583,20.2688
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",17,"Easy-bike peak on the feeder(s) (kW, hourly mean)",4454.751,4700.7248,4936.5827,4701.2596,0.222,True,-0.0114,10.249
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",18,Easy bikes charging per night on the feeder(s),2216.5458,2379.9841,2545.2228,2590.5211,0.2295,False,-8.1272,12.6877
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",18,kWh from the grid per vehicle-night,8.2362,8.3614,8.481,8.3249,0.2295,True,0.4388,2.9402
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",18,Easy-bike energy per night (kWh),18426.1606,19898.7072,21363.8705,21565.7598,0.2295,False,-7.7301,13.6221
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",18,"Arrival mix (0 = EICT table, 1 = later table)",0.1415,0.2377,0.3299,0.1249,0.2295,False,90.2442,150.7454
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",18,Shift of plug-in times (h),-0.5518,-0.4926,-0.4381,-0.5192,0.2295,True,5.1221,21.8974
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",18,"Easy-bike peak on the feeder(s) (kW, hourly mean)",2790.4458,2992.9156,3194.1609,3260.3234,0.2295,False,-8.2019,12.3827
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",19,Easy bikes charging per night on the feeder(s),1452.776,1604.546,1752.491,2074.4549,0.2033,False,-22.6522,14.4479
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",19,kWh from the grid per vehicle-night,8.5056,8.6975,8.8952,8.4809,0.2033,False,2.555,4.5938
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",19,Easy-bike energy per night (kWh),12531.6872,13971.8126,15315.4648,17593.1432,0.2033,False,-20.5838,15.8231
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",19,"Arrival mix (0 = EICT table, 1 = later table)",0.3746,0.5159,0.6748,0.6064,0.2033,True,-14.9265,49.5151
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",19,Shift of plug-in times (h),0.2364,0.3672,0.5031,0.4603,0.2033,True,-20.2186,57.9286
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",19,"Easy-bike peak on the feeder(s) (kW, hourly mean)",1814.876,2012.6337,2196.5301,2597.0721,0.2033,False,-22.5037,14.6956

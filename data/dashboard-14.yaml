@@ -1,0 +1,23 @@
+header:
+  tab: "Trips map"
+  title: "Where easy-bike trips start and end (agent model)"
+  description: "All 479,976 simulated trips (1 % sample, not scaled). Stops are random points in each thana, snapped to the nearest road (synthetic). Use the buttons at the bottom left to switch between origins and destinations."
+layout:
+  row1:
+    - type: "hexagons"
+      title: "Trip origins and destinations"
+      height: 14
+      file: "matsim/trips_od.csv.gz"
+      projection: "EPSG:4326"
+      center: [90.41, 23.78]
+      zoom: 11
+      radius: 250
+      maxHeight: 60
+      aggregations:
+        OD Summary:
+          - title: "Origins"
+            x: "start_x"
+            y: "start_y"
+          - title: "Destinations"
+            x: "end_x"
+            y: "end_y"

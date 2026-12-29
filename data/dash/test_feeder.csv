@@ -1,0 +1,9 @@
+Scenario,Garages on the feeder,Easy bikes until voltage < 0.90 pu,"Lowest voltage with 2,000 (pu)","Feeder peak with 2,000 (MW)"
+30 % to daytime solar hubs,far end,250,0.741,6.231
+30 % to daytime solar hubs,spread,1000,0.876,5.748
+faster 8 h chargers,far end,250,,8.688
+faster 8 h chargers,spread,500,0.842,7.367
+timer from 23:00,far end,250,0.622,7.736
+timer from 23:00,spread,750,0.86,6.521
+uncontrolled,far end,250,0.617,7.878
+uncontrolled,spread,750,0.857,6.624

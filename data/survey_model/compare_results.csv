@@ -1,0 +1,7 @@
+result,assumed_2M,survey_2M,assumed_1M,survey_1M
+"Peak, uncontrolled (MW)",1145.5,2281.6,572.7,1140.8
+Peak P5 (MW),441.4,797.5,355.3,651.0
+Peak P50 (MW),873.2,1518.1,661.6,1132.3
+Peak P95 (MW),1459.2,2173.2,1185.7,1830.7
+Energy per night (MWh),12600.0,16776.0,6300.0,8388.0
+Share of national demand at 01:00 (%),10.1,18.2,5.0,9.1

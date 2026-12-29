@@ -1,0 +1,24 @@
+header:
+  tab: "Survey and inputs"
+  title: "Measured and surveyed inputs, parameters and sources"
+  description: "Plug-in times: Awal et al. 2019 (two papers, survey of >200 easy bikes). Charge curve: Fattah 2018, AIUB MEng thesis, Table B.1 (5 x 12 V 140 Ah pack, local 60 V charger)."
+layout:
+  row1:
+    - type: "bar"
+      title: "Share of easy bikes connected, by time of day (%)"
+      dataset: "dash/plugin_survey_chart.csv"
+      x: "Period"
+      columns: ["Connected EICT table (%)", "Connected Energy Consumption table (%)"]
+      xAxisName: "Period"
+      yAxisName: "%"
+    - type: "line"
+      title: "Measured charge: battery power and current over 10 hours"
+      dataset: "dash/charge_curve.csv"
+      x: "Clock"
+      columns: ["Battery power (kW)", "Charging current (A)"]
+      xAxisName: "Clock time"
+      yAxisName: "kW / A"
+  row2:
+    - type: "csv"
+      title: "Parameters with sources"
+      dataset: "dash/parameters.csv"

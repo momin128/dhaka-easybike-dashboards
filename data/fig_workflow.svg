@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="Arial, sans-serif">
+<rect width="880" height="500" fill="#F7F6F1"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#777"/></marker></defs>
+<text x="20" y="30" font-size="18" font-weight="bold" fill="#14213D">Six steps turn open data into thana-level charging load</text>
+<text x="140.0" y="58" font-size="12" font-weight="bold" fill="#2F6FB5" text-anchor="middle">OPEN DATA</text>
+<rect x="20" y="70" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="140.0" y="100" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">OpenStreetMap + HDX</text>
+<rect x="20" y="140" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="140.0" y="170" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">Census 2022 (BBS)</text>
+<rect x="20" y="280" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="140.0" y="310" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">CPD 2025 field study</text>
+<rect x="20" y="350" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="140.0" y="380" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">PGCB + DESCO demand</text>
+<rect x="20" y="420" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="140.0" y="450" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">Ranges + assumptions</text>
+<text x="440.0" y="58" font-size="12" font-weight="bold" fill="#2F6FB5" text-anchor="middle">MODEL STEPS</text>
+<rect x="320" y="70" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="440.0" y="100" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">1 Zones</text>
+<rect x="320" y="140" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="440.0" y="170" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">2 Population per thana</text>
+<rect x="320" y="210" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="440.0" y="240" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">3 Fleet shares</text>
+<rect x="320" y="280" width="240" height="50" rx="8" fill="#DCE8F5" stroke="#2F6FB5" stroke-width="2"/>
+<text x="440.0" y="310" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">4 Charging model</text>
+<rect x="320" y="350" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="440.0" y="380" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">5 Grid comparison</text>
+<rect x="320" y="420" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="440.0" y="450" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">6 Monte Carlo</text>
+<text x="740.0" y="58" font-size="12" font-weight="bold" fill="#2F6FB5" text-anchor="middle">OUTPUTS</text>
+<rect x="620" y="70" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="740.0" y="100" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">42 thanas, 302 km²</text>
+<rect x="620" y="140" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="740.0" y="170" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">10.3 M people mapped</text>
+<rect x="620" y="210" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="740.0" y="240" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">Thana peaks and maps</text>
+<rect x="620" y="280" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="740.0" y="310" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">Profiles, peaks, costs</text>
+<rect x="620" y="350" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="740.0" y="380" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">18% of demand at 01:00</text>
+<rect x="620" y="420" width="240" height="50" rx="8" fill="#FFFDF8" stroke="#BBB" stroke-width="1"/>
+<text x="740.0" y="450" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">Peak 797-2,173 MW (P5-P95)</text>
+<line x1="260" y1="95.0" x2="318" y2="95.0" stroke="#777" marker-end="url(#a)"/>
+<line x1="260" y1="165.0" x2="318" y2="165.0" stroke="#777" marker-end="url(#a)"/>
+<line x1="260" y1="305.0" x2="318" y2="305.0" stroke="#777" marker-end="url(#a)"/>
+<line x1="260" y1="375.0" x2="318" y2="375.0" stroke="#777" marker-end="url(#a)"/>
+<line x1="260" y1="445.0" x2="318" y2="445.0" stroke="#777" marker-end="url(#a)"/>
+<line x1="560" y1="95.0" x2="618" y2="95.0" stroke="#777" marker-end="url(#a)"/>
+<line x1="560" y1="165.0" x2="618" y2="165.0" stroke="#777" marker-end="url(#a)"/>
+<line x1="560" y1="235.0" x2="618" y2="235.0" stroke="#777" marker-end="url(#a)"/>
+<line x1="560" y1="305.0" x2="618" y2="305.0" stroke="#777" marker-end="url(#a)"/>
+<line x1="560" y1="375.0" x2="618" y2="375.0" stroke="#777" marker-end="url(#a)"/>
+<line x1="560" y1="445.0" x2="618" y2="445.0" stroke="#777" marker-end="url(#a)"/>
+<line x1="440.0" y1="120" x2="440.0" y2="138" stroke="#777" marker-end="url(#a)"/>
+<line x1="440.0" y1="190" x2="440.0" y2="208" stroke="#777" marker-end="url(#a)"/>
+<line x1="440.0" y1="260" x2="440.0" y2="278" stroke="#777" marker-end="url(#a)"/>
+<line x1="440.0" y1="330" x2="440.0" y2="348" stroke="#777" marker-end="url(#a)"/>
+</svg>

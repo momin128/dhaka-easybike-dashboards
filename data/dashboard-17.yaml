@@ -1,0 +1,17 @@
+header:
+  tab: "Feeder power flow"
+  title: "Power flow on three rebuilt DPDC 11 kV feeders (pandapower)"
+  description: "Transformers from the DPDC public GIS; route rebuilt from GIS poles; household load calibrated to DPDC feeder data. src/dpdc_feeder_powerflow.py"
+layout:
+  row1:
+    - type: "text"
+      title: "Line loading and voltage, uncontrolled against coordinated charging"
+      file: "dash/md_feeder_pf_fig.md"
+  row2:
+    - type: "csv"
+      title: "All cases (fleet, household load, conductor, charging strategy)"
+      dataset: "feeder_powerflow/dash_results.csv"
+  row3:
+    - type: "text"
+      title: "Method and results"
+      file: "feeder_powerflow/md_feeder_pf.md"

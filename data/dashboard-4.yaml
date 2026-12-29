@@ -1,0 +1,54 @@
+header:
+  tab: "DPDC feeders"
+  title: "Load on the real DPDC distribution network (south Dhaka)"
+  description: "DPDC public GIS: 712 feeder areas and 22,438 transformers. Thana peak x share of the thana inside DPDC feeder areas, spread over transformers by kVA, summed per feeder. Base load not included: a screening index. North Dhaka (DESCO) has no public feeder map."
+layout:
+  row1:
+    - type: "map"
+      title: "Easy-bike peak per DPDC feeder (MW, 2 million vehicles)"
+      height: 12
+      center: [90.42, 23.73]
+      zoom: 11.4
+      shapes:
+        file: "dash/dpdc_feeders.geojson"
+        join: "feeder"
+      datasets:
+        fd: "dash/dpdc_feeders.csv"
+      display:
+        fill:
+          dataset: "fd"
+          columnName: "easybike_peak_MW"
+          join: "feeder"
+          colorRamp:
+            ramp: "YlOrRd"
+            steps: 6
+    - type: "map"
+      title: "Easy-bike peak as % of feeder transformer capacity (capped at 150 %)"
+      height: 12
+      center: [90.42, 23.73]
+      zoom: 11.4
+      shapes:
+        file: "dash/dpdc_feeders.geojson"
+        join: "feeder"
+      datasets:
+        fd: "dash/dpdc_feeders.csv"
+      display:
+        fill:
+          dataset: "fd"
+          columnName: "easybike_pct_capped"
+          join: "feeder"
+          colorRamp:
+            ramp: "YlOrRd"
+            steps: 6
+  row2:
+    - type: "csv"
+      title: "25 DPDC feeders with the largest easy-bike peak"
+      dataset: "dash/dpdc_top_feeders.csv"
+    - type: "csv"
+      title: "Substations (OpenStreetMap) with assigned peak"
+      description: "Nearest substation to each thana centre; rough proxy for supply areas"
+      dataset: "dash/substations.csv"
+  row3:
+    - type: "text"
+      title: "Feeder and substation maps"
+      file: "dash/md_feeders.md"

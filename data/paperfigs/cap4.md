@@ -1,0 +1,1 @@
+**Fig. 4.** (a) Dhaka easy-bike load under five charging strategies for the same energy need (the timer leaves 5.4 % undelivered). (b) National demand (PGCB hourly mean, Jun 2024–Jun 2025) with Dhaka's easy-bikes uncontrolled and with valley filling.

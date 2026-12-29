@@ -1,0 +1,25 @@
+header:
+  tab: "Trips"
+  title: "Easy-bike trips (agent model)"
+  description: "One trip = one car leg in MATSim between two stops. Full fleet = sample x100. Distance per vehicle was tuned to about 100 km/day (Khan et al. 2022)."
+layout:
+  row1:
+    - type: "csv"
+      title: "Trip statistics"
+      dataset: "matsim/trip_stats.csv"
+      showAllRows: true
+    - type: "bar"
+      title: "Trip distance distribution (trips per day, full fleet)"
+      dataset: "matsim/trip_distance.csv"
+      x: "distance_km"
+      columns: ["trips_full_fleet"]
+      xAxisName: "Trip distance (km)"
+      yAxisName: "Trips per day"
+  row2:
+    - type: "bar"
+      title: "Departures by hour (full fleet)"
+      dataset: "matsim/departures_by_hour.csv"
+      x: "hour"
+      columns: ["departures_full_fleet"]
+      xAxisName: "Hour"
+      yAxisName: "Departures"

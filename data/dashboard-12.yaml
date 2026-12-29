@@ -1,0 +1,61 @@
+header:
+  tab: "Traffic"
+  title: "Easy-bike traffic on the road network (agent model)"
+  description: "Volumes are easy bikes only, scaled x100. The sample ran at full road capacity (no congestion feedback), so volume/capacity shows how far 1.8 million easy bikes alone would exceed OpenStreetMap default capacities (easy bike = 0.5 car unit, assumption). A 1 % run with scaled capacity gridlocked: 17,664 of 18,000 vehicles were still stuck at the end."
+layout:
+  row1:
+    - type: "map"
+      title: "Easy bikes per day on each road (both directions)"
+      height: 12
+      center: [90.41, 23.78]
+      zoom: 11
+      shapes:
+        file: "matsim/links.geojson"
+        join: "id"
+      datasets:
+        l: "matsim/links.csv"
+      display:
+        lineColor:
+          dataset: "l"
+          columnName: "easybikes_per_day"
+          join: "id"
+          colorRamp:
+            ramp: "Viridis"
+            steps: 6
+        lineWidth:
+          dataset: "l"
+          columnName: "easybikes_per_day"
+          join: "id"
+          scaleFactor: 4000
+    - type: "map"
+      title: "Peak-hour volume/capacity (easy bikes only)"
+      height: 12
+      center: [90.41, 23.78]
+      zoom: 11
+      shapes:
+        file: "matsim/links.geojson"
+        join: "id"
+      datasets:
+        l: "matsim/links.csv"
+      display:
+        lineColor:
+          dataset: "l"
+          columnName: "vc_peak_hour"
+          join: "id"
+          colorRamp:
+            ramp: "RdYlBu"
+            reverse: true
+            steps: 5
+            breakpoints: "0.5,1,2,4"
+  row2:
+    - type: "area"
+      title: "Easy-bike km by road type and hour (full fleet)"
+      dataset: "matsim/vkm_by_road_type_hour.csv"
+      x: "hour"
+      columns: ["residential", "tertiary", "secondary", "primary", "unclassified", "living_street"]
+      xAxisName: "Hour"
+      yAxisName: "km"
+    - type: "csv"
+      title: "Per road type"
+      dataset: "matsim/traffic_by_road_type.csv"
+      showAllRows: true

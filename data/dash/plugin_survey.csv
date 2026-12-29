@@ -1,0 +1,8 @@
+Period,"Connected, EICT table (%)","Connected, Energy Consumption table (%)",Note
+19:00-20:00,20,20,EICT 2019 Table I (survey of >200 easy bikes): 'All connected 7 pm to 8 pm 20'
+20:00-21:00,20,40,EICT 2019 lists 20 % for 8-9 pm; Awal et al. Energy Consumption Analysis paper lists 40 %
+21:00-22:00,50,90,
+22:00-06:00,100,100,
+06:00-07:00,60,60,plug-out begins
+07:00-08:00,30,30,
+08:00-19:00,0,0,

@@ -1,0 +1,7 @@
+parameter,p5,median,p95,truth,acceptance,days
+Easy bikes charging per night on the feeder(s),1377.542,1682.115,2011.337,1595.937,0.233,7
+kWh from the grid per vehicle-night,9.852,10.302,10.812,10.515,0.233,7
+Easy-bike energy per night (kWh),14235.223,17380.138,20707.641,16781.453,0.233,7
+"Arrival mix (0 = EICT table, 1 = later table)",0.317,0.621,0.926,0.81,0.233,7
+Shift of plug-in times (h),-1.027,-0.816,-0.565,-0.801,0.233,7
+"Easy-bike peak on the feeder(s) (kW, hourly mean)",1758.114,2149.014,2558.013,2029.715,0.233,7

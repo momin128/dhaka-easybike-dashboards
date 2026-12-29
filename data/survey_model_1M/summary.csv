@@ -1,0 +1,21 @@
+key,value,note
+vehicles_charging_per_night,900000.000,fleet x share (central)
+energy_per_night_MWh,8388.000,"central, from the grid"
+full_charge_DC_kWh,9.053,"measured, Fattah 2018"
+peak_uncontrolled_MW,1140.803,"central, all of Dhaka city"
+peak_time_uncontrolled,23:13,clock time of the city peak
+load_at_national_peak_hour_MW,186.645,"mean over 19:00-20:00, the hour of highest PGCB demand"
+peak_MW_p5,650.956,"Monte Carlo 20,000 draws"
+peak_MW_p50,1132.318,
+peak_MW_p95,1830.664,
+peak_time_p50_h,21.983,"clock hour of the peak, median over draws"
+energy_GWh_p5,4.745,
+energy_GWh_p50,8.433,
+energy_GWh_p95,13.965,
+easybike_share_of_national_at_01h_pct,9.079,"uncontrolled, central"
+easybike_share_of_national_at_20h_pct,2.988,"uncontrolled, central"
+dpdc_transformers_used,18741,of 22438 with kVA and location; the rest lie outside the 42 city thanas
+dpdc_feeders_with_easybike_load,651,DPDC feeders with at least one transformer inside the city thanas
+city_peak_in_dpdc_area_MW,629.162,thana peaks x share of thana area inside DPDC feeder polygons; the rest is DESCO area
+dpdc_feeders_over_20pct_of_dt_capacity,126,easy-bike peak > 20 % of summed transformer capacity
+dpdc_feeders_over_50pct_of_dt_capacity,5,

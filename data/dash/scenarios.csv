@@ -1,0 +1,8 @@
+Scenario,Peak 2 M (MW),Peak 1 M (MW),Time of peak,Energy missing at departure (%),Bill 2 M (million BDT per night)
+Uncontrolled,2281.6,1140.8,23:13,0.08,174.04
+Timer: charging held until 23:00,2366.3,1183.2,01:01,5.0,153.32
+Faster chargers (8 h),2832.8,1416.4,22:22,0.0,177.48
+30 % at daytime solar hubs,1597.1,798.6,23:13,0.08,170.2
+20 % top up 13:00-16:00,2255.4,1127.7,21:59,0.06,173.99
+Power cut 00:00-02:00,2281.6,1140.8,23:13,5.29,165.62
+Hot season (+20 % energy),2394.5,1197.2,21:59,2.13,202.94

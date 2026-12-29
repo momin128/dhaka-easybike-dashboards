@@ -1,0 +1,17 @@
+cohorts,scenario,peak_MW,peak_time,load_at_national_peak_19_20h_MW,national_peak_with_easybikes_MW,energy_MWh,not_delivered_pct,bill_million_BDT_per_night,how
+Survey,Uncontrolled,2381.7,21:45,470.7,14891.0,16770.0,0.04,175.38,simulated: full measured power from plug-in
+Survey,Timer from 23:00,2446.4,23:00,0.0,14622.0,15865.0,5.43,152.62,simulated: charging held until the 17-23 h peak tariff ends
+Survey,Spread rule in each charger,1747.9,21:45,293.6,14257.0,16538.0,1.42,169.07,simulated: each charger spreads the rest of its energy evenly over the time left; no communication
+Survey,"Spread rule, full energy",1833.8,01:00,293.6,14315.0,16770.0,0.04,171.51,simulated: spread rule that switches to full power when the taper needs all the time left; no communication
+Survey,Optimised: lowest Dhaka peak,1611.0,02:00,470.7,14228.0,16770.0,0.04,172.75,"linear program, minimise the highest 15-min load"
+Survey,Optimised: fill the national night valley,2219.8,01:30,457.3,13440.0,16770.0,0.04,168.96,"linear program, minimise the highest national demand including easy bikes"
+Survey,Optimised: lowest bill (time-of-use),2391.5,23:15,81.1,14560.0,16770.0,0.04,165.44,"linear program, minimise the electricity bill under the 17-23 h peak tariff"
+Survey,"Optimised: lowest bill, peak capped",1691.6,03:15,328.8,14201.0,16770.0,0.04,171.59,"linear program, lowest bill with load held within 5 % of the lowest possible peak"
+Agent,Uncontrolled,2405.9,21:30,566.3,14969.0,16595.0,0.14,174.78,simulated: full measured power from plug-in
+Agent,Timer from 23:00,2472.0,23:00,0.0,14647.0,15590.0,6.19,149.97,simulated: charging held until the 17-23 h peak tariff ends
+Agent,Spread rule in each charger,1723.8,21:30,346.8,14287.0,16388.0,1.38,168.21,simulated: each charger spreads the rest of its energy evenly over the time left; no communication
+Agent,"Spread rule, full energy",1797.0,02:00,346.8,14334.0,16595.0,0.14,170.42,simulated: spread rule that switches to full power when the taper needs all the time left; no communication
+Agent,Optimised: lowest Dhaka peak,1573.2,01:30,566.3,14244.0,16595.0,0.14,171.59,"linear program, minimise the highest 15-min load"
+Agent,Optimised: fill the national night valley,2239.5,01:45,508.8,13408.0,16595.0,0.14,167.22,"linear program, minimise the highest national demand including easy bikes"
+Agent,Optimised: lowest bill (time-of-use),2330.2,23:15,103.0,14478.0,16595.0,0.14,164.17,"linear program, minimise the electricity bill under the 17-23 h peak tariff"
+Agent,"Optimised: lowest bill, peak capped",1651.9,01:00,369.9,14215.0,16595.0,0.14,170.41,"linear program, lowest bill with load held within 5 % of the lowest possible peak"

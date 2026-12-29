@@ -1,0 +1,7 @@
+Indicator,Easy bikes (1 % sample)
+Easy bikes simulated,18000.0
+Did not finish the day before 16:00 next day (stuck at simulation end),409.0
+Never reached the garage,409.0
+Came home after 02:00,2.0
+Battery ran empty during the day (needs a top-up),6953.0
+"Battery ran empty, share (%)",38.6

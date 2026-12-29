@@ -1,0 +1,11 @@
+Item,Value
+Model,"MATSim 2025 with the ev contrib, synthetic easy-bike agents (not validated)"
+Sample,"18,000 agents = 1 % of 1.8 million easy bikes charging per day"
+Road network,"OpenStreetMap primary to living street, 129,871 links, 11,684 km (one direction each)"
+Distance per easy bike per day (km),101.9
+Easy bikes that charged at the garage,"17,591 of 18,000"
+"Plug-in time, median",20:59
+"Grid peak, full fleet (MW)",2254.0
+Time of grid peak,22:00
+"Grid energy per day, full fleet (MWh)",16447.0
+"Survey-based model, 2 million vehicles: peak (MW) / time / energy (MWh)","2,282 / 23:13 / 16,776"

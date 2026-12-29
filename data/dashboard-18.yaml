@@ -1,0 +1,215 @@
+header:
+  tab: "Figures"
+  title: "Figures of the paper (interactive)"
+  description: "Figs. 2-6 of the paper, drawn from the same data with the same colours and axes; move the mouse over a chart or map to read the values. Fig. 1 is on the Overview tab."
+layout:
+  fig2:
+    - type: "plotly"
+      title: "Fig. 2a Surveyed plug-in"
+      width: 1
+      datasets:
+        a: "paperfigs/fig2a_plugin.csv"
+      traces:
+        - {"type": "scatter", "mode": "lines", "x": "$a.Time", "y": "$a.Survey table 1 (%)", "name": "Survey table 1", "line": {"color": "#1F5FA8", "dash": "solid", "width": 2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$a.Time", "y": "$a.Survey table 2 (%)", "name": "Survey table 2", "line": {"color": "#1F5FA8", "dash": "dash", "width": 2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "markers", "x": ["18:00", "18:00"], "y": [0, 105], "marker": {"opacity": 0}, "showlegend": false, "hoverinfo": "skip"}
+      layout: {"xaxis": {"title": {"text": "Hour"}, "tickmode": "array", "tickvals": ["18:00", "21:00", "00:00", "03:00", "06:00", "09:00"], "ticktext": ["18", "21", "00", "03", "06", "09"], "tickangle": 0}, "yaxis": {"title": {"text": "Vehicles connected (%)"}, "gridcolor": "#E6E6E6"}, "legend": {"x": 0.5, "y": 0.04, "xanchor": "center", "yanchor": "bottom", "bgcolor": "rgba(255,255,255,0.7)"}, "showlegend": true}
+    - type: "plotly"
+      title: "Fig. 2b Measured charge"
+      width: 1
+      datasets:
+        b: "paperfigs/fig2b_charge.csv"
+      traces:
+        - {"type": "scatter", "mode": "lines", "x": "$b.Hour", "y": "$b.Battery power (kW)", "name": "Battery power", "line": {"color": "#D9762B", "dash": "solid", "width": 2, "shape": "hv"}}
+        - {"type": "scatter", "mode": "markers", "x": [0, 0], "y": [0, 1.3], "marker": {"opacity": 0}, "showlegend": false, "hoverinfo": "skip"}
+      layout: {"xaxis": {"title": {"text": "Hours since plug-in"}}, "yaxis": {"title": {"text": "Battery power (kW)"}, "gridcolor": "#E6E6E6"}, "legend": {"orientation": "h", "y": -0.3}, "showlegend": false}
+    - type: "plotly"
+      title: "Fig. 2c Dhaka easy-bike load, 2 M vehicles"
+      width: 2
+      datasets:
+        c: "paperfigs/fig2c_city_load.csv"
+      traces:
+        - {"type": "scatter", "mode": "lines", "x": "$c.Time", "y": "$c.Constant power plug-in 21-24 h", "name": "Constant power, plug-in 21–24 h (1,781 MW)", "line": {"color": "#8C8C8C", "dash": "dash", "width": 1.5, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$c.Time", "y": "$c.Constant power surveyed plug-in", "name": "Constant power, surveyed plug-in (1,674 MW)", "line": {"color": "#8C8C8C", "dash": "dot", "width": 1.8, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$c.Time", "y": "$c.Survey timing measured curve", "name": "Survey timing, measured curve (2,282 MW)", "line": {"color": "#1F5FA8", "dash": "solid", "width": 2.5, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$c.Time", "y": "$c.Agent model MATSim", "name": "Agent model, MATSim (2,254 MW)", "line": {"color": "#D9762B", "dash": "solid", "width": 1.8, "shape": "linear"}}
+        - {"type": "scatter", "mode": "markers", "x": ["12:00", "12:00"], "y": [0, 3300], "marker": {"opacity": 0}, "showlegend": false, "hoverinfo": "skip"}
+      layout: {"xaxis": {"title": {"text": "Hour"}, "tickmode": "array", "tickvals": ["12:00", "15:00", "18:00", "21:00", "00:00", "03:00", "06:00", "09:00"], "ticktext": ["12", "15", "18", "21", "00", "03", "06", "09"], "tickangle": 0}, "yaxis": {"title": {"text": "City load (MW)"}, "gridcolor": "#E6E6E6"}, "legend": {"x": 0.02, "y": 0.98, "xanchor": "left", "yanchor": "top", "bgcolor": "rgba(255,255,255,0.7)"}, "showlegend": true}
+  cap2:
+    - type: "text"
+      title: ""
+      file: "paperfigs/cap2.md"
+  fig3:
+    - type: "map"
+      title: "Fig. 3a Peak per thana, 2 M vehicles (MW/km²)"
+      description: "Fleet placed by population"
+      height: 12
+      center: [90.41, 23.78]
+      zoom: 10.6
+      shapes:
+        file: "dash/thanas.geojson"
+        join: "thana"
+      datasets:
+        d: "dash/thanas.csv"
+      display:
+        fill:
+          dataset: "d"
+          columnName: "peak_MW_per_km2_population"
+          join: "thana"
+          fixedColors: ["#FDE9B8", "#FBC46A", "#F28E2B", "#D1495B", "#8E2C6B", "#3B1C4A"]
+          colorRamp:
+            steps: 6
+            breakpoints: "2,4,8,12,16"
+    - type: "map"
+      title: "Fig. 3b DPDC feeders, peak vs. transformer capacity (%)"
+      description: "Household load not included"
+      height: 12
+      center: [90.42, 23.73]
+      zoom: 11.4
+      shapes:
+        file: "dash/dpdc_feeders.geojson"
+        join: "feeder"
+      datasets:
+        d: "paperfigs/fig3b_feeders.csv"
+      display:
+        fill:
+          dataset: "d"
+          columnName: "peak_pct_of_capacity"
+          join: "feeder"
+          fixedColors: ["#FFF5D6", "#FBD38A", "#F28E2B", "#C0392B", "#6E1A1A"]
+          colorRamp:
+            steps: 5
+            breakpoints: "10,20,50,100"
+  cap3:
+    - type: "text"
+      title: ""
+      file: "paperfigs/cap3.md"
+  fig4:
+    - type: "plotly"
+      title: "Fig. 4a Charging strategies, 2 M vehicles"
+      width: 1
+      datasets:
+        s: "paperfigs/fig4a_strategies.csv"
+      traces:
+        - {"type": "scatter", "mode": "lines", "x": "$s.Time", "y": "$s.Uncontrolled", "name": "Uncontrolled (2,382 MW)", "line": {"color": "#8C8C8C", "dash": "solid", "width": 1.6, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$s.Time", "y": "$s.Timer from 23:00", "name": "Timer from 23:00 (2,446 MW)", "line": {"color": "#D9762B", "dash": "dash", "width": 1.6, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$s.Time", "y": "$s.Lowest bill ToU only", "name": "Lowest bill, ToU only (2,392 MW)", "line": {"color": "#7B4FA0", "dash": "dot", "width": 1.8, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$s.Time", "y": "$s.Local spread rule", "name": "Local spread rule (1,834 MW)", "line": {"color": "#8DB3DD", "dash": "solid", "width": 2.0, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$s.Time", "y": "$s.Lowest peak (LP)", "name": "Lowest peak (LP) (1,611 MW)", "line": {"color": "#1F5FA8", "dash": "solid", "width": 2.5, "shape": "linear"}}
+        - {"type": "scatter", "mode": "markers", "x": ["17:00", "17:00"], "y": [0, 2700], "marker": {"opacity": 0}, "showlegend": false, "hoverinfo": "skip"}
+      layout: {"xaxis": {"title": {"text": "Hour"}, "tickmode": "array", "tickvals": ["17:00", "20:00", "23:00", "02:00", "05:00", "08:00"], "ticktext": ["17", "20", "23", "02", "05", "08"], "tickangle": 0}, "yaxis": {"title": {"text": "Dhaka easy-bike load (MW)"}, "gridcolor": "#E6E6E6"}, "legend": {"orientation": "h", "y": -0.3}, "showlegend": true}
+    - type: "plotly"
+      title: "Fig. 4b National system"
+      width: 1
+      datasets:
+        n: "paperfigs/fig4b_national.csv"
+      traces:
+        - {"type": "scatter", "mode": "lines", "x": "$n.Time", "y": "$n.Base (GW)", "line": {"width": 0}, "showlegend": false, "hoverinfo": "skip"}
+        - {"type": "scatter", "mode": "lines", "x": "$n.Time", "y": "$n.National demand PGCB (GW)", "name": "National demand (PGCB)", "line": {"color": "#BBBBBB", "dash": "solid", "width": 1, "shape": "linear"}, "fill": "tonexty", "fillcolor": "rgba(200,200,200,0.5)"}
+        - {"type": "scatter", "mode": "lines", "x": "$n.Time", "y": "$n.With uncontrolled easy-bikes (GW)", "name": "+ uncontrolled (14.9 GW)", "line": {"color": "#8C8C8C", "dash": "solid", "width": 1.8, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$n.Time", "y": "$n.With valley filling (GW)", "name": "+ valley filling (13.4 GW)", "line": {"color": "#2E7D4F", "dash": "solid", "width": 2.2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "markers", "x": ["17:00", "17:00"], "y": [8, 15.5], "marker": {"opacity": 0}, "showlegend": false, "hoverinfo": "skip"}
+      layout: {"xaxis": {"title": {"text": "Hour"}, "tickmode": "array", "tickvals": ["17:00", "20:00", "23:00", "02:00", "05:00", "08:00"], "ticktext": ["17", "20", "23", "02", "05", "08"], "tickangle": 0}, "yaxis": {"title": {"text": "National demand (GW)"}, "gridcolor": "#E6E6E6"}, "legend": {"orientation": "h", "y": -0.3}, "showlegend": true}
+  cap4:
+    - type: "text"
+      title: ""
+      file: "paperfigs/cap4.md"
+  fig5line:
+    - type: "plotly"
+      title: "Fig. 5a Manda (30608): Max. line loading (%)"
+      width: 1
+      datasets:
+        v: "paperfigs/fig5_manda_line.csv"
+      traces:
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.No_easy_bikes", "name": "No easy-bikes", "line": {"color": "#8C8C8C", "dash": "solid", "width": 1.5, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Uncontrolled", "name": "Uncontrolled", "line": {"color": "#D9762B", "dash": "solid", "width": 2.2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Coordinated", "name": "Coordinated", "line": {"color": "#1F5FA8", "dash": "solid", "width": 2.2, "shape": "linear"}}
+      layout: {"xaxis": {"title": {"text": "Hour"}, "tickmode": "array", "tickvals": ["17:00", "21:00", "01:00", "05:00", "09:00"], "ticktext": ["17", "21", "01", "05", "09"], "tickangle": 0}, "yaxis": {"title": {"text": "Max. line loading (%)"}, "gridcolor": "#E6E6E6"}, "legend": {"orientation": "h", "y": -0.3}, "showlegend": false, "shapes": [{"type": "line", "xref": "paper", "x0": 0, "x1": 1, "y0": 100, "y1": 100, "line": {"color": "#222222", "dash": "dash", "width": 1}}]}
+    - type: "plotly"
+      title: "Fig. 5b Matuail (41206): Max. line loading (%)"
+      width: 1
+      datasets:
+        v: "paperfigs/fig5_matuail_line.csv"
+      traces:
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.No_easy_bikes", "name": "No easy-bikes", "line": {"color": "#8C8C8C", "dash": "solid", "width": 1.5, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Uncontrolled", "name": "Uncontrolled", "line": {"color": "#D9762B", "dash": "solid", "width": 2.2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Coordinated", "name": "Coordinated", "line": {"color": "#1F5FA8", "dash": "solid", "width": 2.2, "shape": "linear"}}
+      layout: {"xaxis": {"title": {"text": "Hour"}, "tickmode": "array", "tickvals": ["17:00", "21:00", "01:00", "05:00", "09:00"], "ticktext": ["17", "21", "01", "05", "09"], "tickangle": 0}, "yaxis": {"title": {"text": "Max. line loading (%)"}, "gridcolor": "#E6E6E6"}, "legend": {"orientation": "h", "y": -0.3}, "showlegend": false, "shapes": [{"type": "line", "xref": "paper", "x0": 0, "x1": 1, "y0": 100, "y1": 100, "line": {"color": "#222222", "dash": "dash", "width": 1}}]}
+    - type: "plotly"
+      title: "Fig. 5c Boishakhi (20206): Max. line loading (%)"
+      width: 1
+      datasets:
+        v: "paperfigs/fig5_boishakhi_line.csv"
+      traces:
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.No_easy_bikes", "name": "No easy-bikes", "line": {"color": "#8C8C8C", "dash": "solid", "width": 1.5, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Uncontrolled", "name": "Uncontrolled", "line": {"color": "#D9762B", "dash": "solid", "width": 2.2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Coordinated", "name": "Coordinated", "line": {"color": "#1F5FA8", "dash": "solid", "width": 2.2, "shape": "linear"}}
+      layout: {"xaxis": {"title": {"text": "Hour"}, "tickmode": "array", "tickvals": ["17:00", "21:00", "01:00", "05:00", "09:00"], "ticktext": ["17", "21", "01", "05", "09"], "tickangle": 0}, "yaxis": {"title": {"text": "Max. line loading (%)"}, "gridcolor": "#E6E6E6"}, "legend": {"x": 0.98, "y": 0.98, "xanchor": "right", "yanchor": "top", "bgcolor": "rgba(255,255,255,0.7)"}, "showlegend": true, "shapes": [{"type": "line", "xref": "paper", "x0": 0, "x1": 1, "y0": 100, "y1": 100, "line": {"color": "#222222", "dash": "dash", "width": 1}}]}
+  fig5voltage:
+    - type: "plotly"
+      title: "Fig. 5a Manda (30608): Min. DT voltage (pu)"
+      width: 1
+      datasets:
+        v: "paperfigs/fig5_manda_voltage.csv"
+      traces:
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.No_easy_bikes", "name": "No easy-bikes", "line": {"color": "#8C8C8C", "dash": "solid", "width": 1.5, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Uncontrolled", "name": "Uncontrolled", "line": {"color": "#D9762B", "dash": "solid", "width": 2.2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Coordinated", "name": "Coordinated", "line": {"color": "#1F5FA8", "dash": "solid", "width": 2.2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "markers", "x": ["17:00", "17:00"], "y": [0.88, 1.0], "marker": {"opacity": 0}, "showlegend": false, "hoverinfo": "skip"}
+      layout: {"xaxis": {"title": {"text": "Hour"}, "tickmode": "array", "tickvals": ["17:00", "21:00", "01:00", "05:00", "09:00"], "ticktext": ["17", "21", "01", "05", "09"], "tickangle": 0}, "yaxis": {"title": {"text": "Min. DT voltage (pu)"}, "gridcolor": "#E6E6E6"}, "legend": {"orientation": "h", "y": -0.3}, "showlegend": false, "shapes": [{"type": "line", "xref": "paper", "x0": 0, "x1": 1, "y0": 0.95, "y1": 0.95, "line": {"color": "#222222", "dash": "dash", "width": 1}}, {"type": "line", "xref": "paper", "x0": 0, "x1": 1, "y0": 0.9, "y1": 0.9, "line": {"color": "#8C8C8C", "dash": "dot", "width": 1}}]}
+    - type: "plotly"
+      title: "Fig. 5b Matuail (41206): Min. DT voltage (pu)"
+      width: 1
+      datasets:
+        v: "paperfigs/fig5_matuail_voltage.csv"
+      traces:
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.No_easy_bikes", "name": "No easy-bikes", "line": {"color": "#8C8C8C", "dash": "solid", "width": 1.5, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Uncontrolled", "name": "Uncontrolled", "line": {"color": "#D9762B", "dash": "solid", "width": 2.2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Coordinated", "name": "Coordinated", "line": {"color": "#1F5FA8", "dash": "solid", "width": 2.2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "markers", "x": ["17:00", "17:00"], "y": [0.88, 1.0], "marker": {"opacity": 0}, "showlegend": false, "hoverinfo": "skip"}
+      layout: {"xaxis": {"title": {"text": "Hour"}, "tickmode": "array", "tickvals": ["17:00", "21:00", "01:00", "05:00", "09:00"], "ticktext": ["17", "21", "01", "05", "09"], "tickangle": 0}, "yaxis": {"title": {"text": "Min. DT voltage (pu)"}, "gridcolor": "#E6E6E6"}, "legend": {"orientation": "h", "y": -0.3}, "showlegend": false, "shapes": [{"type": "line", "xref": "paper", "x0": 0, "x1": 1, "y0": 0.95, "y1": 0.95, "line": {"color": "#222222", "dash": "dash", "width": 1}}, {"type": "line", "xref": "paper", "x0": 0, "x1": 1, "y0": 0.9, "y1": 0.9, "line": {"color": "#8C8C8C", "dash": "dot", "width": 1}}]}
+    - type: "plotly"
+      title: "Fig. 5c Boishakhi (20206): Min. DT voltage (pu)"
+      width: 1
+      datasets:
+        v: "paperfigs/fig5_boishakhi_voltage.csv"
+      traces:
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.No_easy_bikes", "name": "No easy-bikes", "line": {"color": "#8C8C8C", "dash": "solid", "width": 1.5, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Uncontrolled", "name": "Uncontrolled", "line": {"color": "#D9762B", "dash": "solid", "width": 2.2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "lines", "x": "$v.Time", "y": "$v.Coordinated", "name": "Coordinated", "line": {"color": "#1F5FA8", "dash": "solid", "width": 2.2, "shape": "linear"}}
+        - {"type": "scatter", "mode": "markers", "x": ["17:00", "17:00"], "y": [0.88, 1.0], "marker": {"opacity": 0}, "showlegend": false, "hoverinfo": "skip"}
+      layout: {"xaxis": {"title": {"text": "Hour"}, "tickmode": "array", "tickvals": ["17:00", "21:00", "01:00", "05:00", "09:00"], "ticktext": ["17", "21", "01", "05", "09"], "tickangle": 0}, "yaxis": {"title": {"text": "Min. DT voltage (pu)"}, "gridcolor": "#E6E6E6"}, "legend": {"orientation": "h", "y": -0.3}, "showlegend": false, "shapes": [{"type": "line", "xref": "paper", "x0": 0, "x1": 1, "y0": 0.95, "y1": 0.95, "line": {"color": "#222222", "dash": "dash", "width": 1}}, {"type": "line", "xref": "paper", "x0": 0, "x1": 1, "y0": 0.9, "y1": 0.9, "line": {"color": "#8C8C8C", "dash": "dot", "width": 1}}]}
+  cap5:
+    - type: "text"
+      title: ""
+      file: "paperfigs/cap5.md"
+  fig6:
+    - type: "plotly"
+      title: "Fig. 6a Monte Carlo, 20,000 draws"
+      width: 1
+      datasets:
+        h: "paperfigs/fig6a_montecarlo.csv"
+      traces:
+        - {"type": "bar", "x": "$h.Bin centre (MW)", "y": "$h.Share of draws (%)", "name": "Share of draws", "width": 240, "marker": {"color": "#C9C6BC"}, "customdata": "$h.City peak (MW)", "hovertemplate": "%{customdata} MW: %{y:.1f} %<extra></extra>"}
+      layout: {"xaxis": {"title": {"text": "City peak (MW)"}}, "yaxis": {"title": {"text": "Share of draws (%)"}, "gridcolor": "#E6E6E6"}, "legend": {"orientation": "h", "y": -0.3}, "showlegend": false, "shapes": [{"type": "line", "yref": "paper", "y0": 0, "y1": 1, "x0": 797.485, "x1": 797.485, "line": {"color": "#1F5FA8", "dash": "dash", "width": 1.2}}, {"type": "line", "yref": "paper", "y0": 0, "y1": 1, "x0": 1518.086, "x1": 1518.086, "line": {"color": "#1F5FA8", "dash": "solid", "width": 1.2}}, {"type": "line", "yref": "paper", "y0": 0, "y1": 1, "x0": 2173.171, "x1": 2173.171, "line": {"color": "#1F5FA8", "dash": "dash", "width": 1.2}}], "annotations": [{"x": 797.485, "y": 1.04, "yref": "paper", "text": "P5", "showarrow": false, "font": {"color": "#1F5FA8", "size": 11}}, {"x": 1518.086, "y": 1.04, "yref": "paper", "text": "P50", "showarrow": false, "font": {"color": "#1F5FA8", "size": 11}}, {"x": 2173.171, "y": 1.04, "yref": "paper", "text": "P95", "showarrow": false, "font": {"color": "#1F5FA8", "size": 11}}]}
+    - type: "plotly"
+      title: "Fig. 6b Drivers"
+      width: 1
+      datasets:
+        d: "paperfigs/fig6b_drivers.csv"
+      traces:
+        - {"type": "bar", "orientation": "h", "x": "$d.Rank correlation with peak", "y": "$d.Input", "name": "Spearman rank correlation", "marker": {"color": ["#C9C6BC", "#C9C6BC", "#C9C6BC", "#C9C6BC", "#1F5FA8"]}}
+      layout: {"xaxis": {"title": {"text": "Rank correlation with peak"}}, "yaxis": {"title": {"text": ""}, "gridcolor": "#E6E6E6", "automargin": true}, "legend": {"orientation": "h", "y": -0.3}, "showlegend": false}
+    - type: "plotly"
+      title: "Fig. 6c Calibration test"
+      width: 1
+      datasets:
+        k: "paperfigs/fig6c_calibration.csv"
+      traces:
+        - {"type": "bar", "orientation": "h", "x": "$k.Median error night energy (%)", "y": "$k.Case", "name": "Median error", "marker": {"color": ["#C9C6BC", "#C9C6BC", "#1F5FA8", "#1F5FA8"]}, "customdata": "$k.Truth inside 90 % interval (%)", "hovertemplate": "%{y}: median error %{x:.1f} %, truth inside 90 % interval %{customdata:.0f} %<extra></extra>"}
+        - {"type": "scatter", "mode": "markers", "x": [-9, 6], "y": ["No control", "No control"], "marker": {"opacity": 0}, "showlegend": false, "hoverinfo": "skip"}
+      layout: {"xaxis": {"title": {"text": "Median error, night energy (%)"}}, "yaxis": {"title": {"text": ""}, "gridcolor": "#E6E6E6", "automargin": true}, "legend": {"orientation": "h", "y": -0.3}, "showlegend": false, "annotations": [{"x": 0.3, "y": "No control", "text": "40% cov.", "showarrow": false, "xanchor": "left", "font": {"size": 11}}, {"x": 0.3, "y": "Control 8 % off", "text": "50% cov.", "showarrow": false, "xanchor": "left", "font": {"size": 11}}, {"x": 0.3, "y": "Matched control 28 d", "text": "85% cov.", "showarrow": false, "xanchor": "left", "font": {"size": 11}}, {"x": 0.3, "y": "Matched control 7 d", "text": "95% cov.", "showarrow": false, "xanchor": "left", "font": {"size": 11}}]}
+  cap6:
+    - type: "text"
+      title: ""
+      file: "paperfigs/cap6.md"

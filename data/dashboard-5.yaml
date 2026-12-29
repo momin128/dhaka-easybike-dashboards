@@ -1,0 +1,24 @@
+header:
+  tab: "National grid"
+  title: "Easy-bike charging against national demand"
+  description: "PGCB hourly mean demand and load shedding, 17 Jun 2024 - 17 Jun 2025 (UCI dataset 1175). CPD 2025 (citing The Daily Star): about 750 MW for all electric three-wheelers, nearly 5 % of generation. PGCB demand already contains today's charging: if all 750 MW are in it, the national peak with 2 million easy-bikes is 14.1 rather than 14.9 GW (output/optimization/national_double_count.csv)."
+layout:
+  row1:
+    - type: "bar"
+      title: "Easy-bike load as share of national demand (%)"
+      dataset: "dash/national.csv"
+      x: "hour"
+      columns: ["Share of national demand 2 million (%)", "Share of national demand 1 million (%)"]
+      xAxisName: "Hour"
+      yAxisName: "%"
+    - type: "line"
+      title: "National demand, load shedding and easy-bike load (MW)"
+      dataset: "dash/national.csv"
+      x: "hour"
+      columns: ["National demand (MW)", "Easy bikes 2 million (MW)", "Easy bikes 1 million (MW)", "Load shedding (MW)"]
+      xAxisName: "Hour"
+      yAxisName: "MW"
+  row2:
+    - type: "csv"
+      title: "Hourly values"
+      dataset: "dash/national.csv"

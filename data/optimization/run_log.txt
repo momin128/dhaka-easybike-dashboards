@@ -1,0 +1,25 @@
+Survey 96 cohorts
+ peak done 1611
+Agent 160 cohorts
+ peak done 1573
+cohorts                                  scenario  peak_MW peak_time  national_peak_with_easybikes_MW  not_delivered_pct  bill_million_BDT_per_night
+ Survey                              Uncontrolled   2381.7     21:45                          14891.0               0.04                      175.38
+ Survey                          Timer from 23:00   2446.4     23:00                          14622.0               5.43                      152.62
+ Survey               Spread rule in each charger   1747.9     21:45                          14257.0               1.42                      169.07
+ Survey                  Spread rule, full energy   1833.8     01:00                          14315.0               0.04                      171.51
+ Survey              Optimised: lowest Dhaka peak   1611.0     02:00                          14228.0               0.04                      172.75
+ Survey Optimised: fill the national night valley   2219.8     01:30                          13440.0               0.04                      168.96
+ Survey      Optimised: lowest bill (time-of-use)   2391.5     23:15                          14560.0               0.04                      165.44
+ Survey       Optimised: lowest bill, peak capped   1691.6     03:15                          14201.0               0.04                      171.59
+  Agent                              Uncontrolled   2405.9     21:30                          14969.0               0.14                      174.78
+  Agent                          Timer from 23:00   2472.0     23:00                          14647.0               6.19                      149.97
+  Agent               Spread rule in each charger   1723.8     21:30                          14287.0               1.38                      168.21
+  Agent                  Spread rule, full energy   1797.0     02:00                          14334.0               0.14                      170.42
+  Agent              Optimised: lowest Dhaka peak   1573.2     01:30                          14244.0               0.14                      171.59
+  Agent Optimised: fill the national night valley   2239.5     01:45                          13408.0               0.14                      167.22
+  Agent      Optimised: lowest bill (time-of-use)   2330.2     23:15                          14478.0               0.14                      164.17
+  Agent       Optimised: lowest bill, peak capped   1651.9     01:00                          14215.0               0.14                      170.41
+                    scenario  kW_per_vehicle_at_peak  feeders_over_20pct  feeders_over_50pct  vehicles_hostable_at_20pct_all_feeders  feeders
+                Uncontrolled                   1.323                 403                  79                                  700690      651
+ Spread rule in each charger                   0.971                 304                  43                                  954767      651
+Optimised: lowest Dhaka peak                   0.895                 268                  36                                 1035898      651

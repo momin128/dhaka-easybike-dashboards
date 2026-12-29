@@ -1,0 +1,70 @@
+header:
+  tab: "Optimised charging"
+  title: "Coordinated charging under the measured lead-acid charge curve"
+  description: "Linear program (src/optimize_charging.py). Every bike still gets its night energy before it leaves. 2 million vehicles, 90 % charging per night."
+layout:
+  row1:
+    - type: "line"
+      title: "Dhaka easy-bike grid load by charging strategy (MW, survey timing)"
+      dataset: "optimization/dash_profiles.csv"
+      x: "time"
+      columns: ["Uncontrolled", "Timer from 23:00", "Spread rule in each charger", "Optimised lowest peak", "Optimised national valley", "Optimised lowest bill"]
+      xAxisName: "Time of day"
+      yAxisName: "MW"
+    - type: "line"
+      title: "Same with plug-in, departure and battery state from the agent model (MW)"
+      dataset: "optimization/dash_profiles_agent.csv"
+      x: "time"
+      columns: ["Agent uncontrolled", "Agent spread rule", "Agent optimised lowest peak"]
+      xAxisName: "Time of day"
+      yAxisName: "MW"
+  row2:
+    - type: "csv"
+      title: "Scenarios"
+      dataset: "optimization/dash_scenarios.csv"
+  row3:
+    - type: "map"
+      title: "Easy-bike peak as % of feeder transformer capacity, uncontrolled (same colour classes: 10, 20, 35, 50 %)"
+      height: 12
+      center: [90.42, 23.73]
+      zoom: 11.4
+      shapes:
+        file: "dash/dpdc_feeders.geojson"
+        join: "feeder"
+      datasets:
+        fd: "optimization/dash_feeders.csv"
+      display:
+        fill:
+          dataset: "fd"
+          columnName: "uncontrolled_pct"
+          join: "feeder"
+          colorRamp:
+            ramp: "YlOrRd"
+            steps: 5
+            breakpoints: "10,20,35,50"
+    - type: "map"
+      title: "Easy-bike peak as % of feeder transformer capacity, optimised (same colour classes)"
+      height: 12
+      center: [90.42, 23.73]
+      zoom: 11.4
+      shapes:
+        file: "dash/dpdc_feeders.geojson"
+        join: "feeder"
+      datasets:
+        fd: "optimization/dash_feeders.csv"
+      display:
+        fill:
+          dataset: "fd"
+          columnName: "optimised_pct"
+          join: "feeder"
+          colorRamp:
+            ramp: "YlOrRd"
+            steps: 5
+            breakpoints: "10,20,35,50"
+  row4:
+    - type: "csv"
+      title: "DPDC feeder hosting"
+      dataset: "optimization/dash_hosting.csv"
+    - type: "text"
+      title: "Method and results"
+      file: "optimization/md_optimisation.md"

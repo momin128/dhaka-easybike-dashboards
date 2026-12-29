@@ -1,0 +1,10 @@
+road_type,network_km,easybike_km_per_day,links_over_capacity_peak,share_of_km_pct
+living_street,1550.0,6290323.0,2600,3.4
+primary,358.0,44957956.0,1574,24.5
+primary_link,11.0,457930.0,58,0.2
+residential,7593.0,60353694.0,11962,32.9
+secondary,358.0,27654858.0,2054,15.1
+secondary_link,8.0,174008.0,51,0.1
+tertiary,939.0,32326423.0,4618,17.6
+tertiary_link,3.0,10562.0,12,0.0
+unclassified,862.0,11053969.0,1653,6.0

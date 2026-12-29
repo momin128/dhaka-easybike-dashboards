@@ -1,0 +1,8 @@
+quantity,fleet_2M,fleet_1M
+vehicles_charging_per_night,1800000.0,900000.0
+energy_per_night_MWh,12600.0,6300.0
+peak_uncontrolled_MW,1145.5,572.7
+peak_MW_p5,441.4,355.3
+peak_MW_p50,873.2,661.6
+peak_MW_p95,1459.2,1185.7
+easybike_share_of_national_at_01h_pct,10.1,5.0

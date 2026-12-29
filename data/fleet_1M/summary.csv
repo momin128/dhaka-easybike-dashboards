@@ -1,0 +1,21 @@
+key,value,note
+city_population_2022,10295786,BBS census 2022 via citypopulation.de (ward sums = city totals)
+city_area_km2,302.101,"2017 thana polygons (HDX), 42 city thanas"
+proxy_check_r,0.721,"correlation census vs building-footprint proxy, thanas with unchanged names"
+proxy_check_mape_pct,116.979,mean absolute % error of the footprint proxy on those thanas
+vehicles_charging_per_night,900000.000,fleet x share (central)
+night_window_min_peak_MW,572.727,lowest possible night peak: energy spread evenly over 21:00-08:00
+energy_per_night_MWh,6300.000,central
+peak_uncontrolled_MW,572.727,"central, all of Dhaka city"
+peak_MW_p5,355.317,"Monte Carlo 20,000 draws"
+peak_MW_p50,661.574,
+peak_MW_p95,1185.701,
+energy_GWh_p5,4.113,
+energy_GWh_p50,7.608,
+energy_GWh_p95,13.365,
+pgcb_period,2024-06-17 to 2025-06-17,last 365 days in the PGCB file
+pgcb_mean_demand_MW,11678.020,
+pgcb_mean_demand_01h_MW,11363.841,
+easybike_share_of_national_at_01h_pct,5.040,"uncontrolled, central"
+desco_gulshan_mean_daily_demand,3905.518,"DESCO 'Total Demand', daily sum of hourly values (Mendeley)"
+desco_mirpur_mean_daily_demand,4315.201,

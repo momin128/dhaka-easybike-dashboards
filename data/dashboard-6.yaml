@@ -1,0 +1,20 @@
+header:
+  tab: "Test feeder"
+  title: "Voltage on a test feeder (IEEE 33-bus, pandapower)"
+  description: "Not a Dhaka feeder: a standard 12.66 kV test feeder used to compare charging patterns and garage locations. Assumptions: power factor 0.95, garages spread by existing load or at the far end (buses 12-17), limits 0.95 and 0.90 pu."
+layout:
+  row1:
+    - type: "line"
+      title: "Lowest voltage in the worst hour vs number of easy bikes (pu)"
+      dataset: "dash/test_feeder_sweep.csv"
+      x: "vehicles"
+      columns: ["30 % to daytime solar hubs - far end", "30 % to daytime solar hubs - spread", "faster 8 h chargers - far end", "faster 8 h chargers - spread", "timer from 23:00 - far end", "timer from 23:00 - spread", "uncontrolled - far end", "uncontrolled - spread"]
+      xAxisName: "Easy bikes on the feeder"
+      yAxisName: "pu"
+    - type: "csv"
+      title: "Easy bikes until voltage falls below 0.90 pu"
+      dataset: "dash/test_feeder.csv"
+  row2:
+    - type: "text"
+      title: "Test-feeder figures"
+      file: "dash/md_testfeeder.md"

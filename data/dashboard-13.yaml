@@ -1,0 +1,25 @@
+header:
+  tab: "Stuck agents"
+  title: "Vehicles that did not finish their day, and batteries that ran empty"
+  description: "Simulation runs 06:00 to 16:00 next day. 'Stuck' = still in their plan at the end (late return pushed the overnight charge past 16:00). 'Ran empty' = battery reached 0 kWh while driving; MATSim lets them continue, in reality they would top up or swap."
+layout:
+  row1:
+    - type: "csv"
+      title: "Summary"
+      dataset: "matsim/stuck_summary.csv"
+      showAllRows: true
+    - type: "bar"
+      title: "Hour when the battery ran empty (1 % sample)"
+      dataset: "matsim/empty_by_hour.csv"
+      x: "hour"
+      columns: ["battery_ran_empty"]
+      xAxisName: "Hour"
+      yAxisName: "Easy bikes"
+  row2:
+    - type: "bar"
+      title: "Per thana: ran empty and stuck (1 % sample)"
+      dataset: "matsim/thanas_agent.csv"
+      x: "thana"
+      columns: ["ran_empty", "stuck"]
+      xAxisName: "Thana"
+      yAxisName: "Easy bikes"

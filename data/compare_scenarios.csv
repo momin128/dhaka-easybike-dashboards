@@ -1,0 +1,8 @@
+scenario,peak_2M_MW,peak_1M_MW,unmet_pct,cost_2M_MBDT,cost_1M_MBDT
+uncontrolled,1145.5,572.7,13.56,106.72,53.36
+plug_in_by_21,1145.5,572.7,0.0,126.99,63.49
+faster_8h_chargers,1575.0,787.5,0.0,123.88,61.94
+solar_hubs_30pct,801.8,400.9,9.49,111.06,55.53
+outage_00-02_uncontrolled,1145.5,572.7,31.74,84.68,42.34
+outage_00-02_plug_in_by_21,1145.5,572.7,18.18,104.95,52.47
+hot_season_uncontrolled,1145.5,572.7,27.97,106.72,53.36

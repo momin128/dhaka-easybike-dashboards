@@ -1,0 +1,19 @@
+Case,Estimate,Synthetic feeders,Median error (%),Median absolute error (%),Truth inside 90 % interval (%)
+"Control feeder, 28 days",Easy bikes charging per night on the feeder(s),20,-7.52,7.52,45.0
+"Control feeder, 28 days",Easy-bike energy per night (kWh),20,-7.91,7.91,45.0
+"Control feeder, 28 days","Easy-bike peak on the feeder(s) (kW, hourly mean)",20,-6.37,6.37,50.0
+"Control feeder, smoothed, 28 days",Easy bikes charging per night on the feeder(s),20,-2.69,4.38,85.0
+"Control feeder, smoothed, 28 days",Easy-bike energy per night (kWh),20,-2.42,4.03,85.0
+"Control feeder, smoothed, 28 days","Easy-bike peak on the feeder(s) (kW, hourly mean)",20,-2.2,4.34,80.0
+"Control feeder, smoothed, 14 days",Easy bikes charging per night on the feeder(s),20,-3.39,4.81,95.0
+"Control feeder, smoothed, 14 days",Easy-bike energy per night (kWh),20,-4.48,5.18,95.0
+"Control feeder, smoothed, 14 days","Easy-bike peak on the feeder(s) (kW, hourly mean)",20,-4.39,4.95,95.0
+"Control feeder, smoothed, 7 days",Easy bikes charging per night on the feeder(s),20,-3.5,4.06,95.0
+"Control feeder, smoothed, 7 days",Easy-bike energy per night (kWh),20,-3.86,4.2,95.0
+"Control feeder, smoothed, 7 days","Easy-bike peak on the feeder(s) (kW, hourly mean)",20,-2.86,3.51,95.0
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",Easy bikes charging per night on the feeder(s),20,-7.19,7.19,50.0
+"Control feeder, smoothed, 8 % shape mismatch, 28 days",Easy-bike energy per night (kWh),20,-6.39,7.25,50.0
+"Control feeder, smoothed, 8 % shape mismatch, 28 days","Easy-bike peak on the feeder(s) (kW, hourly mean)",20,-6.23,6.23,55.0
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",Easy bikes charging per night on the feeder(s),20,-7.68,7.68,45.0
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days",Easy-bike energy per night (kWh),20,-5.38,6.24,40.0
+"No control feeder (PGCB shape), 8 % shape mismatch, 28 days","Easy-bike peak on the feeder(s) (kW, hourly mean)",20,-6.89,6.89,45.0

@@ -1,0 +1,4 @@
+existing_charging_in_PGCB_MW,national_peak_without_easybikes_MW,national_peak_uncontrolled_MW,national_peak_valley_filling_MW,easybike_share_of_demand_00_01h_pct,added_load_net_of_existing_at_00_01h_MW
+0,12892,14891,13440,18.5,2144
+375,12878,14516,13161,19.0,1806
+750,12878,14141,12892,19.6,1469

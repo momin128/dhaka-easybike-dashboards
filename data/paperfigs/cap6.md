@@ -1,0 +1,1 @@
+**Fig. 6.** (a) City peak over 20,000 Monte Carlo draws (fleet mode 2 million); 5th, 50th and 95th percentiles 797, 1,518 and 2,173 MW. (b) Spearman rank correlation of each input with the peak. (c​) Calibration test on 20 synthetic feeders per case: median error of night energy and coverage of the 90 % interval.

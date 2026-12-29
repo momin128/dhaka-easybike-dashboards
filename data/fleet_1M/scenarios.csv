@@ -1,0 +1,8 @@
+scenario,peak_MW,peak_time,delivered_MWh,unmet_MWh,unmet_pct,electricity_cost_MBDT_per_night
+uncontrolled,572.7,00:00,5445.7,854.3,13.56,53.36
+plug_in_by_21,572.7,00:00,6300.0,0.0,0.0,63.49
+faster_8h_chargers,787.5,00:00,6300.0,0.0,0.0,61.94
+solar_hubs_30pct,400.9,00:00,5702.0,598.0,9.49,55.53
+outage_00-02_uncontrolled,572.7,02:00,4300.2,1999.8,31.74,42.34
+outage_00-02_plug_in_by_21,572.7,02:00,5154.5,1145.5,18.18,52.47
+hot_season_uncontrolled,572.7,00:00,5445.7,2114.3,27.97,53.36

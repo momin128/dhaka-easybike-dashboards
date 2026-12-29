@@ -1,0 +1,9 @@
+Input,Value used,Source,Energy-based reference (same energy)
+Fleet,2 million (1 million comparison),CPD 2025 Table 3; city corporations 0.5-1 million (sec. 4.7.1),same
+Plug-in times,"20 % by 20:00, 20-40 % 20-21 h, 50-90 % 21-22 h, all by 22:00","Survey of >200 easy bikes, Awal et al. 2019 (two papers)","uniform 21:00-24:00, or the surveyed times"
+Unplug times,"40 % leave 06-07 h, 30 % 07-08 h, rest by 08:00",Same survey,all at 08:00
+Charge profile,"measured lead-acid taper, about 1.25 kW falling to 0.55 kW from the grid","Fattah 2018, AIUB MEng thesis, Table B.1 (9.05 kWh DC over 10 h)",constant power E/T until 08:00
+Energy per vehicle-night,9.32 kWh (range 7-12),"Al-Amin & Sahabuddin 2023 survey, cited by Das et al. 2025",same (16.8 GWh per night)
+Charger efficiency,0.80 (0.75-0.90),"ASSUMPTION, consistent with CPD 10-12 kWh per full charge",same
+Share charging per night,0.9 (0.5-1.0),ASSUMPTION; 0.5 = Awal et al. assumption,same
+Grid,"18,741 DPDC transformers on 651 feeders; PGCB national demand",DPDC public GIS (ArcGIS Online); PGCB via UCI 1175,-

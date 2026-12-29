@@ -1,0 +1,1 @@
+**Fig. 3.** (a) Peak charging load per thana, fleet placed by population. (b) Easy-bike peak as a share of the summed transformer capacity of each DPDC feeder (south Dhaka; north Dhaka has no public feeder map). Household load is not included in (b).

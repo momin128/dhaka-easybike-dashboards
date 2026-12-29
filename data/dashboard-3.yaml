@@ -1,0 +1,75 @@
+header:
+  tab: "Thanas"
+  title: "Where the load lands: 42 city thanas"
+  description: "Fleet placed by population (Census 2022) or by local-street length (OpenStreetMap). Values for 2 million vehicles; halve for 1 million."
+layout:
+  row1:
+    - type: "map"
+      title: "Population density (people per km²)"
+      height: 12
+      center: [90.41, 23.78]
+      zoom: 10.6
+      shapes:
+        file: "dash/thanas.geojson"
+        join: "thana"
+      datasets:
+        t: "dash/thanas.csv"
+      display:
+        fill:
+          dataset: "t"
+          columnName: "density_per_km2"
+          join: "thana"
+          colorRamp:
+            ramp: "Blues"
+            steps: 6
+            breakpoints: "10000,25000,50000,75000,100000"
+    - type: "map"
+      title: "Charging peak per km², placed by population (MW/km²)"
+      height: 12
+      center: [90.41, 23.78]
+      zoom: 10.6
+      shapes:
+        file: "dash/thanas.geojson"
+        join: "thana"
+      datasets:
+        t: "dash/thanas.csv"
+      display:
+        fill:
+          dataset: "t"
+          columnName: "peak_MW_per_km2_population"
+          join: "thana"
+          colorRamp:
+            ramp: "Oranges"
+            steps: 6
+            breakpoints: "2.5,5,10,15,25"
+  row2:
+    - type: "map"
+      title: "Charging peak per km², placed by local streets (MW/km²)"
+      height: 12
+      center: [90.41, 23.78]
+      zoom: 10.6
+      shapes:
+        file: "dash/thanas.geojson"
+        join: "thana"
+      datasets:
+        t: "dash/thanas.csv"
+      display:
+        fill:
+          dataset: "t"
+          columnName: "peak_MW_per_km2_local_streets"
+          join: "thana"
+          colorRamp:
+            ramp: "Oranges"
+            steps: 5
+            breakpoints: "2.5,5,10,15"
+    - type: "bar"
+      title: "Peak per thana, two placement keys (MW)"
+      dataset: "dash/thanas.csv"
+      x: "thana"
+      columns: ["peak_MW_population", "peak_MW_local_streets"]
+      xAxisName: "Thana"
+      yAxisName: "MW"
+  row3:
+    - type: "csv"
+      title: "Thana results"
+      dataset: "dash/thanas.csv"

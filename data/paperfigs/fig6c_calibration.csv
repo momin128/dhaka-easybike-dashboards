@@ -1,0 +1,5 @@
+Case,Median error night energy (%),Median absolute error (%),Truth inside 90 % interval (%)
+No control,-5.38,6.24,40.0
+Control 8 % off,-6.39,7.25,50.0
+Matched control 28 d,-2.42,4.03,85.0
+Matched control 7 d,-3.86,4.2,95.0

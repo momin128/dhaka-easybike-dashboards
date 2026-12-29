@@ -1,0 +1,1 @@
+function e(e){return new Worker(`/dhaka-easybike-dashboards/assets/NewXmlFetcher.worker-CW4mObdT.js`,{name:e?.name})}export{e as t};

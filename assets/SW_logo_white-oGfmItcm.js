@@ -1,0 +1,1 @@
+var e=`/dhaka-easybike-dashboards/assets/SW_logo_white-mbdplT21.png`;export{e as t};

@@ -1,0 +1,8 @@
+scenario,peak_MW,peak_time,mean_MW_19_23h,delivered_MWh,unmet_MWh,unmet_pct,electricity_cost_MBDT_per_night
+uncontrolled,1140.8,23:13,633.9,8381.3,6.7,0.08,87.02
+timer_from_23h,1183.2,01:01,0.0,7968.9,419.1,5.0,76.66
+faster_8h_chargers,1416.4,22:22,791.1,8395.8,-7.8,-0.09,88.74
+solar_hubs_30pct,798.6,23:13,443.7,8381.3,6.7,0.08,85.1
+midday_topup_20pct,1127.7,21:59,630.3,8382.7,5.3,0.06,86.99
+outage_00-02,1140.8,23:13,633.9,7943.9,444.1,5.29,82.81
+hot_season,1197.2,21:59,664.9,9851.1,214.5,2.13,101.47

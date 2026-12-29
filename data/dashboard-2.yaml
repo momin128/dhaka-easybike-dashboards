@@ -1,0 +1,35 @@
+header:
+  tab: "Charging demand"
+  title: "Citywide charging load over the day"
+  description: "Uncontrolled charging starts at 19:00, reaches its peak around 23:00 and is mostly finished by 06:30."
+layout:
+  row1:
+    - type: "line"
+      title: "Charging load over the day (MW)"
+      description: "Surveyed plug-in times and the measured charge curve, 2 and 1 million vehicles; and energy-based estimates for 2 million with the same nightly energy (16.8 GWh) at constant power: over 21:00-08:00, plug-in spread 21:00-24:00, or surveyed plug-in times (paper Fig. 2c)"
+      dataset: "dash/load_day.csv"
+      x: "time"
+      columns: ["2 million vehicles", "1 million vehicles", "Constant power 21-08 h", "Constant power plug-in 21-24 h", "Constant power surveyed plug-in"]
+      xAxisName: "Time of day"
+      yAxisName: "MW"
+  row2:
+    - type: "line"
+      title: "All scenarios, 2 million vehicles (MW)"
+      description: "Timer = charging held until 23:00; solar hubs = 30 % charge 10:00-16:00; top-up = 20 % take 30 % of energy 13:00-16:00"
+      dataset: "dash/scenarios_day_2M.csv"
+      x: "time"
+      columns: ["Uncontrolled", "Timer: charging held until 23:00", "Faster chargers (8 h)", "30 % at daytime solar hubs", "20 % top up 13:00-16:00", "Power cut 00:00-02:00", "Hot season (+20 % energy)"]
+      xAxisName: "Time of day"
+      yAxisName: "MW"
+  row3:
+    - type: "csv"
+      title: "Scenarios: peak, timing, energy missing, bill"
+      description: "Tariff BDT 9.62/kWh, 12.14 in 17:00-23:00 (CPD 2025 p. 34)"
+      dataset: "dash/scenarios.csv"
+    - type: "bar"
+      title: "Peak per scenario (MW)"
+      dataset: "dash/scenarios.csv"
+      x: "Scenario"
+      columns: ["Peak 2 M (MW)", "Peak 1 M (MW)"]
+      xAxisName: "Scenario"
+      yAxisName: "MW"
